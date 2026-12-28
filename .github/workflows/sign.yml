@@ -1,0 +1,74 @@
+name: Sign APK
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'EnglishPro-unsigned.apk'
+
+jobs:
+  sign:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v2
+
+      - name: Install build-tools
+        run: |
+          sdkmanager "build-tools;34.0.0" "platform-tools"
+
+      - name: Generate keystore
+        run: |
+          keytool -genkey -v \
+            -keystore englishpro.keystore \
+            -alias englishpro \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass englishpro2025 \
+            -keypass englishpro2025 \
+            -dname "CN=EnglishPro, OU=EnglishPro, O=EnglishPro, L=Tehran, ST=Tehran, C=IR"
+          echo "✅ Keystore created"
+
+      - name: Zipalign
+        run: |
+          zipalign -v -p 4 EnglishPro-unsigned.apk EnglishPro-aligned.apk
+          echo "✅ Zipaligned"
+
+      - name: Sign APK
+        run: |
+          apksigner sign \
+            --ks englishpro.keystore \
+            --ks-key-alias englishpro \
+            --ks-pass pass:englishpro2025 \
+            --key-pass pass:englishpro2025 \
+            --out EnglishPro-signed.apk \
+            EnglishPro-aligned.apk
+          echo "✅ Signed"
+
+      - name: Verify
+        run: |
+          apksigner verify --verbose EnglishPro-signed.apk
+
+      - name: Get SHA256
+        run: |
+          keytool -list -v -keystore englishpro.keystore -alias englishpro -storepass englishpro2025 | grep SHA256
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: EnglishPro-signed
+          path: EnglishPro-signed.apk
+
+      - name: Upload keystore
+        uses: actions/upload-artifact@v4
+        with:
+          name: keystore
+          path: englishpro.keystore
