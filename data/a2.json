@@ -171,4 +171,52 @@
       {"question": "What did the writer learn to cook?", "options": ["pizza", "chicken soup", "rice", "salad"], "correctIndex": 1, "explanation": "The text says: 'how to make her famous chicken soup.'"},
       {"question": "Who taught the writer?", "options": ["the mother", "the father", "the grandmother", "a chef"], "correctIndex": 2, "explanation": "The text says: 'My grandmother taught me.'"},
       {"question": "How long did the soup cook?", "options": ["30 minutes", "one hour", "two hours", "three hours"], "correctIndex": 2, "explanation": "The text says: 'We cooked the soup for two hours.'"},
-     
+      {"question": "What did the grandmother warn the writer about?", "options": ["The soup is hot.", "Be careful with the knife.", "Don't add too much salt.", "The market is crowded."], "correctIndex": 1, "explanation": "The text says: 'She told me to be careful with the knife.'"},
+      {"question": "How did the writer feel at the end?", "options": ["tired", "proud and happy", "sad", "hungry"], "correctIndex": 1, "explanation": "The text says: 'I felt proud and happy.'"}
+    ]
+  },
+  {
+    "id": "comp_a2_17", "title": "The School Library", "level": "A2", "wordCount": 88,
+    "text": "Our school has a big library. It is on the second floor. The library has thousands of books. There are books about science, history, art, and many other subjects. There are also magazines and newspapers. Students can borrow books for two weeks. If they don't return the books on time, they must pay a fine. The library has a quiet room for studying. There are big tables and comfortable chairs. There are also computers for students to use. Our librarian, Mrs. Sadeghi, is very helpful. She helps us find the books we need. She always says, 'A library is a treasure house of knowledge.' I love going to the library.",
+    "questions": [
+      {"question": "Where is the library?", "options": ["on the first floor", "on the second floor", "on the third floor", "in the basement"], "correctIndex": 1, "explanation": "The text says: 'It is on the second floor.'"},
+      {"question": "How long can students borrow books?", "options": ["one week", "two weeks", "three weeks", "one month"], "correctIndex": 1, "explanation": "The text says: 'Students can borrow books for two weeks.'"},
+      {"question": "What happens if students return books late?", "options": ["They must pay a fine.", "They can't borrow again.", "They get a warning.", "Nothing happens."], "correctIndex": 0, "explanation": "The text says: 'they must pay a fine.'"},
+      {"question": "Who is Mrs. Sadeghi?", "options": ["a teacher", "the librarian", "the principal", "a student"], "correctIndex": 1, "explanation": "The text says: 'Our librarian, Mrs. Sadeghi.'"},
+      {"question": "What does the librarian call a library?", "options": ["a place to sleep", "a treasure house of knowledge", "a meeting place", "a computer room"], "correctIndex": 1, "explanation": "The text quotes her: 'A library is a treasure house of knowledge.'"}
+    ]
+  },
+  {
+    "id": "comp_a2_18", "title": "A Letter of Complaint", "level": "A2", "wordCount": 90,
+    "text": "Dear Sir or Madam, I am writing to complain about a product I ordered from your website last week. The product was a pair of headphones. I ordered them on May 10th, and they arrived on May 14th. However, when I opened the box, I found that the headphones were broken. The left side did not work at all. I am very disappointed because I paid $50 for this product. I would like you to send me a new pair or give me a full refund. I have attached a photo of the broken headphones. I hope you will solve this problem quickly. I look forward to hearing from you soon. Yours faithfully, Reza Mohammadi.",
+    "questions": [
+      {"question": "What is the purpose of the letter?", "options": ["To order a product", "To complain about a product", "To thank the company", "To ask for information"], "correctIndex": 1, "explanation": "The text says: 'I am writing to complain about a product.'"},
+      {"question": "What did the writer order?", "options": ["a phone", "a pair of headphones", "a computer", "a watch"], "correctIndex": 1, "explanation": "The text says: 'a pair of headphones.'"},
+      {"question": "What was the problem with the product?", "options": ["It was the wrong color.", "It was broken.", "It was too expensive.", "It arrived late."], "correctIndex": 1, "explanation": "The text says: 'the headphones were broken.'"},
+      {"question": "What does the writer want?", "options": ["A discount", "A new pair or a full refund", "An apology only", "A different product"], "correctIndex": 1, "explanation": "The text says: 'send me a new pair or give me a full refund.'"},
+      {"question": "The word 'refund' means ___.", "options": ["a new product", "money returned", "a discount", "an apology"], "correctIndex": 1, "explanation": "Refund means money returned to the customer."}
+    ]
+  },
+  {
+    "id": "comp_a2_19", "title": "A Trip to the Museum", "level": "A2", "wordCount": 90,
+    "text": "Last Thursday, our class went to the city museum. We went by bus. It took us thirty minutes to get there. When we arrived, a guide welcomed us. She told us about the museum's history. The museum has many interesting exhibits. We saw ancient pottery, old coins, and beautiful paintings. My favorite part was the section about ancient Persia. I learned a lot about the kings and queens of the past. We also saw a display of traditional clothes and instruments. The guide explained everything clearly. We asked many questions. After two hours, we were tired but happy. We bought some postcards from the gift shop. It was an educational and fun day.",
+    "questions": [
+      {"question": "Where did the class go?", "options": ["to the park", "to the city museum", "to the library", "to the cinema"], "correctIndex": 1, "explanation": "The text says: 'our class went to the city museum.'"},
+      {"question": "How did they go there?", "options": ["by car", "by bus", "by train", "on foot"], "correctIndex": 1, "explanation": "The text says: 'We went by bus.'"},
+      {"question": "What was the writer's favorite part?", "options": ["the gift shop", "the section about ancient Persia", "the paintings", "the traditional clothes"], "correctIndex": 1, "explanation": "The text says: 'My favorite part was the section about ancient Persia.'"},
+      {"question": "How long did they stay in the museum?", "options": ["one hour", "two hours", "three hours", "four hours"], "correctIndex": 1, "explanation": "The text says: 'After two hours, we were tired but happy.'"},
+      {"question": "What did they buy from the gift shop?", "options": ["books", "postcards", "clothes", "pottery"], "correctIndex": 1, "explanation": "The text says: 'We bought some postcards from the gift shop.'"}
+    ]
+  },
+  {
+    "id": "comp_a2_20", "title": "The Power of Kindness", "level": "A2", "wordCount": 90,
+    "text": "Kindness is a simple but powerful thing. You don't need money or special skills to be kind. A kind word, a smile, or a small act of help can make someone's day better. Once, I was on a bus, and an old woman got on. She was carrying heavy bags. I gave her my seat. She smiled and thanked me. It was a small thing, but it made both of us happy. Another time, a stranger helped me when my car broke down. He didn't ask for anything in return. These experiences taught me that kindness is contagious. When you are kind to someone, they often want to be kind to others too. Let's make the world a kinder place, one small act at a time.",
+    "questions": [
+      {"question": "What is the main idea of the text?", "options": ["How to drive a car", "The power and importance of kindness", "How to take a bus", "Why strangers are dangerous"], "correctIndex": 1, "explanation": "The text is about how small acts of kindness can make a difference."},
+      {"question": "What did the writer do on the bus?", "options": ["Helped an old woman with her bags", "Gave her seat to an old woman", "Talked to the driver", "Paid for someone's ticket"], "correctIndex": 1, "explanation": "The text says: 'I gave her my seat.'"},
+      {"question": "What happened when the writer's car broke down?", "options": ["He called a taxi.", "A stranger helped him.", "He fixed it himself.", "He walked home."], "correctIndex": 1, "explanation": "The text says: 'a stranger helped me when my car broke down.'"},
+      {"question": "What does 'contagious' mean in the text?", "options": ["Dangerous", "Spreading easily", "Expensive", "Difficult"], "correctIndex": 1, "explanation": "Contagious means spreading from one person to another."},
+      {"question": "What is the writer's message?", "options": ["Only rich people can be kind.", "Kindness is difficult.", "Small acts of kindness can change the world.", "Kindness is a waste of time."], "correctIndex": 2, "explanation": "The text says: 'Let's make the world a kinder place, one small act at a time.'"}
+    ]
+  }
+]
