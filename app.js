@@ -1,8 +1,7 @@
 // ============================================================
-// EnglishPro — Final Readle Clone
-// - Fixed images from covers.js
-// - Online translation (MyMemory) + local fallback
-// - Word popup shows PERSIAN meaning (never English)
+// EnglishPro — Final Readle Clone v3
+// - Built-in SVG covers (no external files, no undefined)
+// - Persian word meaning (local + online fallback)
 // ============================================================
 
 const app = document.getElementById('app');
@@ -14,88 +13,221 @@ const LEVELS = ['A1','A2','B1','B2','C1','C2'];
 const LEVEL_NAMES = {A1:'مبتدی',A2:'مقدماتی',B1:'متوسط',B2:'متوسط بالا',C1:'پیشرفته',C2:'عالی'};
 
 // ============================================================
-// IMAGE — from covers.js (per lesson) with gradient fallback
+// SVG COVER GENERATOR (fully self-contained)
 // ============================================================
-function getCoverData(p) {
-  // از covers.js استفاده کن — SVG داخلی بدون نیاز به اینترنت
-  if (typeof window.getCoverInfo === 'function') {
-    return {
-      img: window.getCoverURI(p),
-      grad: window.getCoverInfo(p).grad,
-      icon: window.getCoverInfo(p).icon
-    };
-  }
-  // fallback
-  return {
-    img: '',
-    grad: 'linear-gradient(135deg,#334155,#64748B)',
-    icon: '📖'
-  };
-}
+const TOPIC_STYLE = {
+  family:    { c1:'#10B981', c2:'#065F46', icon:'👨‍👩‍👧' },
+  routine:   { c1:'#3B82F6', c2:'#1E3A8A', icon:'⏰' },
+  school:    { c1:'#F59E0B', c2:'#92400E', icon:'🏫' },
+  pet:       { c1:'#EC4899', c2:'#831843', icon:'🐱' },
+  friend:    { c1:'#06B6D4', c2:'#0E7490', icon:'👬' },
+  park:      { c1:'#22C55E', c2:'#166534', icon:'🌳' },
+  home:      { c1:'#EA580C', c2:'#7C2D12', icon:'🏠' },
+  food:      { c1:'#EF4444', c2:'#991B1B', icon:'🍕' },
+  weather:   { c1:'#38BDF8', c2:'#0369A1', icon:'🌤️' },
+  clothes:   { c1:'#8B5CF6', c2:'#4C1D95', icon:'👕' },
+  shopping:  { c1:'#10B981', c2:'#065F46', icon:'🛒' },
+  birthday:  { c1:'#F472B6', c2:'#9D174D', icon:'🎂' },
+  bus:       { c1:'#FBBF24', c2:'#B45309', icon:'🚌' },
+  room:      { c1:'#6B7280', c2:'#1F2937', icon:'🛏️' },
+  letter:    { c1:'#14B8A6', c2:'#0F766E', icon:'✉️' },
+  restaurant:{ c1:'#DC2626', c2:'#7F1D1D', icon:'🍴' },
+  teacher:   { c1:'#60A5FA', c2:'#1E40AF', icon:'👨‍🏫' },
+  rain:      { c1:'#64748B', c2:'#334155', icon:'🌧️' },
+  weekend:   { c1:'#4ADE80', c2:'#15803D', icon:'🎉' },
+  bicycle:   { c1:'#0284C7', c2:'#0C4A6E', icon:'🚲' },
+  mountain:  { c1:'#38BDF8', c2:'#1E3A8A', icon:'⛰️' },
+  wallet:    { c1:'#B45309', c2:'#78350F', icon:'👛' },
+  health:    { c1:'#4ADE80', c2:'#166534', icon:'🥗' },
+  class:     { c1:'#FB923C', c2:'#9A3412', icon:'🎒' },
+  beach:     { c1:'#22D3EE', c2:'#0369A1', icon:'🏖️' },
+  music:     { c1:'#A78BFA', c2:'#4C1D95', icon:'🎵' },
+  job:       { c1:'#A8A29E', c2:'#57534E', icon:'💼' },
+  book:      { c1:'#3B82F6', c2:'#1E3A8A', icon:'📖' },
+  gift:      { c1:'#F472B6', c2:'#831843', icon:'🧶' },
+  language:  { c1:'#2DD4BF', c2:'#0F766E', icon:'🗣️' },
+  recycle:   { c1:'#4ADE80', c2:'#166534', icon:'♻️' },
+  football:  { c1:'#4ADE80', c2:'#15803D', icon:'⚽' },
+  internet:  { c1:'#475569', c2:'#1E293B', icon:'🌐' },
+  doctor:    { c1:'#38BDF8', c2:'#0369A1', icon:'🩺' },
+  hometown:  { c1:'#4ADE80', c2:'#166534', icon:'🏡' },
+  cooking:   { c1:'#EA580C', c2:'#7C2D12', icon:'🍲' },
+  library:   { c1:'#60A5FA', c2:'#1E3A8A', icon:'🏫' },
+  complaint: { c1:'#EF4444', c2:'#991B1B', icon:'📝' },
+  museum:    { c1:'#D97706', c2:'#78350F', icon:'🏛️' },
+  kindness:  { c1:'#F472B6', c2:'#831843', icon:'💗' },
+  volunteer: { c1:'#10B981', c2:'#065F46', icon:'🤝' },
+  mystery:   { c1:'#64748B', c2:'#1E293B', icon:'👀' },
+  tea:       { c1:'#4ADE80', c2:'#166534', icon:'🍵' },
+  social:    { c1:'#A78BFA', c2:'#4C1D95', icon:'📱' },
+  clock:     { c1:'#B45309', c2:'#78350F', icon:'🕰️' },
+  money:     { c1:'#22C55E', c2:'#166534', icon:'💰' },
+  ocean:     { c1:'#0284C7', c2:'#0C4A6E', icon:'🌊' },
+  sleep:     { c1:'#475569', c2:'#1E293B', icon:'😴' },
+  traffic:   { c1:'#3B82F6', c2:'#1E3A8A', icon:'📝' },
+  telephone: { c1:'#D97706', c2:'#78350F', icon:'☎️' },
+  adventure: { c1:'#38BDF8', c2:'#1E3A8A', icon:'⛰️' },
+  dream:     { c1:'#8B5CF6', c2:'#4C1D95', icon:'💭' },
+  future:    { c1:'#14B8A6', c2:'#0F766E', icon:'🚗' },
+  interview: { c1:'#64748B', c2:'#1E293B', icon:'💼' },
+  speaking:  { c1:'#EA580C', c2:'#7C2D12', icon:'🎤' },
+  earth:     { c1:'#10B981', c2:'#065F46', icon:'🌍' },
+  refugee:   { c1:'#D97706', c2:'#78350F', icon:'🏃' },
+  failure:   { c1:'#3B82F6', c2:'#1E3A8A', icon:'💡' },
+  friendship:{ c1:'#EC4899', c2:'#831843', icon:'👫' },
+  digital:   { c1:'#475569', c2:'#1E293B', icon:'💻' },
+  psychology:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
+  energy:    { c1:'#4ADE80', c2:'#166534', icon:'⚡' },
+  ai:        { c1:'#3B82F6', c2:'#1E3A8A', icon:'🤖' },
+  culture:   { c1:'#EA580C', c2:'#7C2D12', icon:'🌐' },
+  genetics:  { c1:'#2DD4BF', c2:'#0F766E', icon:'🧬' },
+  global:    { c1:'#38BDF8', c2:'#0369A1', icon:'🌏' },
+  negotiation:{ c1:'#D97706', c2:'#78350F', icon:'🤝' },
+  workfuture:{ c1:'#64748B', c2:'#1E293B', icon:'💼' },
+  happiness: { c1:'#F472B6', c2:'#9D174D', icon:'😊' },
+  media:     { c1:'#60A5FA', c2:'#1E3A8A', icon:'📰' },
+  history:   { c1:'#D97706', c2:'#78350F', icon:'🕸️' },
+  urban:     { c1:'#475569', c2:'#1E293B', icon:'🏙️' },
+  habits:    { c1:'#22C55E', c2:'#166534', icon:'🔁' },
+  plastic:   { c1:'#38BDF8', c2:'#0369A1', icon:'🧴' },
+  critical:  { c1:'#A78BFA', c2:'#4C1D95', icon:'🤔' },
+  education: { c1:'#3B82F6', c2:'#1E3A8A', icon:'🎓' },
+  medicine:  { c1:'#2DD4BF', c2:'#0F766E', icon:'🩺' },
+  advertising:{ c1:'#F472B6', c2:'#9D174D', icon:'📢' },
+  eq:        { c1:'#A78BFA', c2:'#4C1D95', icon:'💗' },
+  stoicism:  { c1:'#D97706', c2:'#78350F', icon:'🏛️' },
+  inequality:{ c1:'#3B82F6', c2:'#1E3A8A', icon:'📊' },
+  memory:    { c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
+  aiethics:  { c1:'#475569', c2:'#1E293B', icon:'🤖' },
+  existential:{ c1:'#EA580C', c2:'#7C2D12', icon:'📖' },
+  climatepolit:{ c1:'#4ADE80', c2:'#166534', icon:'🌍' },
+  socmedia:  { c1:'#A78BFA', c2:'#4C1D95', icon:'📱' },
+  democracy: { c1:'#D97706', c2:'#78350F', icon:'🏛️' },
+  decision:  { c1:'#60A5FA', c2:'#1E3A8A', icon:'🤔' },
+  biotech:   { c1:'#2DD4BF', c2:'#0F766E', icon:'🧬' },
+  rhetoric:  { c1:'#EA580C', c2:'#7C2D12', icon:'🎤' },
+  healthcare:{ c1:'#38BDF8', c2:'#0369A1', icon:'🏥' },
+  anthropology:{ c1:'#EF4444', c2:'#991B1B', icon:'🍽️' },
+  climatemodel:{ c1:'#38BDF8', c2:'#0369A1', icon:'🌡️' },
+  philosophy:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'💭' },
+  silkroad:  { c1:'#D97706', c2:'#78350F', icon:'🐪' },
+  prejudice: { c1:'#EC4899', c2:'#831843', icon:'🧑‍🤝‍🧑' },
+  urbanplan: { c1:'#64748B', c2:'#1E293B', icon:'🏙️' },
+  journalism:{ c1:'#60A5FA', c2:'#1E3A8A', icon:'📰' },
+  neuroscience:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
+  consciousness:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
+  choice:    { c1:'#3B82F6', c2:'#1E3A8A', icon:'⚖️' },
+  epistemology:{ c1:'#2DD4BF', c2:'#0F766E', icon:'🔬' },
+  innovation:{ c1:'#D97706', c2:'#78350F', icon:'💡' },
+  modernart: { c1:'#EC4899', c2:'#831843', icon:'🎨' },
+  euthanasia:{ c1:'#38BDF8', c2:'#0369A1', icon:'⚕️' },
+  languageDeath:{ c1:'#EA580C', c2:'#7C2D12', icon:'🗣️' },
+  geopolitics:{ c1:'#475569', c2:'#1E293B', icon:'🛢️' },
+  freedom:   { c1:'#8B5CF6', c2:'#4C1D95', icon:'🕊️' },
+  ritual:    { c1:'#D97706', c2:'#78350F', icon:'🎭' },
+  complex:   { c1:'#2DD4BF', c2:'#0F766E', icon:'🕸️' },
+  economicthought:{ c1:'#3B82F6', c2:'#1E3A8A', icon:'📈' },
+  creativity:{ c1:'#EC4899', c2:'#831843', icon:'🎨' },
+  war:       { c1:'#EF4444', c2:'#991B1B', icon:'⚔️' },
+  religion:  { c1:'#D97706', c2:'#78350F', icon:'🕌' },
+  evolution: { c1:'#2DD4BF', c2:'#0F766E', icon:'🧬' },
+  languagephil:{ c1:'#A78BFA', c2:'#4C1D95', icon:'💬' },
+  climatelaw:{ c1:'#4ADE80', c2:'#166534', icon:'🌍' },
+  emotionneuro:{ c1:'#A78BFA', c2:'#4C1D95', icon:'💗' },
+  translation:{ c1:'#60A5FA', c2:'#1E3A8A', icon:'📚' },
+  nature:    { c1:'#22C55E', c2:'#166534', icon:'🌿' }
+};
+
+const LESSON_COVERS = {
+  comp_a1_01:'family', comp_a1_02:'routine', comp_a1_03:'school', comp_a1_04:'pet', comp_a1_05:'friend',
+  comp_a1_06:'park', comp_a1_07:'home', comp_a1_08:'food', comp_a1_09:'weather', comp_a1_10:'clothes',
+  comp_a1_11:'shopping', comp_a1_12:'birthday', comp_a1_13:'bus', comp_a1_14:'room', comp_a1_15:'letter',
+  comp_a1_16:'restaurant', comp_a1_17:'teacher', comp_a1_18:'rain', comp_a1_19:'weekend', comp_a1_20:'bicycle',
+  comp_a2_01:'mountain', comp_a2_02:'wallet', comp_a2_03:'health', comp_a2_04:'class', comp_a2_05:'beach',
+  comp_a2_06:'music', comp_a2_07:'job', comp_a2_08:'book', comp_a2_09:'gift', comp_a2_10:'language',
+  comp_a2_11:'recycle', comp_a2_12:'football', comp_a2_13:'internet', comp_a2_14:'doctor', comp_a2_15:'hometown',
+  comp_a2_16:'cooking', comp_a2_17:'library', comp_a2_18:'complaint', comp_a2_19:'museum', comp_a2_20:'kindness',
+  comp_b1_01:'volunteer', comp_b1_02:'mystery', comp_b1_03:'tea', comp_b1_04:'social', comp_b1_05:'clock',
+  comp_b1_06:'money', comp_b1_07:'ocean', comp_b1_08:'sleep', comp_b1_09:'traffic', comp_b1_10:'telephone',
+  comp_b1_11:'adventure', comp_b1_12:'dream', comp_b1_13:'future', comp_b1_14:'interview', comp_b1_15:'speaking',
+  comp_b1_16:'earth', comp_b1_17:'refugee', comp_b1_18:'failure', comp_b1_19:'ocean', comp_b1_20:'friendship',
+  comp_b2_01:'digital', comp_b2_02:'psychology', comp_b2_03:'energy', comp_b2_04:'ai', comp_b2_05:'culture',
+  comp_b2_06:'genetics', comp_b2_07:'global', comp_b2_08:'negotiation', comp_b2_09:'workfuture', comp_b2_10:'happiness',
+  comp_b2_11:'media', comp_b2_12:'history', comp_b2_13:'urban', comp_b2_14:'habits', comp_b2_15:'plastic',
+  comp_b2_16:'critical', comp_b2_17:'education', comp_b2_18:'medicine', comp_b2_19:'advertising', comp_b2_20:'eq',
+  comp_c1_01:'stoicism', comp_c1_02:'inequality', comp_c1_03:'memory', comp_c1_04:'aiethics', comp_c1_05:'existential',
+  comp_c1_06:'climatepolit', comp_c1_07:'socmedia', comp_c1_08:'democracy', comp_c1_09:'decision', comp_c1_10:'biotech',
+  comp_c1_11:'rhetoric', comp_c1_12:'healthcare', comp_c1_13:'anthropology', comp_c1_14:'climatemodel', comp_c1_15:'philosophy',
+  comp_c1_16:'silkroad', comp_c1_17:'prejudice', comp_c1_18:'urbanplan', comp_c1_19:'journalism', comp_c1_20:'neuroscience',
+  comp_c2_01:'consciousness', comp_c2_02:'choice', comp_c2_03:'epistemology', comp_c2_04:'innovation', comp_c2_05:'modernart',
+  comp_c2_06:'euthanasia', comp_c2_07:'languageDeath', comp_c2_08:'geopolitics', comp_c2_09:'freedom', comp_c2_10:'ritual',
+  comp_c2_11:'complex', comp_c2_12:'economicthought', comp_c2_13:'creativity', comp_c2_14:'war', comp_c2_15:'religion',
+  comp_c2_16:'evolution', comp_c2_17:'languagephil', comp_c2_18:'climatelaw', comp_c2_19:'emotionneuro', comp_c2_20:'translation'
+};
+
+function buildSvgDataUri(style) {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="${style.c1}"/>
+<stop offset="1" stop-color="${style.c2}"/>
+</linearGradient>
+<radialGradient id="r" cx="0.5" cy="0.4" r="0.6">
+<stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
+<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="800" height="450" fill="url(#g)"/>
+<rect width="800" height="450" fill="url(#r)"/>
+<circle cx="120" cy="380" r="90" fill="#ffffff" fill-opacity="0.08"/>
+<circle cx="680" cy="340" r="110" fill="#ffffff" fill-opacity="0.07"/>
+<circle cx="400" cy="120" r="70" fill="#ffffff" fill-opacity="0.06"/>
+<text x="400" y="240" font-size="180" text-anchor="middle" dominant-baseline="middle">${style.icon}</text>
+</svg>`;
+  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
 
-function imageHtml(p, className) {
-  const c = getCoverData(p);
-  const id = 'img_' + Math.random().toString(36).slice(2, 8);
-  setTimeout(() => {
-    const el = document.getElementById(id);
-    if (!el) return;
-    el.style.backgroundImage = `url('${c.img}')`;
-    // fallback to gradient+icon if image fails
-    const test = new Image();
-    test.onerror = () => {
-      el.style.background = c.grad;
-      el.style.backgroundImage = 'none';
-      el.innerHTML = `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:52px;position:relative;z-index:2;">${c.icon}</div>`;
-    };
-    test.src = c.img;
-  }, 0);
-  return `<div id="${id}" class="${className}"></div>`;
+function getCoverURI(p) {
+  const topic = LESSON_COVERS[p.id] || 'nature';
+  const style = TOPIC_STYLE[topic] || TOPIC_STYLE.nature;
+  return buildSvgDataUri(style);
 }
 
 // ============================================================
-// LOCAL PERSIAN DICTIONARY (extended)
+// PERSIAN DICTIONARY + ONLINE FALLBACK
 // ============================================================
 const WORD_DICT = {
-  // Family & people
   'family':'خانواده','father':'پدر','dad':'بابا','mother':'مادر','mom':'مامان','brother':'برادر','sister':'خواهر',
   'grandfather':'پدربزرگ','grandmother':'مادربزرگ','son':'پسر','daughter':'دختر','children':'کودکان','child':'کودک',
   'man':'مرد','woman':'زن','boy':'پسر','girl':'دختر','people':'مردم','person':'شخص','friend':'دوست','friends':'دوستان',
   'neighbor':'همسایه','teacher':'معلم','student':'دانش‌آموز','doctor':'دکتر','nurse':'پرستار','driver':'راننده',
   'worker':'کارگر','manager':'مدیر','employee':'کارمند','waiter':'گارسون','customer':'مشتری',
-  // Time
   'today':'امروز','tomorrow':'فردا','yesterday':'دیروز','morning':'صبح','afternoon':'بعدازظهر','evening':'عصر',
   'night':'شب','week':'هفته','month':'ماه','year':'سال','day':'روز','hour':'ساعت','minute':'دقیقه','time':'زمان',
   'monday':'دوشنبه','tuesday':'سه‌شنبه','wednesday':'چهارشنبه','thursday':'پنج‌شنبه','friday':'جمعه','saturday':'شنبه','sunday':'یکشنبه',
   'summer':'تابستان','winter':'زمستان','spring':'بهار','autumn':'پاییز','fall':'پاییز',
-  // Home & food
   'house':'خانه','home':'خانه','room':'اتاق','bedroom':'اتاق خواب','kitchen':'آشپزخانه','bathroom':'حمام',
   'door':'در','window':'پنجره','wall':'دیوار','garden':'باغچه','yard':'حیاط','bed':'تخت','desk':'میز','chair':'صندلی','table':'میز',
   'lamp':'چراغ','sofa':'مبل','food':'غذا','meal':'وعده غذایی','breakfast':'صبحانه','lunch':'ناهار','dinner':'شام',
-  'bread':'نان','rice':'برنج','meat':'گوشت','chicken':'مرغ','fish':'ماهی','egg':'تخم‌مرغ','eggs':'تخم‌مرغها',
+  'bread':'نان','rice':'برنج','meat':'گوشت','chicken':'مرغ','fish':'ماهی','egg':'تخم‌مرغ','eggs':'تخم‌مرغ‌ها',
   'milk':'شیر','cheese':'پنیر','butter':'کره','fruit':'میوه','apple':'سیب','banana':'موز','orange':'پرتقال',
   'vegetable':'سبزی','tomato':'گوجه','potato':'سیب‌زمینی','onion':'پیاز','carrot':'هویج','pepper':'فلفل','salad':'سالاد',
   'soup':'سوپ','pizza':'پیتزا','sandwich':'ساندویچ','cake':'کیک','chocolate':'شکلات','sugar':'شکر','salt':'نمک',
   'water':'آب','tea':'چای','coffee':'قهوه','juice':'آب‌میوه','cup':'فنجان','glass':'لیوان','plate':'بشقاب','bowl':'کاسه',
-  // School & work
-  'school':'مدرسه','class':'کلاس','classroom':'کلاس درس','university':'دانشگاه','library':'کتابخانه','book':'کتاب','books':'کتابها',
+  'school':'مدرسه','class':'کلاس','classroom':'کلاس درس','university':'دانشگاه','library':'کتابخانه','book':'کتاب','books':'کتاب‌ها',
   'story':'داستان','letter':'نامه','word':'کلمه','language':'زبان','english':'انگلیسی','math':'ریاضی','homework':'تکلیف',
   'lesson':'درس','subject':'درس','exam':'امتحان','test':'آزمون','question':'سؤال','answer':'پاسخ',
   'office':'اداره','company':'شرکت','job':'شغل','work':'کار','meeting':'جلسه','interview':'مصاحبه','career':'حرفه','money':'پول','bank':'بانک','salary':'حقوق',
-  // Nature & weather
-  'park':'پارک','bench':'نیمکت','tree':'درخت','trees':'درختان','flower':'گل','flowers':'گلها','grass':'چمن','leaf':'برگ',
-  'forest':'جنگل','mountain':'کوه','mountains':'کوهها','hill':'تپه','river':'رود','lake':'دریاچه','sea':'دریا','ocean':'اقیانوس',
+  'park':'پارک','bench':'نیمکت','tree':'درخت','trees':'درختان','flower':'گل','flowers':'گل‌ها','grass':'چمن','leaf':'برگ',
+  'forest':'جنگل','mountain':'کوه','mountains':'کوه‌ها','hill':'تپه','river':'رود','lake':'دریاچه','sea':'دریا','ocean':'اقیانوس',
   'beach':'ساحل','wave':'موج','sand':'ماسه','sky':'آسمان','sun':'خورشید','moon':'ماه','star':'ستاره','stars':'ستاره‌ها',
   'cloud':'ابر','clouds':'ابرها','rain':'باران','snow':'برف','wind':'باد','storm':'طوفان','weather':'آب‌وهوا',
   'sunny':'آفتابی','cloudy':'ابری','rainy':'بارانی','snowy':'برفی','windy':'بادی','warm':'گرم','hot':'داغ','cold':'سرد',
-  // Animals
   'cat':'گربه','dog':'سگ','bird':'پرنده','horse':'اسب','cow':'گاو','sheep':'گوسفند','goat':'بز','pig':'خوک',
   'rabbit':'خرگوش','mouse':'موش','lion':'شیر','tiger':'ببر','elephant':'فیل','monkey':'میمون','bear':'خرس','wolf':'گرگ',
   'fox':'روباه','deer':'گوزن','snake':'مار','frog':'قورباغه','turtle':'لاک پشت','duck':'اردک','butterfly':'پروانه',
   'bee':'زنبور','ant':'مورچه','spider':'عنکبوت','animal':'حیوان','pet':'حیوان خانگی',
-  // Colors
   'red':'قرمز','blue':'آبی','green':'سبز','yellow':'زرد','black':'مشکی','white':'سفید','purple':'بنفش','pink':'صورتی','brown':'قهوه‌ای','grey':'خاکستری','gray':'خاکستری','color':'رنگ',
-  // Adjectives
   'big':'بزرگ','small':'کوچک','tall':'بلند','short':'کوتاه','long':'دراز','thin':'لاغر','fat':'چاق','young':'جوان','old':'پیر',
   'new':'جدید','good':'خوب','bad':'بد','best':'بهترین','better':'بهتر','nice':'قشنگ','beautiful':'زیبا','happy':'خوشحال',
   'sad':'غمگین','angry':'عصبانی','tired':'خسته','hungry':'گرسنه','thirsty':'تشنه','sick':'بیمار','healthy':'سالم',
@@ -105,7 +237,6 @@ const WORD_DICT = {
   'brave':'شجاع','quiet':'آرام','loud':'بلند','noisy':'پر سر و صدا','different':'متفاوت','same':'یکسان',
   'important':'مهم','interesting':'جالب','boring':'خسته‌کننده','wonderful':'شگفت‌انگیز','delicious':'خوشمزه',
   'sweet':'شیرین','sour':'ترش','fresh':'تازه','favorite':'موردعلاقه',
-  // Verbs (common)
   'go':'رفتن','come':'آمدن','get':'گرفتن','make':'ساختن','take':'گرفتن','see':'دیدن','know':'دانستن','think':'فکر کردن',
   'say':'گفتن','tell':'گفتن','give':'دادن','find':'پیدا کردن','want':'خواستن','need':'نیاز داشتن','use':'استفاده کردن',
   'try':'تلاش کردن','ask':'پرسیدن','work':'کار کردن','feel':'احساس کردن','leave':'ترک کردن','call':'صدا زدن',
@@ -128,20 +259,17 @@ const WORD_DICT = {
   'refuse':'رد کردن','accept':'قبول کردن','agree':'موافقت کردن','argue':'بحث کردن','explain':'توضیح دادن','describe':'توصیف کردن',
   'compare':'مقایسه کردن','consider':'در نظر گرفتن','imagine':'تصور کردن','realize':'متوجه شدن','notice':'توجه کردن',
   'recognize':'شناختن','appear':'ظاهر شدن','disappear':'ناپدید شدن',
-  // Travel & places
   'car':'ماشین','bus':'اتوبوس','train':'قطار','plane':'هواپیما','bicycle':'دوچرخه','bike':'دوچرخه','taxi':'تاکسی',
   'ship':'کشتی','boat':'قایق','ticket':'بلیت','airport':'فرودگاه','station':'ایستگاه','hotel':'هتل','restaurant':'رستوران',
   'shop':'مغازه','store':'فروشگاه','supermarket':'سوپرمارکت','market':'بازار','hospital':'بیمارستان','pharmacy':'داروخانه',
   'museum':'موزه','cinema':'سینما','street':'خیابان','road':'جاده','city':'شهر','town':'شهرک','village':'روستا','country':'کشور','world':'جهان',
-  // Tech & misc
   'computer':'رایانه','phone':'تلفن','internet':'اینترنت','website':'وبسایت','email':'ایمیل','online':'آنلاین',
-  'digital':'دیجیتال','technology':'تکنولوژی','robot':'ربات','machine':'ماشین','picture':'عکس','photos':'عکسها',
-  'book':'کتاب','music':'موسیقی','song':'آهنگ','movie':'فیلم','game':'بازی','sport':'ورزش','football':'فوتبال','ball':'توپ',
+  'digital':'دیجیتال','technology':'تکنولوژی','robot':'ربات','machine':'ماشین','picture':'عکس','photos':'عکس‌ها',
+  'music':'موسیقی','song':'آهنگ','movie':'فیلم','game':'بازی','sport':'ورزش','football':'فوتبال','ball':'توپ',
   'clothes':'لباس','shirt':'پیراهن','pants':'شلوار','jeans':'شلوار جین','shoes':'کفش','hat':'کلاه','jacket':'کاپشن',
   'umbrella':'چتر','bag':'کیف','wallet':'کیف پول','gift':'هدیه','birthday':'تولد','party':'مهمانی',
-  // Small words
-  'i':'من','you':'تو','he':'او','she':'او','it':'آن','we':'ما','they':'آنها','my':'مال من','your':'مال تو',
-  'his':'مال او','her':'مال او','our':'مال ما','their':'مال آنها','this':'این','that':'آن','these':'اینها','those':'آنها',
+  'i':'من','you':'تو','he':'او','she':'او','it':'آن','we':'ما','they':'آن‌ها','my':'مال من','your':'مال تو',
+  'his':'مال او','her':'مال او','our':'مال ما','their':'مال آن‌ها','this':'این','that':'آن','these':'این‌ها','those':'آن‌ها',
   'is':'است','am':'هستم','are':'هستند','was':'بود','were':'بودند','be':'بودن','been':'شده','have':'داشتن','has':'دارد',
   'had':'داشت','do':'انجام دادن','does':'انجام می‌دهد','did':'انجام داد','can':'می‌تواند','will':'خواهد','would':'می‌خواست',
   'should':'باید','could':'می‌توانست','may':'ممکن است','might':'شاید','must':'باید','not':'نه','no':'نه','yes':'بله',
@@ -165,9 +293,7 @@ const PHRASE_DICT = {
   'i have one brother and one sister':'من یک برادر و یک خواهر دارم',
   'we live in a big house':'ما در یک خانه بزرگ زندگی می‌کنیم',
   'i love my family very much':'من خانواده‌ام را خیلی دوست دارم',
-  'i go to school at eight o\'clock':'من ساعت هشت به مدرسه می‌روم',
-  'i play football with my friends there':'من آنجا با دوستانم فوتبال بازی می‌کنم',
-  'my favorite food is pizza':'غذای موردعلاقه من پیتزا است'
+  'i go to school at eight o\'clock':'من ساعت هشت به مدرسه می‌روم'
 };
 
 function localWordMeaning(w) {
@@ -179,15 +305,11 @@ function localSentenceMeaning(sent) {
   const lower = sent.toLowerCase().replace(/[.?!,]/g, '').trim();
   for (const k in PHRASE_DICT) if (lower.includes(k)) return PHRASE_DICT[k];
   const parts = sent.split(/\s+/).map(w => WORD_DICT[w.toLowerCase().replace(/[^a-z']/g,'')]).filter(Boolean);
-  if (parts.length >= sent.split(/\s+/).length * 0.5) return parts.join(' ');
+  if (parts.length >= sent.split(/\s+/).length * 0.6) return parts.join(' ');
   return null;
 }
 
-// ============================================================
-// ONLINE TRANSLATION (MyMemory API — free, no key)
-// ============================================================
 const transCache = {};
-
 async function onlineTranslate(text) {
   const key = text.toLowerCase().trim();
   if (transCache[key]) return transCache[key];
@@ -196,10 +318,7 @@ async function onlineTranslate(text) {
     const res = await fetch(url);
     const data = await res.json();
     const tr = data?.responseData?.translatedText;
-    if (tr && tr.toLowerCase() !== key) {
-      transCache[key] = tr;
-      return tr;
-    }
+    if (tr && tr.toLowerCase() !== key) { transCache[key] = tr; return tr; }
   } catch (e) {}
   return null;
 }
@@ -207,7 +326,6 @@ async function onlineTranslate(text) {
 async function getWordMeaning(word) {
   const local = localWordMeaning(word);
   if (local) return local;
-  // fallback: online
   const online = await onlineTranslate(word);
   return online || '—';
 }
@@ -220,7 +338,7 @@ async function getSentenceMeaning(sent) {
 }
 
 // ============================================================
-// State
+// STATE
 // ============================================================
 const state = {
   page: 'home',
@@ -228,24 +346,16 @@ const state = {
   activePassage: null,
   storyTab: 'story',
   showTranslation: false,
-  quizIndex: 0,
-  quizAnswers: [],
-  quizSelected: null,
+  quizIndex: 0, quizAnswers: [], quizSelected: null,
   xp: parseInt(localStorage.getItem('xp') || '0'),
   completed: JSON.parse(localStorage.getItem('completed') || '[]'),
   favorites: JSON.parse(localStorage.getItem('favorites') || '[]'),
   vocabPacks: JSON.parse(localStorage.getItem('vocabPacks') || '{"easy":[],"okay":[],"hard":[]}'),
   settings: JSON.parse(localStorage.getItem('settings') || '{"visualAid":true,"largeFont":false,"darkMode":true}'),
-  data: {},
-  loading: true,
-  audioPlaying: false,
-  audioSpeed: 1,
-  audioLoop: false,
+  data: {}, loading: true,
+  audioPlaying: false, audioSpeed: 1, audioLoop: false,
   readingSentenceIdx: -1,
-  trainingView: 'packs',
-  trainingPack: 'easy',
-  flashIndex: 0,
-  flashRevealed: false,
+  trainingView: 'packs', trainingPack: 'easy', flashIndex: 0, flashRevealed: false,
   libraryView: 'root',
   hideLearned: false
 };
@@ -465,9 +575,10 @@ function renderHome() {
 function renderStoryCard(p) {
   const isFav = state.favorites.includes(p.id);
   const preview = p.text.slice(0, 120) + '...';
+  const cover = getCoverURI(p);
   return `
     <div class="story-card" data-open="${p.id}">
-      ${imageHtml(p, 'story-cover')}
+      <div class="story-cover" style="background-image:url('${cover}');background-size:cover;background-position:center;"></div>
       <div class="story-body">
         <h3>${p.title}</h3>
         <p>${preview}</p>
@@ -516,11 +627,11 @@ function renderReading() {
   if (!p) { state.page = 'home'; render(); return; }
   const isFav = state.favorites.includes(p.id);
   const isLearned = state.completed.includes(p.id);
+  const cover = getCoverURI(p);
 
   app.innerHTML = `
-    <div class="reader-hero" style="position:relative;overflow:hidden;">
-      <div id="readerHeroImg" style="position:absolute;inset:0;background-size:cover;background-position:center;"></div>
-      <div class="reader-top-bar" style="position:relative;z-index:3;">
+    <div class="reader-hero" style="background-image:url('${cover}');background-size:cover;background-position:center;position:relative;">
+      <div class="reader-top-bar">
         <div class="left"><button class="back-circle" id="backBtn">‹</button></div>
         <div class="right">
           <button class="pill-btn ${isLearned ? 'learned' : ''}" id="markLearnedBtn">✓ ${isLearned ? 'Learned' : 'Mark as learned'}</button>
@@ -535,23 +646,6 @@ function renderReading() {
     </div>
     <div id="tabContent"></div>
   `;
-
-  // Load hero image
-  const c = getCoverData(p);
-  const hero = document.getElementById('readerHeroImg');
-  if (hero) {
-    hero.style.backgroundImage = `url('${c.img}')`;
-    const test = new Image();
-    test.onerror = () => {
-      hero.style.background = c.grad;
-      hero.style.backgroundImage = 'none';
-      hero.style.display = 'flex';
-      hero.style.alignItems = 'center';
-      hero.style.justifyContent = 'center';
-      hero.innerHTML = `<span style="font-size:64px;position:relative;z-index:2;">${c.icon}</span>`;
-    };
-    test.src = c.img;
-  }
 
   document.getElementById('backBtn').addEventListener('click', () => { stopSpeech(); state.page = 'home'; render(); });
   document.getElementById('markLearnedBtn').addEventListener('click', () => {
@@ -589,7 +683,6 @@ function renderTabContent(isFav) {
     const sentencesWrap = document.getElementById('sentencesWrap');
     sentencesWrap.innerHTML = sentences.map((s, i) => renderSentenceBlock(s, i)).join('');
     attachSentenceEvents();
-    // Fill translations asynchronously
     fillSentenceTranslations(sentences);
     document.getElementById('eyeBtn').addEventListener('click', () => {
       state.showTranslation = !state.showTranslation;
@@ -670,13 +763,12 @@ function playSentenceOnly(idx) {
 }
 
 // ============================================================
-// Word Popup — SHOWS PERSIAN MEANING (not English)
+// Word popup (Persian meaning)
 // ============================================================
 async function showWordPopup(word, el) {
   document.querySelectorAll('.word.active').forEach(x => x.classList.remove('active'));
   el.classList.add('active');
   const currentPack = findWordPack(word.toLowerCase());
-
   modalRoot.innerHTML = `
     <div class="word-popup">
       <div class="wp-head">
@@ -693,11 +785,9 @@ async function showWordPopup(word, el) {
     </div>
   `;
   document.getElementById('wpCloseBtn').addEventListener('click', closeWordPopup);
-
   const meaning = await getWordMeaning(word);
   const el2 = document.getElementById('wpMeaningEl');
   if (el2) el2.textContent = meaning;
-
   document.querySelectorAll('.wp-pack-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       addWordToPack(btn.dataset.pack, word, meaning);
@@ -712,14 +802,12 @@ function closeWordPopup() {
 }
 
 function packName(code) { return { easy:'Easy', okay:'Okay', hard:'Hard' }[code] || code; }
-
 function findWordPack(word) {
   for (const pack in state.vocabPacks) {
     if (state.vocabPacks[pack].some(v => v.word.toLowerCase() === word.toLowerCase())) return pack;
   }
   return null;
 }
-
 function addWordToPack(pack, word, meaning) {
   for (const k in state.vocabPacks) {
     state.vocabPacks[k] = state.vocabPacks[k].filter(v => v.word.toLowerCase() !== word.toLowerCase());
@@ -764,7 +852,6 @@ function renderQuizTab(wrap) {
     else { state.quizIndex++; state.quizSelected = null; renderQuizTab(wrap); }
   });
 }
-
 function checkAnswer(wrap, q) {
   state.quizAnswers.push(state.quizSelected);
   wrap.querySelectorAll('.option-btn').forEach((el, i) => {
@@ -777,7 +864,6 @@ function checkAnswer(wrap, q) {
   btn.textContent = state.quizIndex < state.activePassage.questions.length - 1 ? 'Next question' : 'See result';
   btn.disabled = false;
 }
-
 function finishQuiz(wrap) {
   const p = state.activePassage;
   const correct = state.quizAnswers.filter((a, i) => a === p.questions[i].correctIndex).length;
@@ -801,8 +887,7 @@ function finishQuiz(wrap) {
     </div>
   `;
   document.getElementById('retryQuizBtn').addEventListener('click', () => {
-    state.quizIndex = 0; state.quizAnswers = []; state.quizSelected = null;
-    renderQuizTab(wrap);
+    state.quizIndex = 0; state.quizAnswers = []; state.quizSelected = null; renderQuizTab(wrap);
   });
   document.getElementById('backHomeFromQuiz').addEventListener('click', () => { state.page = 'home'; render(); });
 }
@@ -827,7 +912,6 @@ function renderKeywordsTab(wrap) {
       `).join('')}
     </div>
   `;
-  // Fill meanings online for missing ones
   keyWords.forEach(async (w) => {
     if (localWordMeaning(w)) return;
     const m = await getWordMeaning(w);
@@ -837,25 +921,19 @@ function renderKeywordsTab(wrap) {
   document.getElementById('startSprintBtn').addEventListener('click', () => startKeywordSprint(keyWords));
   wrap.querySelectorAll('[data-speak]').forEach(btn => {
     btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      stopSpeech();
+      e.stopPropagation(); stopSpeech();
       const u = new SpeechSynthesisUtterance(btn.dataset.speak);
-      u.lang = 'en-US'; u.rate = 0.85;
-      speechSynth.speak(u);
+      u.lang = 'en-US'; u.rate = 0.85; speechSynth.speak(u);
     });
   });
-  wrap.querySelectorAll('.keyword-item').forEach(item => {
-    item.addEventListener('click', () => showWordPopup(item.dataset.kw, item));
-  });
+  wrap.querySelectorAll('.keyword-item').forEach(item => item.addEventListener('click', () => showWordPopup(item.dataset.kw, item)));
 }
-
 function extractKeyWords(text) {
   const stop = new Set(['the','a','an','and','or','but','in','on','at','to','for','of','with','from','is','am','are','was','were','be','been','being','have','has','had','do','does','did','i','you','he','she','it','we','they','this','that','these','those','my','your','his','her','its','our','their','not','no','yes','so','if','as','by','into','about','up','down','out','over','under','then','than','when','where','why','how','what','who','which','can','will','would','could','should','may','might','must','there','here','all','some','any','many','much','more','most','one','two','three','four','five','six','seven','eight','nine','ten']);
   const counts = {};
   text.toLowerCase().match(/[a-z']{4,}/g)?.forEach(w => { if (!stop.has(w)) counts[w] = (counts[w] || 0) + 1; });
   return Object.entries(counts).sort((a,b) => b[1]-a[1]).slice(0, 8).map(([w]) => w);
 }
-
 async function startKeywordSprint(keyWords) {
   const wrap = document.getElementById('tabContent');
   let idx = 0;
@@ -967,7 +1045,6 @@ function renderTraining() {
     render();
   });
 }
-
 function renderFlashcard() {
   const list = state.vocabPacks[state.trainingPack] || [];
   const current = list[state.flashIndex];
@@ -1051,7 +1128,4 @@ function renderLibrary() {
   document.getElementById('libLearnedCard').addEventListener('click', () => { state.libraryView = 'learned'; render(); });
 }
 
-// ============================================================
-// GO
-// ============================================================
 init();
