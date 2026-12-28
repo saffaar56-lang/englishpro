@@ -1,5 +1,8 @@
 // ============================================================
-// EnglishPro — Readle Clone + Smart Topic Images + Audio Highlight
+// EnglishPro — Final Readle Clone
+// - Fixed images from covers.js
+// - Online translation (MyMemory) + local fallback
+// - Word popup shows PERSIAN meaning (never English)
 // ============================================================
 
 const app = document.getElementById('app');
@@ -11,263 +14,136 @@ const LEVELS = ['A1','A2','B1','B2','C1','C2'];
 const LEVEL_NAMES = {A1:'مبتدی',A2:'مقدماتی',B1:'متوسط',B2:'متوسط بالا',C1:'پیشرفته',C2:'عالی'};
 
 // ============================================================
-// SMART IMAGE SYSTEM — topic-based Unsplash images
+// IMAGE — from covers.js (per lesson) with gradient fallback
 // ============================================================
-const TOPIC_IMAGES = {
-  family: [
-    'https://images.unsplash.com/photo-1511895426328-dc8714191300?w=900&q=80',
-    'https://images.unsplash.com/photo-1609220136736-443140cffec6?w=900&q=80'
-  ],
-  park: [
-    'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900&q=80',
-    'https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=900&q=80'
-  ],
-  school: [
-    'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=900&q=80',
-    'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900&q=80'
-  ],
-  food: [
-    'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=900&q=80',
-    'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&q=80'
-  ],
-  weather: [
-    'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&q=80',
-    'https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=900&q=80'
-  ],
-  clothes: [
-    'https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=900&q=80',
-    'https://images.unsplash.com/photo-1445205170230-053b83016050?w=900&q=80'
-  ],
-  shopping: [
-    'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=900&q=80',
-    'https://images.unsplash.com/photo-1542838132-92c53300491e?w=900&q=80'
-  ],
-  birthday: [
-    'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=900&q=80',
-    'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=900&q=80'
-  ],
-  restaurant: [
-    'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=900&q=80',
-    'https://images.unsplash.com/photo-1552566626-52f8b828add9?w=900&q=80'
-  ],
-  travel: [
-    'https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=900&q=80',
-    'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=900&q=80'
-  ],
-  mountain: [
-    'https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=80',
-    'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80'
-  ],
-  tea: [
-    'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=900&q=80',
-    'https://images.unsplash.com/photo-1564890369478-c89ca6d9cde9?w=900&q=80'
-  ],
-  ocean: [
-    'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900&q=80',
-    'https://images.unsplash.com/photo-1439405326854-014607f694d7?w=900&q=80'
-  ],
-  books: [
-    'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900&q=80',
-    'https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?w=900&q=80'
-  ],
-  technology: [
-    'https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&q=80',
-    'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&q=80'
-  ],
-  science: [
-    'https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=900&q=80',
-    'https://images.unsplash.com/photo-1507413245164-6160d8298b31?w=900&q=80'
-  ],
-  earth: [
-    'https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=900&q=80',
-    'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&q=80'
-  ],
-  health: [
-    'https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=900&q=80',
-    'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&q=80'
-  ],
-  sports: [
-    'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=900&q=80',
-    'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=900&q=80'
-  ],
-  music: [
-    'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=900&q=80',
-    'https://images.unsplash.com/photo-1507838153414-b4b713384a76?w=900&q=80'
-  ],
-  space: [
-    'https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900&q=80',
-    'https://images.unsplash.com/photo-1614728263952-84ea256f9679?w=900&q=80'
-  ],
-  city: [
-    'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=900&q=80',
-    'https://images.unsplash.com/photo-1514565131-fce0801e5785?w=900&q=80'
-  ],
-  history: [
-    'https://images.unsplash.com/photo-1461360370896-922624d12aa1?w=900&q=80',
-    'https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=900&q=80'
-  ],
-  art: [
-    'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=900&q=80',
-    'https://images.unsplash.com/photo-1531913764164-f85c52e6e654?w=900&q=80'
-  ],
-  nature: [
-    'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=900&q=80',
-    'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=80'
-  ],
-  animals: [
-    'https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=900&q=80',
-    'https://images.unsplash.com/photo-1517849845537-4d257902454a?w=900&q=80'
-  ],
-  work: [
-    'https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?w=900&q=80',
-    'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=900&q=80'
-  ],
-  money: [
-    'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=900&q=80',
-    'https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?w=900&q=80'
-  ],
-  social: [
-    'https://images.unsplash.com/photo-1611262588024-d12430b98920?w=900&q=80',
-    'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=900&q=80'
-  ],
-  environment: [
-    'https://images.unsplash.com/photo-1497436072909-f5e4be1713c0?w=900&q=80',
-    'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900&q=80'
-  ],
-  energy: [
-    'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=900&q=80',
-    'https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=900&q=80'
-  ],
-  philosophy: [
-    'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=900&q=80',
-    'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=900&q=80'
-  ],
-  psychology: [
-    'https://images.unsplash.com/photo-1509909756405-be0199881695?w=900&q=80',
-    'https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=900&q=80'
-  ],
-  business: [
-    'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=900&q=80',
-    'https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=900&q=80'
-  ]
-};
-
-const DEFAULT_IMAGES = [
-  'https://images.unsplash.com/photo-1519681393784-d120267933ba?w=900&q=80',
-  'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=80',
-  'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=80',
-  'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=900&q=80',
-  'https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=900&q=80'
-];
-
-// Keywords to detect topic from title + text
-const TOPIC_KEYWORDS = {
-  family: ['family','father','mother','brother','sister','grandfather','grandmother','parents','children','dad','mom'],
-  park: ['park','bench','picnic','playground','swings','walk'],
-  school: ['school','classroom','teacher','student','lesson','homework','class','library'],
-  food: ['food','pizza','soup','cook','restaurant','kitchen','breakfast','lunch','dinner','meal','sandwich','bread','cheese','fruit','salad','rice','chicken'],
-  weather: ['weather','rain','rainy','sunny','cloudy','snow','storm','wind','sky','warm','cold'],
-  clothes: ['clothes','shirt','jacket','jeans','shoes','hat','dress','sweater'],
-  shopping: ['shopping','supermarket','buy','market','wallet','money','pay','shop','store','customer'],
-  birthday: ['birthday','party','cake','gift','celebrate','candles'],
-  restaurant: ['restaurant','waiter','menu','order','bill','dinner','lunch'],
-  travel: ['travel','trip','journey','vacation','holiday','hotel','airport','beach','visit','tour'],
-  mountain: ['mountain','hike','climb','peak','camp','tent','cave','storm'],
-  tea: ['tea','teacup','caffeine','herbal','beverage'],
-  ocean: ['ocean','sea','beach','wave','swim','island','marine','fish','coral'],
-  books: ['book','read','library','story','novel','author','writing','literature'],
-  technology: ['computer','internet','technology','digital','software','online','phone','app','website','email','robot','ai','artificial intelligence','machine'],
-  science: ['science','scientist','research','experiment','physics','chemistry','biology','data','discovery'],
-  earth: ['earth','planet','climate','global','environment','nature','ecosystem','atmosphere'],
-  health: ['health','doctor','hospital','medicine','sick','disease','flu','fever','body','exercise'],
-  sports: ['football','sport','match','game','goal','team','player','soccer','basketball','swim','run','exercise'],
-  music: ['music','song','sing','instrument','piano','guitar','band','melody'],
-  space: ['space','planet','star','galaxy','astronaut','moon','rocket','mars','universe'],
-  city: ['city','urban','street','building','traffic','road','town','village','subway','metro'],
-  history: ['history','ancient','century','empire','king','queen','war','revolution','civilization'],
-  art: ['art','painting','artist','museum','gallery','draw','sculpture','portrait'],
-  nature: ['nature','forest','tree','flower','garden','green','wildlife'],
-  animals: ['pet','cat','dog','bird','animal','wildlife','horse','sheep','farm'],
-  work: ['work','job','office','company','career','business','meeting','interview','interviewer','manager','employee'],
-  money: ['money','bank','finance','economy','economic','income','salary','invest','tax','wealth','budget'],
-  social: ['social','media','facebook','instagram','twitter','network','community'],
-  environment: ['environment','climate','pollution','recycle','waste','plastic','ecosystem','greenhouse'],
-  energy: ['energy','renewable','solar','wind','electric','power','fuel','fossil','oil','coal'],
-  philosophy: ['philosophy','philosopher','stoic','stoicism','existential','ethics','moral','reason','logic','mind','consciousness'],
-  psychology: ['psychology','psychologist','procrastination','happiness','emotion','behavior','stress','habit','mind','brain'],
-  business: ['business','globalization','economics','market','trade','investment','industry']
-};
-
-function detectTopic(passage) {
-  const text = (passage.title + ' ' + passage.text + ' ' + (passage.keyVocabulary || []).join(' ')).toLowerCase();
-  let bestTopic = null;
-  let bestScore = 0;
-
-  for (const topic in TOPIC_KEYWORDS) {
-    let score = 0;
-    TOPIC_KEYWORDS[topic].forEach(kw => {
-      const matches = (text.match(new RegExp('\\b' + kw, 'g')) || []).length;
-      score += matches;
-      if (passage.title.toLowerCase().includes(kw)) score += 3;
-    });
-    if (score > bestScore) {
-      bestScore = score;
-      bestTopic = topic;
-    }
-  }
-  return bestScore > 0 ? bestTopic : null;
+function getCoverData(p) {
+  const c = (window.LESSON_COVERS || {})[p.id];
+  if (c) return c;
+  return {
+    img: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=80',
+    grad: 'linear-gradient(135deg,#334155,#64748B)',
+    icon: '📖'
+  };
 }
 
-function getCoverFor(passage) {
-  const topic = detectTopic(passage);
-  if (topic && TOPIC_IMAGES[topic]) {
-    const arr = TOPIC_IMAGES[topic];
-    return arr[hashString(passage.id) % arr.length];
-  }
-  return DEFAULT_IMAGES[hashString(passage.id) % DEFAULT_IMAGES.length];
-}
-
-function hashString(s) {
-  let h = 0;
-  for (let i = 0; i < s.length; i++) h = (h * 31 + s.charCodeAt(i)) | 0;
-  return Math.abs(h);
+function imageHtml(p, className) {
+  const c = getCoverData(p);
+  const id = 'img_' + Math.random().toString(36).slice(2, 8);
+  setTimeout(() => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    el.style.backgroundImage = `url('${c.img}')`;
+    // fallback to gradient+icon if image fails
+    const test = new Image();
+    test.onerror = () => {
+      el.style.background = c.grad;
+      el.style.backgroundImage = 'none';
+      el.innerHTML = `<div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:52px;position:relative;z-index:2;">${c.icon}</div>`;
+    };
+    test.src = c.img;
+  }, 0);
+  return `<div id="${id}" class="${className}"></div>`;
 }
 
 // ============================================================
-// Dictionary
+// LOCAL PERSIAN DICTIONARY (extended)
 // ============================================================
 const WORD_DICT = {
-  'hello':'سلام','hi':'سلام','name':'نام','family':'خانواده','father':'پدر','mother':'مادر',
-  'brother':'برادر','sister':'خواهر','teacher':'معلم','doctor':'دکتر','small':'کوچک','big':'بزرگ',
-  'house':'خانه','love':'عشق/دوست داشتن','wake':'بیدار شدن','morning':'صبح','face':'صورت',
-  'brush':'مسواک زدن','teeth':'دندان‌ها','eat':'خوردن','breakfast':'صبحانه','bread':'نان','cheese':'پنیر',
-  'school':'مدرسه','study':'مطالعه کردن','english':'انگلیسی','math':'ریاضی','home':'خانه',
-  'afternoon':'بعدازظهر','homework':'تکلیف','evening':'عصر','watch':'تماشا کردن','read':'خواندن',
-  'book':'کتاب','bed':'تخت','go':'رفتن','seven':'هفت','eight':'هشت','ten':'ده','friend':'دوست',
-  'friends':'دوستان','tall':'قدبلند','thin':'لاغر','hair':'مو','kind':'مهربان',
-  'funny':'بامزه','play':'بازی کردن','football':'فوتبال','friday':'جمعه','help':'کمک کردن',
-  'park':'پارک','green':'سبز','trees':'درختان','flowers':'گل‌ها','children':'کودکان',
-  'bench':'نیمکت','picnic':'پیک‌نیک','sandwiches':'ساندویچ','juice':'آب‌میوه','kitchen':'آشپزخانه',
-  'room':'اتاق','bedroom':'اتاق خواب','clean':'تمیز','cook':'پختن','food':'غذا','window':'پنجره',
-  'garden':'باغچه','grow':'کاشتن','favorite':'موردعلاقه','pizza':'پیتزا','tomato':'گوجه',
-  'pepper':'فلفل','delicious':'خوشمزه','weather':'آب‌وهوا','sunny':'آفتابی','warm':'گرم',
-  'sky':'آسمان','blue':'آبی','clear':'صاف','sun':'خورشید','umbrella':'چتر','shirt':'پیراهن',
-  'clothes':'لباس‌ها','jeans':'شلوار جین','white':'سفید','winter':'زمستان','jacket':'کاپشن',
-  'black':'مشکی','shoes':'کفش','red':'قرمز','hat':'کلاه','cold':'سرد','supermarket':'سوپرمارکت',
-  'sunday':'یکشنبه','milk':'شیر','eggs':'تخم‌مرغ','fruit':'میوه','fresh':'تازه','hot':'داغ',
-  'sweet':'شیرین','birthday':'تولد','year':'سال','party':'مهمانی','cake':'کیک',
-  'chocolate':'شکلات','gift':'هدیه','bicycle':'دوچرخه','happy':'خوشحال','today':'امروز',
-  'busy':'شلوغ','late':'دیر','time':'زمان','bus':'اتوبوس','wait':'منتظر ماندن','arrive':'رسیدن',
-  'class':'کلاس','start':'شروع کردن','tomorrow':'فردا','early':'زود','lamp':'چراغ','desk':'میز',
-  'wall':'دیوار','picture':'عکس','letter':'نامه','dear':'عزیز','fine':'خوب','new':'جدید',
-  'city':'شهر','many':'بسیار','old':'قدیمی','soon':'به‌زودی','summer':'تابستان','visit':'دیدار کردن',
-  'restaurant':'رستوران','waiter':'گارسون','menu':'منو','rice':'برنج','chicken':'مرغ','salad':'سالاد',
-  'orange':'پرتقال','pay':'پرداخت کردن','bill':'صورت‌حساب','car':'ماشین','england':'انگلستان',
-  'patient':'صبور','slowly':'آهسته','clearly':'واضح','games':'بازی‌ها','subject':'درس',
-  'rain':'باران','rainy':'بارانی','grey':'خاکستری','stay':'ماندن','computer':'رایانه',
-  'listen':'گوش دادن','music':'موسیقی','soup':'سوپ','quiet':'آرام','weekend':'آخر هفته',
-  'sleep':'خوابیدن','grandmother':'مادربزرگ','cookies':'شیرینی‌ها','movie':'فیلم','bell':'زنگ',
-  'basket':'سبد','ride':'سوار شدن','helmet':'کلاه‌ایمنی','thing':'چیز'
+  // Family & people
+  'family':'خانواده','father':'پدر','dad':'بابا','mother':'مادر','mom':'مامان','brother':'برادر','sister':'خواهر',
+  'grandfather':'پدربزرگ','grandmother':'مادربزرگ','son':'پسر','daughter':'دختر','children':'کودکان','child':'کودک',
+  'man':'مرد','woman':'زن','boy':'پسر','girl':'دختر','people':'مردم','person':'شخص','friend':'دوست','friends':'دوستان',
+  'neighbor':'همسایه','teacher':'معلم','student':'دانش‌آموز','doctor':'دکتر','nurse':'پرستار','driver':'راننده',
+  'worker':'کارگر','manager':'مدیر','employee':'کارمند','waiter':'گارسون','customer':'مشتری',
+  // Time
+  'today':'امروز','tomorrow':'فردا','yesterday':'دیروز','morning':'صبح','afternoon':'بعدازظهر','evening':'عصر',
+  'night':'شب','week':'هفته','month':'ماه','year':'سال','day':'روز','hour':'ساعت','minute':'دقیقه','time':'زمان',
+  'monday':'دوشنبه','tuesday':'سه‌شنبه','wednesday':'چهارشنبه','thursday':'پنج‌شنبه','friday':'جمعه','saturday':'شنبه','sunday':'یکشنبه',
+  'summer':'تابستان','winter':'زمستان','spring':'بهار','autumn':'پاییز','fall':'پاییز',
+  // Home & food
+  'house':'خانه','home':'خانه','room':'اتاق','bedroom':'اتاق خواب','kitchen':'آشپزخانه','bathroom':'حمام',
+  'door':'در','window':'پنجره','wall':'دیوار','garden':'باغچه','yard':'حیاط','bed':'تخت','desk':'میز','chair':'صندلی','table':'میز',
+  'lamp':'چراغ','sofa':'مبل','food':'غذا','meal':'وعده غذایی','breakfast':'صبحانه','lunch':'ناهار','dinner':'شام',
+  'bread':'نان','rice':'برنج','meat':'گوشت','chicken':'مرغ','fish':'ماهی','egg':'تخم‌مرغ','eggs':'تخم‌مرغها',
+  'milk':'شیر','cheese':'پنیر','butter':'کره','fruit':'میوه','apple':'سیب','banana':'موز','orange':'پرتقال',
+  'vegetable':'سبزی','tomato':'گوجه','potato':'سیب‌زمینی','onion':'پیاز','carrot':'هویج','pepper':'فلفل','salad':'سالاد',
+  'soup':'سوپ','pizza':'پیتزا','sandwich':'ساندویچ','cake':'کیک','chocolate':'شکلات','sugar':'شکر','salt':'نمک',
+  'water':'آب','tea':'چای','coffee':'قهوه','juice':'آب‌میوه','cup':'فنجان','glass':'لیوان','plate':'بشقاب','bowl':'کاسه',
+  // School & work
+  'school':'مدرسه','class':'کلاس','classroom':'کلاس درس','university':'دانشگاه','library':'کتابخانه','book':'کتاب','books':'کتابها',
+  'story':'داستان','letter':'نامه','word':'کلمه','language':'زبان','english':'انگلیسی','math':'ریاضی','homework':'تکلیف',
+  'lesson':'درس','subject':'درس','exam':'امتحان','test':'آزمون','question':'سؤال','answer':'پاسخ',
+  'office':'اداره','company':'شرکت','job':'شغل','work':'کار','meeting':'جلسه','interview':'مصاحبه','career':'حرفه','money':'پول','bank':'بانک','salary':'حقوق',
+  // Nature & weather
+  'park':'پارک','bench':'نیمکت','tree':'درخت','trees':'درختان','flower':'گل','flowers':'گلها','grass':'چمن','leaf':'برگ',
+  'forest':'جنگل','mountain':'کوه','mountains':'کوهها','hill':'تپه','river':'رود','lake':'دریاچه','sea':'دریا','ocean':'اقیانوس',
+  'beach':'ساحل','wave':'موج','sand':'ماسه','sky':'آسمان','sun':'خورشید','moon':'ماه','star':'ستاره','stars':'ستاره‌ها',
+  'cloud':'ابر','clouds':'ابرها','rain':'باران','snow':'برف','wind':'باد','storm':'طوفان','weather':'آب‌وهوا',
+  'sunny':'آفتابی','cloudy':'ابری','rainy':'بارانی','snowy':'برفی','windy':'بادی','warm':'گرم','hot':'داغ','cold':'سرد',
+  // Animals
+  'cat':'گربه','dog':'سگ','bird':'پرنده','horse':'اسب','cow':'گاو','sheep':'گوسفند','goat':'بز','pig':'خوک',
+  'rabbit':'خرگوش','mouse':'موش','lion':'شیر','tiger':'ببر','elephant':'فیل','monkey':'میمون','bear':'خرس','wolf':'گرگ',
+  'fox':'روباه','deer':'گوزن','snake':'مار','frog':'قورباغه','turtle':'لاک پشت','duck':'اردک','butterfly':'پروانه',
+  'bee':'زنبور','ant':'مورچه','spider':'عنکبوت','animal':'حیوان','pet':'حیوان خانگی',
+  // Colors
+  'red':'قرمز','blue':'آبی','green':'سبز','yellow':'زرد','black':'مشکی','white':'سفید','purple':'بنفش','pink':'صورتی','brown':'قهوه‌ای','grey':'خاکستری','gray':'خاکستری','color':'رنگ',
+  // Adjectives
+  'big':'بزرگ','small':'کوچک','tall':'بلند','short':'کوتاه','long':'دراز','thin':'لاغر','fat':'چاق','young':'جوان','old':'پیر',
+  'new':'جدید','good':'خوب','bad':'بد','best':'بهترین','better':'بهتر','nice':'قشنگ','beautiful':'زیبا','happy':'خوشحال',
+  'sad':'غمگین','angry':'عصبانی','tired':'خسته','hungry':'گرسنه','thirsty':'تشنه','sick':'بیمار','healthy':'سالم',
+  'strong':'قوی','weak':'ضعیف','fast':'سریع','slow':'آهسته','easy':'آسان','difficult':'سخت','hard':'سخت','soft':'نرم',
+  'clean':'تمیز','dirty':'کثیف','full':'پر','empty':'خالی','expensive':'گران','cheap':'ارزان','rich':'ثروتمند','poor':'فقیر',
+  'early':'زود','late':'دیر','ready':'آماده','busy':'شلوغ','free':'آزاد','kind':'مهربان','funny':'بامزه','smart':'باهوش',
+  'brave':'شجاع','quiet':'آرام','loud':'بلند','noisy':'پر سر و صدا','different':'متفاوت','same':'یکسان',
+  'important':'مهم','interesting':'جالب','boring':'خسته‌کننده','wonderful':'شگفت‌انگیز','delicious':'خوشمزه',
+  'sweet':'شیرین','sour':'ترش','fresh':'تازه','favorite':'موردعلاقه',
+  // Verbs (common)
+  'go':'رفتن','come':'آمدن','get':'گرفتن','make':'ساختن','take':'گرفتن','see':'دیدن','know':'دانستن','think':'فکر کردن',
+  'say':'گفتن','tell':'گفتن','give':'دادن','find':'پیدا کردن','want':'خواستن','need':'نیاز داشتن','use':'استفاده کردن',
+  'try':'تلاش کردن','ask':'پرسیدن','work':'کار کردن','feel':'احساس کردن','leave':'ترک کردن','call':'صدا زدن',
+  'keep':'نگه داشتن','begin':'شروع کردن','start':'شروع کردن','stop':'توقف','talk':'صحبت کردن','speak':'صحبت کردن',
+  'listen':'گوش دادن','read':'خواندن','write':'نوشتن','walk':'راه رفتن','run':'دویدن','sit':'نشستن','stand':'ایستادن',
+  'sleep':'خوابیدن','wake':'بیدار شدن','eat':'خوردن','drink':'نوشیدن','cook':'پختن','wash':'شستن','clean':'تمیز کردن',
+  'buy':'خریدن','sell':'فروختن','pay':'پرداخت کردن','help':'کمک کردن','learn':'یاد گرفتن','study':'مطالعه کردن',
+  'teach':'درس دادن','play':'بازی کردن','watch':'تماشا کردن','look':'نگاه کردن','open':'باز کردن','close':'بستن',
+  'live':'زندگی کردن','love':'عشق','like':'دوست داشتن','hate':'متنفر بودن','smile':'لبخند زدن','laugh':'خندیدن','cry':'گریه کردن',
+  'wait':'منتظر ماندن','arrive':'رسیدن','return':'برگشتن','visit':'دیدار کردن','travel':'سفر کردن','drive':'رانندگی کردن',
+  'ride':'سوار شدن','fly':'پرواز کردن','swim':'شنا کردن','climb':'بالا رفتن','fall':'افتادن','break':'شکستن','cut':'بریدن',
+  'carry':'حمل کردن','bring':'آوردن','send':'فرستادن','show':'نشان دادن','hold':'نگه داشتن','move':'حرکت کردن',
+  'change':'تغییر دادن','grow':'رشد کردن','die':'مردن','stay':'ماندن','become':'شدن','happen':'اتفاق افتادن',
+  'remember':'به یاد آوردن','forget':'فراموش کردن','understand':'فهمیدن','decide':'تصمیم گرفتن','choose':'انتخاب کردن',
+  'believe':'باور داشتن','hope':'امید داشتن','wish':'آرزو کردن','plan':'برنامه‌ریزی','prepare':'آماده کردن','finish':'تمام کردن',
+  'continue':'ادامه دادن','join':'پیوستن','meet':'ملاقات کردن','introduce':'معرفی کردن','share':'به اشتراک گذاشتن',
+  'save':'ذخیره کردن','protect':'محافظت کردن','destroy':'نابود کردن','build':'ساختن','create':'خلق کردن',
+  'discover':'کشف کردن','explore':'کاوش کردن','improve':'بهبود دادن','develop':'توسعه دادن','produce':'تولید کردن',
+  'reduce':'کاهش دادن','increase':'افزایش دادن','cause':'ایجاد کردن','prevent':'جلوگیری کردن','allow':'اجازه دادن',
+  'refuse':'رد کردن','accept':'قبول کردن','agree':'موافقت کردن','argue':'بحث کردن','explain':'توضیح دادن','describe':'توصیف کردن',
+  'compare':'مقایسه کردن','consider':'در نظر گرفتن','imagine':'تصور کردن','realize':'متوجه شدن','notice':'توجه کردن',
+  'recognize':'شناختن','appear':'ظاهر شدن','disappear':'ناپدید شدن',
+  // Travel & places
+  'car':'ماشین','bus':'اتوبوس','train':'قطار','plane':'هواپیما','bicycle':'دوچرخه','bike':'دوچرخه','taxi':'تاکسی',
+  'ship':'کشتی','boat':'قایق','ticket':'بلیت','airport':'فرودگاه','station':'ایستگاه','hotel':'هتل','restaurant':'رستوران',
+  'shop':'مغازه','store':'فروشگاه','supermarket':'سوپرمارکت','market':'بازار','hospital':'بیمارستان','pharmacy':'داروخانه',
+  'museum':'موزه','cinema':'سینما','street':'خیابان','road':'جاده','city':'شهر','town':'شهرک','village':'روستا','country':'کشور','world':'جهان',
+  // Tech & misc
+  'computer':'رایانه','phone':'تلفن','internet':'اینترنت','website':'وبسایت','email':'ایمیل','online':'آنلاین',
+  'digital':'دیجیتال','technology':'تکنولوژی','robot':'ربات','machine':'ماشین','picture':'عکس','photos':'عکسها',
+  'book':'کتاب','music':'موسیقی','song':'آهنگ','movie':'فیلم','game':'بازی','sport':'ورزش','football':'فوتبال','ball':'توپ',
+  'clothes':'لباس','shirt':'پیراهن','pants':'شلوار','jeans':'شلوار جین','shoes':'کفش','hat':'کلاه','jacket':'کاپشن',
+  'umbrella':'چتر','bag':'کیف','wallet':'کیف پول','gift':'هدیه','birthday':'تولد','party':'مهمانی',
+  // Small words
+  'i':'من','you':'تو','he':'او','she':'او','it':'آن','we':'ما','they':'آنها','my':'مال من','your':'مال تو',
+  'his':'مال او','her':'مال او','our':'مال ما','their':'مال آنها','this':'این','that':'آن','these':'اینها','those':'آنها',
+  'is':'است','am':'هستم','are':'هستند','was':'بود','were':'بودند','be':'بودن','been':'شده','have':'داشتن','has':'دارد',
+  'had':'داشت','do':'انجام دادن','does':'انجام می‌دهد','did':'انجام داد','can':'می‌تواند','will':'خواهد','would':'می‌خواست',
+  'should':'باید','could':'می‌توانست','may':'ممکن است','might':'شاید','must':'باید','not':'نه','no':'نه','yes':'بله',
+  'and':'و','or':'یا','but':'اما','so':'پس','if':'اگر','as':'مثل','in':'در','on':'روی','at':'در','to':'به','for':'برای',
+  'of':'از','with':'با','from':'از','by':'توسط','about':'درباره','into':'به داخل','over':'روی','under':'زیر','out':'خارج',
+  'up':'بالا','down':'پایین','here':'اینجا','there':'آنجا','now':'حالا','then':'سپس','when':'چه زمانی','where':'کجا',
+  'why':'چرا','how':'چطور','what':'چه','who':'چه کسی','which':'کدام','all':'همه','some':'برخی','any':'هر','many':'بسیار',
+  'much':'زیاد','more':'بیشتر','most':'بیشترین','very':'خیلی','too':'همچنین','also':'نیز','only':'فقط','just':'همین الان',
+  'still':'هنوز','even':'حتی','well':'خوب','back':'برگشتن','again':'دوباره','one':'یک','two':'دو','three':'سه',
+  'four':'چهار','five':'پنج','six':'شش','seven':'هفت','eight':'هشت','nine':'نه','ten':'ده'
 };
 
 const PHRASE_DICT = {
@@ -286,20 +162,53 @@ const PHRASE_DICT = {
   'my favorite food is pizza':'غذای موردعلاقه من پیتزا است'
 };
 
-function translateWord(w) {
+function localWordMeaning(w) {
   const clean = w.toLowerCase().replace(/[^a-z']/g, '');
-  return WORD_DICT[clean] || '—';
+  return WORD_DICT[clean] || null;
 }
 
-function translateSentence(sent) {
+function localSentenceMeaning(sent) {
   const lower = sent.toLowerCase().replace(/[.?!,]/g, '').trim();
-  for (const k in PHRASE_DICT) {
-    if (lower.includes(k)) return PHRASE_DICT[k];
-  }
-  return sent.split(/\s+/).map(w => {
-    const c = w.toLowerCase().replace(/[^a-z']/g, '');
-    return WORD_DICT[c] || '';
-  }).filter(Boolean).join(' ') || '(ترجمه در دسترس نیست)';
+  for (const k in PHRASE_DICT) if (lower.includes(k)) return PHRASE_DICT[k];
+  const parts = sent.split(/\s+/).map(w => WORD_DICT[w.toLowerCase().replace(/[^a-z']/g,'')]).filter(Boolean);
+  if (parts.length >= sent.split(/\s+/).length * 0.5) return parts.join(' ');
+  return null;
+}
+
+// ============================================================
+// ONLINE TRANSLATION (MyMemory API — free, no key)
+// ============================================================
+const transCache = {};
+
+async function onlineTranslate(text) {
+  const key = text.toLowerCase().trim();
+  if (transCache[key]) return transCache[key];
+  try {
+    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|fa`;
+    const res = await fetch(url);
+    const data = await res.json();
+    const tr = data?.responseData?.translatedText;
+    if (tr && tr.toLowerCase() !== key) {
+      transCache[key] = tr;
+      return tr;
+    }
+  } catch (e) {}
+  return null;
+}
+
+async function getWordMeaning(word) {
+  const local = localWordMeaning(word);
+  if (local) return local;
+  // fallback: online
+  const online = await onlineTranslate(word);
+  return online || '—';
+}
+
+async function getSentenceMeaning(sent) {
+  const local = localSentenceMeaning(sent);
+  if (local) return local;
+  const online = await onlineTranslate(sent);
+  return online || '(ترجمه در دسترس نیست)';
 }
 
 // ============================================================
@@ -404,9 +313,6 @@ function renderBottomNav() {
   });
 }
 
-// ============================================================
-// Render dispatcher
-// ============================================================
 function render() {
   window.scrollTo(0, 0);
   applySettings();
@@ -428,10 +334,7 @@ function render() {
 // Audio bar
 // ============================================================
 function renderAudioBar() {
-  if (state.page !== 'reading') {
-    audioBarRoot.innerHTML = '';
-    return;
-  }
+  if (state.page !== 'reading') { audioBarRoot.innerHTML = ''; return; }
   audioBarRoot.innerHTML = `
     <div class="audio-bar-wrap">
       <div class="audio-bar">
@@ -445,13 +348,11 @@ function renderAudioBar() {
   document.getElementById('audioPlayBtn').addEventListener('click', toggleWholeStoryAudio);
   document.getElementById('audioSpeedBtn').addEventListener('click', () => {
     const speeds = [0.75, 1, 1.25, 1.5];
-    const i = speeds.indexOf(state.audioSpeed);
-    state.audioSpeed = speeds[(i + 1) % speeds.length];
+    state.audioSpeed = speeds[(speeds.indexOf(state.audioSpeed) + 1) % speeds.length];
     renderAudioBar();
   });
   document.getElementById('audioLoopBtn').addEventListener('click', () => {
-    state.audioLoop = !state.audioLoop;
-    renderAudioBar();
+    state.audioLoop = !state.audioLoop; renderAudioBar();
   });
 }
 
@@ -472,9 +373,7 @@ function toggleWholeStoryAudio() {
   if (!p) return;
   state.audioPlaying = true;
   renderAudioBar();
-
   if (state.settings.visualAid) {
-    // Sentence-by-sentence reading with highlight
     const sentences = splitSentences(p.text);
     let i = 0;
     function readNext() {
@@ -487,33 +386,28 @@ function toggleWholeStoryAudio() {
       state.readingSentenceIdx = i;
       highlightSentence(i);
       const u = new SpeechSynthesisUtterance(sentences[i]);
-      u.lang = 'en-US';
-      u.rate = state.audioSpeed;
+      u.lang = 'en-US'; u.rate = state.audioSpeed;
       u.onend = () => { i++; readNext(); };
       currentUtterance = u;
       speechSynth.speak(u);
     }
     readNext();
   } else {
-    const utter = new SpeechSynthesisUtterance(p.text);
-    utter.lang = 'en-US';
-    utter.rate = state.audioSpeed;
-    utter.onend = () => {
+    const u = new SpeechSynthesisUtterance(p.text);
+    u.lang = 'en-US'; u.rate = state.audioSpeed;
+    u.onend = () => {
       if (state.audioLoop) toggleWholeStoryAudio();
       else { state.audioPlaying = false; renderAudioBar(); }
     };
-    currentUtterance = utter;
-    speechSynth.speak(utter);
+    currentUtterance = u;
+    speechSynth.speak(u);
   }
 }
 
 function highlightSentence(idx) {
   document.querySelectorAll('.sentence-block').forEach(el => el.classList.remove('reading-now'));
   const block = document.querySelector(`.sentence-block[data-idx="${idx}"]`);
-  if (block) {
-    block.classList.add('reading-now');
-    block.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
+  if (block) { block.classList.add('reading-now'); block.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
 }
 
 // ============================================================
@@ -527,13 +421,9 @@ function renderHome() {
 
   app.innerHTML = `
     <div class="top-header">
-      <div>
-        <h1>Discover English</h1>
-        <p>New stories</p>
-      </div>
+      <div><h1>Discover English</h1><p>New stories</p></div>
       <button class="avatar-btn" id="topAvatar">👤</button>
     </div>
-
     <div class="level-grid">
       ${LEVELS.map(lvl => `
         <button class="level-btn ${lvl}" data-level="${lvl}">
@@ -542,16 +432,10 @@ function renderHome() {
         </button>
       `).join('')}
     </div>
-
     <div class="discover-bar">
-      <div style="font-size:14px;color:#D1D5DB;font-weight:600;">
-        Explore by level: ${state.selectedLevel === 'ALL' ? 'All' : state.selectedLevel}
-      </div>
-      <button class="hide-learned-btn" id="hideLearnedBtn">
-        Hide learned ${state.hideLearned ? '✓' : '○'}
-      </button>
+      <div style="font-size:14px;color:#D1D5DB;font-weight:600;">Explore by level: ${state.selectedLevel === 'ALL' ? 'All' : state.selectedLevel}</div>
+      <button class="hide-learned-btn" id="hideLearnedBtn">Hide learned ${state.hideLearned ? '✓' : '○'}</button>
     </div>
-
     <div class="filter-chips">
       ${['ALL', ...LEVELS].map(lvl => `
         <button class="chip ${state.selectedLevel === lvl ? 'active' : ''}" data-chip="${lvl}">
@@ -559,33 +443,23 @@ function renderHome() {
         </button>
       `).join('')}
     </div>
-
     <div class="stories-list">
-      ${list.length === 0
-        ? `<div class="empty-state">درسی برای این فیلتر پیدا نشد.</div>`
-        : list.map(p => renderStoryCard(p)).join('')}
+      ${list.length === 0 ? `<div class="empty-state">درسی برای این فیلتر پیدا نشد.</div>` : list.map(p => renderStoryCard(p)).join('')}
     </div>
   `;
 
-  document.querySelectorAll('.level-btn').forEach(btn => {
-    btn.addEventListener('click', () => { state.selectedLevel = btn.dataset.level; renderHome(); });
-  });
-  document.querySelectorAll('.chip').forEach(btn => {
-    btn.addEventListener('click', () => { state.selectedLevel = btn.dataset.chip; renderHome(); });
-  });
-  document.getElementById('hideLearnedBtn').addEventListener('click', () => {
-    state.hideLearned = !state.hideLearned; renderHome();
-  });
+  document.querySelectorAll('.level-btn').forEach(btn => btn.addEventListener('click', () => { state.selectedLevel = btn.dataset.level; renderHome(); }));
+  document.querySelectorAll('.chip').forEach(btn => btn.addEventListener('click', () => { state.selectedLevel = btn.dataset.chip; renderHome(); }));
+  document.getElementById('hideLearnedBtn').addEventListener('click', () => { state.hideLearned = !state.hideLearned; renderHome(); });
   document.getElementById('topAvatar').addEventListener('click', () => { state.page = 'library'; render(); });
 }
 
 function renderStoryCard(p) {
   const isFav = state.favorites.includes(p.id);
   const preview = p.text.slice(0, 120) + '...';
-  const img = getCoverFor(p);
   return `
     <div class="story-card" data-open="${p.id}">
-      <div class="story-cover" style="background-image:url('${img}')"></div>
+      ${imageHtml(p, 'story-cover')}
       <div class="story-body">
         <h3>${p.title}</h3>
         <p>${preview}</p>
@@ -594,9 +468,7 @@ function renderStoryCard(p) {
             <span class="level-badge ${p.level}">${p.level}</span>
             <span>${p.wordCount} words</span>
           </div>
-          <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${p.id}">
-            ${isFav ? '♥' : '♡'}
-          </button>
+          <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${p.id}">${isFav ? '♥' : '♡'}</button>
         </div>
       </div>
     </div>
@@ -610,9 +482,7 @@ document.addEventListener('click', (e) => {
     const id = favBtn.dataset.fav;
     if (state.favorites.includes(id)) state.favorites = state.favorites.filter(x => x !== id);
     else state.favorites.push(id);
-    saveAll();
-    render();
-    return;
+    saveAll(); render(); return;
   }
   const openCard = e.target.closest('[data-open]');
   if (openCard) openPassage(openCard.dataset.open);
@@ -626,12 +496,9 @@ function openPassage(id) {
   if (!p) return;
   state.activePassage = p;
   state.storyTab = 'story';
-  state.quizIndex = 0;
-  state.quizAnswers = [];
-  state.quizSelected = null;
+  state.quizIndex = 0; state.quizAnswers = []; state.quizSelected = null;
   state.showTranslation = false;
-  state.audioPlaying = false;
-  state.readingSentenceIdx = -1;
+  state.audioPlaying = false; state.readingSentenceIdx = -1;
   state.page = 'reading';
   render();
 }
@@ -641,50 +508,52 @@ function renderReading() {
   if (!p) { state.page = 'home'; render(); return; }
   const isFav = state.favorites.includes(p.id);
   const isLearned = state.completed.includes(p.id);
-  const img = getCoverFor(p);
 
   app.innerHTML = `
-    <div class="reader-hero" style="background-image:url('${img}')">
-      <div class="reader-top-bar">
-        <div class="left">
-          <button class="back-circle" id="backBtn">‹</button>
-        </div>
+    <div class="reader-hero" style="position:relative;overflow:hidden;">
+      <div id="readerHeroImg" style="position:absolute;inset:0;background-size:cover;background-position:center;"></div>
+      <div class="reader-top-bar" style="position:relative;z-index:3;">
+        <div class="left"><button class="back-circle" id="backBtn">‹</button></div>
         <div class="right">
-          <button class="pill-btn ${isLearned ? 'learned' : ''}" id="markLearnedBtn">
-            ✓ ${isLearned ? 'Learned' : 'Mark as learned'}
-          </button>
+          <button class="pill-btn ${isLearned ? 'learned' : ''}" id="markLearnedBtn">✓ ${isLearned ? 'Learned' : 'Mark as learned'}</button>
           <button class="pill-icon-btn" id="settingsBtn">⚙️</button>
         </div>
       </div>
     </div>
-
     <div class="story-tabs">
       <button class="story-tab ${state.storyTab === 'story' ? 'active' : ''}" data-tab="story">Story</button>
       <button class="story-tab ${state.storyTab === 'quiz' ? 'active' : ''}" data-tab="quiz">Quiz</button>
       <button class="story-tab ${state.storyTab === 'keywords' ? 'active' : ''}" data-tab="keywords">Keywords</button>
     </div>
-
     <div id="tabContent"></div>
   `;
 
-  document.getElementById('backBtn').addEventListener('click', () => {
-    stopSpeech();
-    state.page = 'home';
-    render();
-  });
+  // Load hero image
+  const c = getCoverData(p);
+  const hero = document.getElementById('readerHeroImg');
+  if (hero) {
+    hero.style.backgroundImage = `url('${c.img}')`;
+    const test = new Image();
+    test.onerror = () => {
+      hero.style.background = c.grad;
+      hero.style.backgroundImage = 'none';
+      hero.style.display = 'flex';
+      hero.style.alignItems = 'center';
+      hero.style.justifyContent = 'center';
+      hero.innerHTML = `<span style="font-size:64px;position:relative;z-index:2;">${c.icon}</span>`;
+    };
+    test.src = c.img;
+  }
+
+  document.getElementById('backBtn').addEventListener('click', () => { stopSpeech(); state.page = 'home'; render(); });
   document.getElementById('markLearnedBtn').addEventListener('click', () => {
     if (state.completed.includes(p.id)) state.completed = state.completed.filter(x => x !== p.id);
     else { state.completed.push(p.id); state.xp += 20; }
-    saveAll();
-    renderReading();
+    saveAll(); renderReading();
   });
   document.getElementById('settingsBtn').addEventListener('click', openStorySettings);
   document.querySelectorAll('.story-tab').forEach(tab => {
-    tab.addEventListener('click', () => {
-      state.storyTab = tab.dataset.tab;
-      stopSpeech();
-      renderReading();
-    });
+    tab.addEventListener('click', () => { state.storyTab = tab.dataset.tab; stopSpeech(); renderReading(); });
   });
 
   renderTabContent(isFav);
@@ -701,7 +570,7 @@ function renderTabContent(isFav) {
         <div class="story-meta-row">
           <div class="story-meta-left">
             <span class="level-badge ${p.level}">${p.level}</span>
-            <button class="meta-icon-btn" id="eyeBtn" title="Toggle translation">${state.showTranslation ? '👁️' : '🙈'}</button>
+            <button class="meta-icon-btn" id="eyeBtn">${state.showTranslation ? '👁️' : '🙈'}</button>
             <button class="meta-icon-btn ${isFav ? 'fav-active' : ''}" id="metaFavBtn">${isFav ? '♥' : '♡'}</button>
           </div>
           <div>${p.wordCount} words</div>
@@ -712,6 +581,8 @@ function renderTabContent(isFav) {
     const sentencesWrap = document.getElementById('sentencesWrap');
     sentencesWrap.innerHTML = sentences.map((s, i) => renderSentenceBlock(s, i)).join('');
     attachSentenceEvents();
+    // Fill translations asynchronously
+    fillSentenceTranslations(sentences);
     document.getElementById('eyeBtn').addEventListener('click', () => {
       state.showTranslation = !state.showTranslation;
       document.querySelectorAll('.sentence-translation').forEach(el => el.classList.toggle('show', state.showTranslation));
@@ -720,8 +591,7 @@ function renderTabContent(isFav) {
     document.getElementById('metaFavBtn').addEventListener('click', () => {
       if (state.favorites.includes(p.id)) state.favorites = state.favorites.filter(x => x !== p.id);
       else state.favorites.push(p.id);
-      saveAll();
-      renderReading();
+      saveAll(); renderReading();
     });
   } else if (state.storyTab === 'quiz') {
     renderQuizTab(wrap);
@@ -744,29 +614,32 @@ function renderSentenceBlock(sentence, idx) {
     const savedClass = savedPack ? `saved-${savedPack}` : '';
     return `<span class="word ${savedClass}" data-word="${clean}">${w}</span>`;
   }).join('');
-  const tr = translateSentence(sentence);
   return `
     <div class="sentence-block" data-idx="${idx}">
       <div class="sentence-text">${html}</div>
-      <div class="sentence-translation ${state.showTranslation ? 'show' : ''}">${tr}</div>
+      <div class="sentence-translation ${state.showTranslation ? 'show' : ''}" data-tr-idx="${idx}">در حال ترجمه...</div>
     </div>
   `;
 }
 
+async function fillSentenceTranslations(sentences) {
+  for (let i = 0; i < sentences.length; i++) {
+    const el = document.querySelector(`[data-tr-idx="${i}"]`);
+    if (!el) continue;
+    const meaning = await getSentenceMeaning(sentences[i]);
+    el.textContent = meaning;
+  }
+}
+
 function attachSentenceEvents() {
-  // Word tap
   document.querySelectorAll('.sentence-text .word').forEach(w => {
     w.addEventListener('click', (e) => {
       e.stopPropagation();
       showWordPopup(w.dataset.word, w);
     });
   });
-  // Sentence tap → play sentence & show translation
   document.querySelectorAll('.sentence-block').forEach(block => {
-    block.addEventListener('click', () => {
-      const idx = parseInt(block.dataset.idx);
-      playSentenceOnly(idx);
-    });
+    block.addEventListener('click', () => playSentenceOnly(parseInt(block.dataset.idx)));
   });
 }
 
@@ -778,11 +651,9 @@ function playSentenceOnly(idx) {
   if (!s) return;
   highlightSentence(idx);
   const u = new SpeechSynthesisUtterance(s);
-  u.lang = 'en-US';
-  u.rate = state.audioSpeed;
+  u.lang = 'en-US'; u.rate = state.audioSpeed;
   currentUtterance = u;
   speechSynth.speak(u);
-  // Auto-show translation for this sentence
   const block = document.querySelector(`.sentence-block[data-idx="${idx}"]`);
   if (block) {
     const tr = block.querySelector('.sentence-translation');
@@ -791,12 +662,11 @@ function playSentenceOnly(idx) {
 }
 
 // ============================================================
-// Word popup
+// Word Popup — SHOWS PERSIAN MEANING (not English)
 // ============================================================
-function showWordPopup(word, el) {
+async function showWordPopup(word, el) {
   document.querySelectorAll('.word.active').forEach(x => x.classList.remove('active'));
   el.classList.add('active');
-  const meaning = translateWord(word);
   const currentPack = findWordPack(word.toLowerCase());
 
   modalRoot.innerHTML = `
@@ -805,7 +675,7 @@ function showWordPopup(word, el) {
         <div class="wp-word">${word}</div>
         <button class="wp-close-btn" id="wpCloseBtn">✕</button>
       </div>
-      <div class="wp-meaning">${meaning}</div>
+      <div class="wp-meaning" id="wpMeaningEl">در حال یافتن معنی...</div>
       <div class="wp-pack-row">
         <button class="wp-pack-btn easy ${currentPack === 'easy' ? 'selected-pack' : ''}" data-pack="easy">Easy</button>
         <button class="wp-pack-btn okay ${currentPack === 'okay' ? 'selected-pack' : ''}" data-pack="okay">Okay</button>
@@ -815,6 +685,11 @@ function showWordPopup(word, el) {
     </div>
   `;
   document.getElementById('wpCloseBtn').addEventListener('click', closeWordPopup);
+
+  const meaning = await getWordMeaning(word);
+  const el2 = document.getElementById('wpMeaningEl');
+  if (el2) el2.textContent = meaning;
+
   document.querySelectorAll('.wp-pack-btn').forEach(btn => {
     btn.addEventListener('click', () => {
       addWordToPack(btn.dataset.pack, word, meaning);
@@ -855,9 +730,7 @@ function renderQuizTab(wrap) {
   if (!q) { finishQuiz(wrap); return; }
   const progress = (state.quizIndex / p.questions.length) * 100;
   wrap.innerHTML = `
-    <div class="quiz-hero">
-      <div class="quiz-hero-circle">✓</div>
-    </div>
+    <div class="quiz-hero"><div class="quiz-hero-circle">✓</div></div>
     <div class="quiz-wrap">
       <div class="quiz-progress"><div style="width:${progress}%"></div></div>
       <div class="question-card">
@@ -887,8 +760,7 @@ function renderQuizTab(wrap) {
 function checkAnswer(wrap, q) {
   state.quizAnswers.push(state.quizSelected);
   wrap.querySelectorAll('.option-btn').forEach((el, i) => {
-    el.disabled = true;
-    el.style.cursor = 'default';
+    el.disabled = true; el.style.cursor = 'default';
     if (i === q.correctIndex) el.classList.add('correct');
     else if (i === state.quizSelected) el.classList.add('wrong');
   });
@@ -908,9 +780,7 @@ function finishQuiz(wrap) {
   if (!state.completed.includes(p.id)) state.completed.push(p.id);
   saveAll();
   wrap.innerHTML = `
-    <div class="quiz-hero">
-      <div class="quiz-hero-circle">${percent >= 80 ? '🏆' : percent >= 50 ? '👍' : '💪'}</div>
-    </div>
+    <div class="quiz-hero"><div class="quiz-hero-circle">${percent >= 80 ? '🏆' : percent >= 50 ? '👍' : '💪'}</div></div>
     <div class="quiz-wrap">
       <div class="question-card" style="text-align:center;">
         <h3 style="text-align:center;margin-bottom:8px;">${percent >= 80 ? 'Excellent!' : percent >= 50 ? 'Good job!' : 'Keep trying!'}</h3>
@@ -926,9 +796,7 @@ function finishQuiz(wrap) {
     state.quizIndex = 0; state.quizAnswers = []; state.quizSelected = null;
     renderQuizTab(wrap);
   });
-  document.getElementById('backHomeFromQuiz').addEventListener('click', () => {
-    state.page = 'home'; render();
-  });
+  document.getElementById('backHomeFromQuiz').addEventListener('click', () => { state.page = 'home'; render(); });
 }
 
 // ============================================================
@@ -940,23 +808,24 @@ function renderKeywordsTab(wrap) {
   wrap.innerHTML = `
     <button class="keyword-sprint-btn" id="startSprintBtn">🚀 Start keyword sprint →</button>
     <div class="keywords-grid">
-      ${keyWords.map(w => {
-        const meaning = translateWord(w);
-        const pack = findWordPack(w.toLowerCase());
-        return `
-          <div class="keyword-item" data-kw="${w}">
-            <div class="kw-left">
-              <div class="kw-word">${w}</div>
-              <div class="kw-meaning">${meaning}${pack ? ` • در بسته ${packName(pack)}` : ''}</div>
-            </div>
-            <div class="kw-actions">
-              <button class="kw-speak-btn" data-speak="${w}">▶</button>
-            </div>
+      ${keyWords.map(w => `
+        <div class="keyword-item" data-kw="${w}">
+          <div class="kw-left">
+            <div class="kw-word">${w}</div>
+            <div class="kw-meaning">${localWordMeaning(w) || '...'}</div>
           </div>
-        `;
-      }).join('')}
+          <div class="kw-actions"><button class="kw-speak-btn" data-speak="${w}">▶</button></div>
+        </div>
+      `).join('')}
     </div>
   `;
+  // Fill meanings online for missing ones
+  keyWords.forEach(async (w) => {
+    if (localWordMeaning(w)) return;
+    const m = await getWordMeaning(w);
+    const item = wrap.querySelector(`.keyword-item[data-kw="${w}"] .kw-meaning`);
+    if (item) item.textContent = m;
+  });
   document.getElementById('startSprintBtn').addEventListener('click', () => startKeywordSprint(keyWords));
   wrap.querySelectorAll('[data-speak]').forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -979,10 +848,10 @@ function extractKeyWords(text) {
   return Object.entries(counts).sort((a,b) => b[1]-a[1]).slice(0, 8).map(([w]) => w);
 }
 
-function startKeywordSprint(keyWords) {
+async function startKeywordSprint(keyWords) {
   const wrap = document.getElementById('tabContent');
   let idx = 0;
-  function renderWord() {
+  async function renderWord() {
     if (idx >= keyWords.length) {
       wrap.innerHTML = `
         <div class="quiz-hero"><div class="quiz-hero-circle">🎉</div></div>
@@ -998,7 +867,7 @@ function startKeywordSprint(keyWords) {
       return;
     }
     const w = keyWords[idx];
-    const meaning = translateWord(w);
+    const meaning = await getWordMeaning(w);
     wrap.innerHTML = `
       <div class="quiz-hero"><div class="quiz-hero-circle">${idx + 1}/${keyWords.length}</div></div>
       <div class="quiz-wrap">
@@ -1174,4 +1043,7 @@ function renderLibrary() {
   document.getElementById('libLearnedCard').addEventListener('click', () => { state.libraryView = 'learned'; render(); });
 }
 
+// ============================================================
+// GO
+// ============================================================
 init();
