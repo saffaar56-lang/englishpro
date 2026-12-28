@@ -212,4 +212,11 @@
     "id": "comp_a1_20", "title": "A New Bicycle", "level": "A1", "wordCount": 52,
     "text": "Last week, my father bought me a new bicycle. It is red and very beautiful. It has a small bell and a basket. I was very happy. I ride it every day after school. I ride to the park with my friends. I also ride to the shop for my mother. I always wear my helmet when I ride. My bicycle is my favorite thing now.",
     "questions": [
-      {"question": "Who bought the bicycle?", "options": ["the mother", "the father", "the brother", "a friend"], "correctIndex": 
+      {"question": "Who bought the bicycle?", "options": ["the mother", "the father", "the brother", "a friend"], "correctIndex": 1, "explanation": "The text says: 'my father bought me a new bicycle.'"},
+      {"question": "What color is the bicycle?", "options": ["blue", "green", "red", "black"], "correctIndex": 2, "explanation": "The text says: 'It is red.'"},
+      {"question": "When does the writer ride the bicycle?", "options": ["before school", "after school", "at night", "on Fridays"], "correctIndex": 1, "explanation": "The text says: 'I ride it every day after school.'"},
+      {"question": "What does the writer always wear?", "options": ["a hat", "a helmet", "glasses", "gloves"], "correctIndex": 1, "explanation": "The text says: 'I always wear my helmet.'"},
+      {"question": "The writer rides to the park with ___.", "options": ["his father", "his mother", "his friends", "his brother"], "correctIndex": 2, "explanation": "The text says: 'I ride to the park with my friends.'"}
+    ]
+  }
+]
