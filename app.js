@@ -17,13 +17,21 @@ const LEVEL_NAMES = {A1:'مبتدی',A2:'مقدماتی',B1:'متوسط',B2:'م�
 // IMAGE — from covers.js (per lesson) with gradient fallback
 // ============================================================
 function getCoverData(p) {
-  const c = (window.LESSON_COVERS || {})[p.id];
-  if (c) return c;
+  // از covers.js استفاده کن — SVG داخلی بدون نیاز به اینترنت
+  if (typeof window.getCoverInfo === 'function') {
+    return {
+      img: window.getCoverURI(p),
+      grad: window.getCoverInfo(p).grad,
+      icon: window.getCoverInfo(p).icon
+    };
+  }
+  // fallback
   return {
-    img: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=900&q=80',
+    img: '',
     grad: 'linear-gradient(135deg,#334155,#64748B)',
     icon: '📖'
   };
+}
 }
 
 function imageHtml(p, className) {
