@@ -818,3 +818,12 @@ body {
   font-size: 14px;
   line-height: 1.8;
 }
+/* Smooth image load */
+.story-cover, .reader-hero {
+  background-color: #1F252B;
+  transition: background-image 0.3s ease-in;
+}
+.sentence-block.reading-now {
+  background: rgba(16,185,129,0.08);
+  border-radius: 12px;
+}
