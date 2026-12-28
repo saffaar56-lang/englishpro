@@ -1,9 +1,6 @@
 [
   {
-    "id": "comp_a1_01",
-    "title": "My Family",
-    "level": "A1",
-    "wordCount": 45,
+    "id": "comp_a1_01", "title": "My Family", "level": "A1", "wordCount": 45,
     "text": "Hello! My name is Ali. I am from Iran. I have a small family. My father is a teacher. My mother is a doctor. I have one brother and one sister. My brother is ten years old. My sister is six years old. We live in a big house. I love my family very much.",
     "questions": [
       {"question": "Ali is from ___.", "options": ["Iran", "Turkey", "England", "France"], "correctIndex": 0, "explanation": "Ali says: 'I am from Iran.'"},
@@ -14,10 +11,7 @@
     ]
   },
   {
-    "id": "comp_a1_02",
-    "title": "My Day",
-    "level": "A1",
-    "wordCount": 55,
+    "id": "comp_a1_02", "title": "My Day", "level": "A1", "wordCount": 55,
     "text": "I wake up at seven o'clock every morning. I wash my face and brush my teeth. Then I eat breakfast. I usually have bread and cheese for breakfast. I go to school at eight o'clock. I study English and math at school. I come home at two o'clock. In the afternoon, I do my homework. In the evening, I watch TV or read a book. I go to bed at ten o'clock.",
     "questions": [
       {"question": "When does the writer wake up?", "options": ["at six", "at seven", "at eight", "at nine"], "correctIndex": 1, "explanation": "The text says: 'I wake up at seven o'clock.'"},
@@ -28,10 +22,7 @@
     ]
   },
   {
-    "id": "comp_a1_03",
-    "title": "My School",
-    "level": "A1",
-    "wordCount": 50,
+    "id": "comp_a1_03", "title": "My School", "level": "A1", "wordCount": 50,
     "text": "My school is big and beautiful. It has many classrooms. My classroom is on the second floor. There are twenty students in my class. My teacher's name is Mrs. Smith. She is very kind. We have a big library in our school. I like to read books there. We also have a playground. I play football with my friends there.",
     "questions": [
       {"question": "The classroom is on the ___ floor.", "options": ["first", "second", "third", "fourth"], "correctIndex": 1, "explanation": "The text says: 'My classroom is on the second floor.'"},
@@ -40,5 +31,185 @@
       {"question": "What does the writer do in the library?", "options": ["plays football", "reads books", "does homework", "sings songs"], "correctIndex": 1, "explanation": "The text says: 'I like to read books there.'"},
       {"question": "The writer plays football with ___.", "options": ["his teacher", "his brother", "his friends", "his father"], "correctIndex": 2, "explanation": "The text says: 'I play football with my friends.'"}
     ]
-  }
-]
+  },
+  {
+    "id": "comp_a1_04", "title": "My Pet", "level": "A1", "wordCount": 48,
+    "text": "I have a pet cat. Her name is Mimi. She is white and very cute. She has big blue eyes. Mimi likes to play with a small ball. She eats fish and drinks milk. She sleeps on my bed at night. I love Mimi very much. She is my best friend.",
+    "questions": [
+      {"question": "What is the pet?", "options": ["a dog", "a cat", "a bird", "a fish"], "correctIndex": 1, "explanation": "The text says: 'I have a pet cat.'"},
+      {"question": "What color is Mimi?", "options": ["black", "white", "brown", "grey"], "correctIndex": 1, "explanation": "The text says: 'She is white.'"},
+      {"question": "Mimi likes to play with ___.", "options": ["a ball", "a stick", "a book", "a shoe"], "correctIndex": 0, "explanation": "The text says: 'Mimi likes to play with a small ball.'"},
+      {"question": "What does Mimi drink?", "options": ["water", "tea", "milk", "juice"], "correctIndex": 2, "explanation": "The text says: 'She eats fish and drinks milk.'"},
+      {"question": "Where does Mimi sleep?", "options": ["on the sofa", "on the bed", "on the floor", "in a box"], "correctIndex": 1, "explanation": "The text says: 'She sleeps on my bed at night.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_05", "title": "My Best Friend", "level": "A1", "wordCount": 52,
+    "text": "My best friend is Reza. He is twelve years old. He is tall and thin. He has short black hair. Reza is very kind and funny. He likes to play football. We play football together every Friday. He is also good at math. I like him because he always helps me. We are good friends.",
+    "questions": [
+      {"question": "How old is Reza?", "options": ["ten", "eleven", "twelve", "thirteen"], "correctIndex": 2, "explanation": "The text says: 'He is twelve years old.'"},
+      {"question": "Reza has ___ hair.", "options": ["long brown", "short black", "short white", "long black"], "correctIndex": 1, "explanation": "The text says: 'He has short black hair.'"},
+      {"question": "When do they play football?", "options": ["every Monday", "every Friday", "every Saturday", "every Sunday"], "correctIndex": 1, "explanation": "The text says: 'We play football together every Friday.'"},
+      {"question": "Reza is good at ___.", "options": ["English", "math", "science", "art"], "correctIndex": 1, "explanation": "The text says: 'He is also good at math.'"},
+      {"question": "The writer likes Reza because ___.", "options": ["he is tall", "he plays football", "he always helps", "he is funny"], "correctIndex": 2, "explanation": "The text says: 'I like him because he always helps me.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_06", "title": "A Trip to the Park", "level": "A1", "wordCount": 50,
+    "text": "Last Saturday, I went to the park with my family. The park is very big and green. There are many trees and flowers. I saw many children playing. Some children were on the swings. Some were playing with a ball. My father sat on a bench and read a book. My mother took pictures of the flowers. We had a picnic there. We ate sandwiches and drank juice. It was a nice day.",
+    "questions": [
+      {"question": "When did they go to the park?", "options": ["last Friday", "last Saturday", "last Sunday", "last Monday"], "correctIndex": 1, "explanation": "The text says: 'Last Saturday, I went to the park.'"},
+      {"question": "What did the father do?", "options": ["played football", "read a book", "took pictures", "slept"], "correctIndex": 1, "explanation": "The text says: 'My father sat on a bench and read a book.'"},
+      {"question": "What did they eat at the park?", "options": ["pizza", "sandwiches", "rice", "fruit"], "correctIndex": 1, "explanation": "The text says: 'We ate sandwiches.'"},
+      {"question": "Who took pictures?", "options": ["the father", "the mother", "the writer", "the children"], "correctIndex": 1, "explanation": "The text says: 'My mother took pictures of the flowers.'"},
+      {"question": "The park is ___ and ___.", "options": ["small / dark", "big / green", "old / dirty", "new / small"], "correctIndex": 1, "explanation": "The text says: 'The park is very big and green.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_07", "title": "My House", "level": "A1", "wordCount": 50,
+    "text": "I live in a small house. It has three rooms: a kitchen, a living room, and a bedroom. The kitchen is small but clean. We cook food there. The living room is big. We watch TV there. My bedroom is my favorite room. It has a bed, a desk, and a big window. In front of the house, there is a small garden. We grow flowers there.",
+    "questions": [
+      {"question": "How many rooms does the house have?", "options": ["two", "three", "four", "five"], "correctIndex": 1, "explanation": "The text says: 'It has three rooms.'"},
+      {"question": "What is the writer's favorite room?", "options": ["the kitchen", "the living room", "the bedroom", "the garden"], "correctIndex": 2, "explanation": "The text says: 'My bedroom is my favorite room.'"},
+      {"question": "What is in front of the house?", "options": ["a school", "a garden", "a shop", "a park"], "correctIndex": 1, "explanation": "The text says: 'In front of the house, there is a small garden.'"},
+      {"question": "Where do they watch TV?", "options": ["in the kitchen", "in the bedroom", "in the living room", "in the garden"], "correctIndex": 2, "explanation": "The text says: 'We watch TV there' (in the living room)."},
+      {"question": "The kitchen is ___ and ___.", "options": ["big / dirty", "small / clean", "new / big", "old / small"], "correctIndex": 1, "explanation": "The text says: 'The kitchen is small but clean.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_08", "title": "My Favorite Food", "level": "A1", "wordCount": 48,
+    "text": "My favorite food is pizza. I like pizza very much. My mother cooks pizza at home every Friday. She puts cheese, tomato, and green pepper on it. It smells very good. It tastes delicious. I usually eat three pieces of pizza. My brother likes pizza too. We always eat pizza together. Pizza is the best food for me.",
+    "questions": [
+      {"question": "What is the writer's favorite food?", "options": ["rice", "pizza", "burger", "salad"], "correctIndex": 1, "explanation": "The text says: 'My favorite food is pizza.'"},
+      {"question": "Who cooks pizza?", "options": ["the father", "the mother", "the brother", "the writer"], "correctIndex": 1, "explanation": "The text says: 'My mother cooks pizza.'"},
+      {"question": "When does the mother cook pizza?", "options": ["every Monday", "every Thursday", "every Friday", "every Sunday"], "correctIndex": 2, "explanation": "The text says: 'every Friday.'"},
+      {"question": "The pizza smells very ___.", "options": ["bad", "good", "hot", "cold"], "correctIndex": 1, "explanation": "The text says: 'It smells very good.'"},
+      {"question": "How many pieces of pizza does the writer eat?", "options": ["two", "three", "four", "five"], "correctIndex": 1, "explanation": "The text says: 'I usually eat three pieces of pizza.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_09", "title": "The Weather Today", "level": "A1", "wordCount": 48,
+    "text": "Today is a nice day. The weather is sunny and warm. The sky is blue and clear. I can see the sun in the sky. I want to go to the park. In the morning, it was cloudy. But now, the sun is shining. I don't need my umbrella. I wear a light shirt. I think tomorrow will be sunny too. I love sunny days.",
+    "questions": [
+      {"question": "How is the weather today?", "options": ["rainy", "sunny and warm", "cold", "snowy"], "correctIndex": 1, "explanation": "The text says: 'The weather is sunny and warm.'"},
+      {"question": "The sky is ___.", "options": ["dark", "blue and clear", "cloudy", "grey"], "correctIndex": 1, "explanation": "The text says: 'The sky is blue and clear.'"},
+      {"question": "The writer doesn't need ___.", "options": ["a hat", "a coat", "an umbrella", "sunglasses"], "correctIndex": 2, "explanation": "The text says: 'I don't need my umbrella.'"},
+      {"question": "What does the writer want to do?", "options": ["stay home", "go to the park", "go to school", "go shopping"], "correctIndex": 1, "explanation": "The text says: 'I want to go to the park.'"},
+      {"question": "The writer loves ___.", "options": ["rainy days", "sunny days", "cloudy days", "snowy days"], "correctIndex": 1, "explanation": "The text says: 'I love sunny days.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_10", "title": "My Clothes", "level": "A1", "wordCount": 50,
+    "text": "I have many clothes. I like my blue jeans and white shirt. I wear them to school every day. In winter, I wear a warm jacket. My jacket is black. I have a pair of brown shoes. They are very comfortable. I also have a red hat. I wear it when it is cold. My mother bought these clothes for me. I like all my clothes.",
+    "questions": [
+      {"question": "What does the writer wear to school?", "options": ["black jacket", "blue jeans and white shirt", "red hat", "brown shoes"], "correctIndex": 1, "explanation": "The text says: 'I wear them to school every day' (blue jeans and white shirt)."},
+      {"question": "What color is the jacket?", "options": ["red", "blue", "black", "brown"], "correctIndex": 2, "explanation": "The text says: 'My jacket is black.'"},
+      {"question": "The shoes are ___.", "options": ["red and old", "brown and comfortable", "black and small", "white and new"], "correctIndex": 1, "explanation": "The text says: 'I have a pair of brown shoes. They are very comfortable.'"},
+      {"question": "Who bought the clothes?", "options": ["the father", "the mother", "the writer", "the brother"], "correctIndex": 1, "explanation": "The text says: 'My mother bought these clothes for me.'"},
+      {"question": "When does the writer wear the red hat?", "options": ["when it is hot", "when it is cold", "when it rains", "at school"], "correctIndex": 1, "explanation": "The text says: 'I wear it when it is cold.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_11", "title": "The Supermarket", "level": "A1", "wordCount": 50,
+    "text": "Every Sunday, my mother goes to the supermarket. The supermarket is near our house. It is big and clean. My mother buys milk, bread, eggs, and fruit. I go with her. I help her carry the bags. Today, we bought a lot of things. The milk is fresh. The bread is hot. The fruit is sweet. We paid at the counter. The supermarket is my favorite shop.",
+    "questions": [
+      {"question": "When does the mother go to the supermarket?", "options": ["every Friday", "every Saturday", "every Sunday", "every Monday"], "correctIndex": 2, "explanation": "The text says: 'Every Sunday.'"},
+      {"question": "Where is the supermarket?", "options": ["far from the house", "near the house", "in the city center", "behind the school"], "correctIndex": 1, "explanation": "The text says: 'The supermarket is near our house.'"},
+      {"question": "What does the mother buy?", "options": ["clothes", "milk, bread, eggs, and fruit", "books", "toys"], "correctIndex": 1, "explanation": "The text lists: milk, bread, eggs, and fruit."},
+      {"question": "The writer helps her mother to ___.", "options": ["pay", "carry the bags", "choose fruit", "drive"], "correctIndex": 1, "explanation": "The text says: 'I help her carry the bags.'"},
+      {"question": "The fruit is ___.", "options": ["sour", "sweet", "bitter", "salty"], "correctIndex": 1, "explanation": "The text says: 'The fruit is sweet.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_12", "title": "My Birthday", "level": "A1", "wordCount": 52,
+    "text": "My birthday is on May 5th. I am twelve years old now. Every year, my family gives me a party. My mother makes a big chocolate cake. My father gives me a nice gift. Last year, he gave me a bicycle. My friends come to my party. We eat cake and play games. We sing songs and take pictures. I am always very happy on my birthday.",
+    "questions": [
+      {"question": "When is the writer's birthday?", "options": ["May 5th", "March 5th", "May 15th", "June 5th"], "correctIndex": 0, "explanation": "The text says: 'My birthday is on May 5th.'"},
+      {"question": "How old is the writer?", "options": ["ten", "eleven", "twelve", "thirteen"], "correctIndex": 2, "explanation": "The text says: 'I am twelve years old now.'"},
+      {"question": "What does the mother make?", "options": ["a cake", "a gift", "a card", "a song"], "correctIndex": 0, "explanation": "The text says: 'My mother makes a big chocolate cake.'"},
+      {"question": "What did the father give last year?", "options": ["a book", "a bicycle", "a watch", "a ball"], "correctIndex": 1, "explanation": "The text says: 'Last year, he gave me a bicycle.'"},
+      {"question": "The writer is very ___ on his birthday.", "options": ["sad", "tired", "happy", "angry"], "correctIndex": 2, "explanation": "The text says: 'I am always very happy on my birthday.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_13", "title": "A Busy Morning", "level": "A1", "wordCount": 52,
+    "text": "Today is a busy morning. I woke up late. I didn't have time for breakfast. I ran to the bus stop. The bus was late too. I waited for ten minutes. Then the bus came. I got on the bus. I arrived at school at eight thirty. My class started at eight thirty. I was late! My teacher was not happy. Tomorrow, I will wake up early.",
+    "questions": [
+      {"question": "Why didn't the writer have breakfast?", "options": ["wasn't hungry", "woke up late", "didn't like it", "forgot"], "correctIndex": 1, "explanation": "The text says: 'I woke up late. I didn't have time for breakfast.'"},
+      {"question": "How long did the writer wait for the bus?", "options": ["five minutes", "ten minutes", "fifteen minutes", "twenty minutes"], "correctIndex": 1, "explanation": "The text says: 'I waited for ten minutes.'"},
+      {"question": "The writer arrived at school at ___.", "options": ["eight", "eight thirty", "nine", "nine thirty"], "correctIndex": 1, "explanation": "The text says: 'I arrived at school at eight thirty.'"},
+      {"question": "The teacher was ___.", "options": ["happy", "angry", "not happy", "sad"], "correctIndex": 2, "explanation": "The text says: 'My teacher was not happy.'"},
+      {"question": "What will the writer do tomorrow?", "options": ["take a taxi", "wake up early", "sleep late", "stay home"], "correctIndex": 1, "explanation": "The text says: 'Tomorrow, I will wake up early.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_14", "title": "My Room", "level": "A1", "wordCount": 48,
+    "text": "My room is small but nice. It has a bed, a desk, and a chair. My bed is next to the window. My desk is near the door. There is a lamp on the desk. I do my homework at the desk. There is a big window in my room. I can see the garden from my window. On the wall, there is a picture of my family. I clean my room every Friday.",
+    "questions": [
+      {"question": "The bed is ___ the window.", "options": ["behind", "next to", "in front of", "under"], "correctIndex": 1, "explanation": "The text says: 'My bed is next to the window.'"},
+      {"question": "Where does the writer do homework?", "options": ["on the bed", "at the desk", "on the floor", "in the garden"], "correctIndex": 1, "explanation": "The text says: 'I do my homework at the desk.'"},
+      {"question": "What is on the desk?", "options": ["a picture", "a lamp", "a book", "a toy"], "correctIndex": 1, "explanation": "The text says: 'There is a lamp on the desk.'"},
+      {"question": "What can the writer see from the window?", "options": ["the street", "the garden", "the school", "the park"], "correctIndex": 1, "explanation": "The text says: 'I can see the garden from my window.'"},
+      {"question": "When does the writer clean the room?", "options": ["every Monday", "every Thursday", "every Friday", "every Sunday"], "correctIndex": 2, "explanation": "The text says: 'I clean my room every Friday.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_15", "title": "A Letter to a Friend", "level": "A1", "wordCount": 55,
+    "text": "Dear Sara, How are you? I am fine. I live in a new city now. The city is very big. My school is nice. I have many new friends. They are kind and funny. I like my new teacher too. But I miss you and my old friends. Please write to me soon. Tell me about your school. I want to visit you next summer. Your friend, Maryam.",
+    "questions": [
+      {"question": "Who wrote the letter?", "options": ["Sara", "Maryam", "the teacher", "the mother"], "correctIndex": 1, "explanation": "The letter ends with 'Your friend, Maryam.'"},
+      {"question": "Where does Maryam live now?", "options": ["in an old city", "in a new city", "in a village", "in a small town"], "correctIndex": 1, "explanation": "The text says: 'I live in a new city now.'"},
+      {"question": "Maryam has ___ new friends.", "options": ["no", "a few", "many", "two"], "correctIndex": 2, "explanation": "The text says: 'I have many new friends.'"},
+      {"question": "Maryam misses ___.", "options": ["her school", "her teacher", "Sara and old friends", "her city"], "correctIndex": 2, "explanation": "The text says: 'I miss you and my old friends.'"},
+      {"question": "When does Maryam want to visit Sara?", "options": ["next winter", "next summer", "next spring", "next month"], "correctIndex": 1, "explanation": "The text says: 'I want to visit you next summer.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_16", "title": "At the Restaurant", "level": "A1", "wordCount": 55,
+    "text": "Yesterday, my family went to a restaurant. The restaurant was small but clean. A waiter gave us the menu. My father ordered rice and chicken. My mother ordered a salad. I ordered a pizza and a glass of orange juice. The food was very good. We talked and laughed. After dinner, my father paid the bill. We went home by car. It was a nice evening.",
+    "questions": [
+      {"question": "When did the family go to the restaurant?", "options": ["today", "yesterday", "last week", "last month"], "correctIndex": 1, "explanation": "The text says: 'Yesterday, my family went to a restaurant.'"},
+      {"question": "What did the father order?", "options": ["pizza", "salad", "rice and chicken", "soup"], "correctIndex": 2, "explanation": "The text says: 'My father ordered rice and chicken.'"},
+      {"question": "What did the writer order?", "options": ["salad and water", "pizza and orange juice", "rice and chicken", "soup and bread"], "correctIndex": 1, "explanation": "The text says: 'I ordered a pizza and a glass of orange juice.'"},
+      {"question": "Who paid the bill?", "options": ["the mother", "the writer", "the father", "the waiter"], "correctIndex": 2, "explanation": "The text says: 'my father paid the bill.'"},
+      {"question": "How did they go home?", "options": ["by bus", "by taxi", "by car", "on foot"], "correctIndex": 2, "explanation": "The text says: 'We went home by car.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_17", "title": "My Teacher", "level": "A1", "wordCount": 50,
+    "text": "My English teacher is Mr. Brown. He is from England. He is thirty years old. He is tall and has short brown hair. Mr. Brown is very kind and patient. He speaks slowly and clearly. He helps us learn English. He uses pictures and games in class. I like his class very much. English is my favorite subject because of Mr. Brown.",
+    "questions": [
+      {"question": "Where is Mr. Brown from?", "options": ["America", "England", "Canada", "Australia"], "correctIndex": 1, "explanation": "The text says: 'He is from England.'"},
+      {"question": "How old is Mr. Brown?", "options": ["twenty", "twenty-five", "thirty", "forty"], "correctIndex": 2, "explanation": "The text says: 'He is thirty years old.'"},
+      {"question": "Mr. Brown speaks ___.", "options": ["fast and loudly", "slowly and clearly", "quietly", "angrily"], "correctIndex": 1, "explanation": "The text says: 'He speaks slowly and clearly.'"},
+      {"question": "What does he use in class?", "options": ["books and pens", "pictures and games", "computers", "videos"], "correctIndex": 1, "explanation": "The text says: 'He uses pictures and games in class.'"},
+      {"question": "Why does the writer like English?", "options": ["it is easy", "because of Mr. Brown", "it is fun", "his father likes it"], "correctIndex": 1, "explanation": "The text says: 'because of Mr. Brown.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_18", "title": "A Rainy Day", "level": "A1", "wordCount": 50,
+    "text": "Today it is raining. The sky is grey. The rain is falling slowly. I don't like rainy days. I can't go outside. I stay at home and read a book. My brother plays computer games. My sister listens to music. My mother makes hot soup. The soup smells good. My father watches the rain from the window. We all stay home today. It is a quiet day.",
+    "questions": [
+      {"question": "How is the weather today?", "options": ["sunny", "rainy", "snowy", "windy"], "correctIndex": 1, "explanation": "The text says: 'Today it is raining.'"},
+      {"question": "The sky is ___.", "options": ["blue", "grey", "white", "black"], "correctIndex": 1, "explanation": "The text says: 'The sky is grey.'"},
+      {"question": "What does the writer do?", "options": ["plays games", "reads a book", "listens to music", "makes soup"], "correctIndex": 1, "explanation": "The text says: 'I stay at home and read a book.'"},
+      {"question": "What does the mother make?", "options": ["tea", "bread", "hot soup", "cake"], "correctIndex": 2, "explanation": "The text says: 'My mother makes hot soup.'"},
+      {"question": "Who watches the rain?", "options": ["the mother", "the father", "the brother", "the sister"], "correctIndex": 1, "explanation": "The text says: 'My father watches the rain from the window.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_19", "title": "My Weekend", "level": "A1", "wordCount": 52,
+    "text": "My weekend is Friday and Saturday. On Friday morning, I sleep late. Then I clean my room and do my homework. In the afternoon, I visit my grandmother. She lives near our house. She makes delicious cookies. On Saturday, I go to the park with my friends. We play football and ride our bikes. In the evening, I watch a movie with my family. I love the weekend.",
+    "questions": [
+      {"question": "What are the writer's weekend days?", "options": ["Saturday and Sunday", "Friday and Saturday", "Thursday and Friday", "Sunday and Monday"], "correctIndex": 1, "explanation": "The text says: 'My weekend is Friday and Saturday.'"},
+      {"question": "What does the writer do on Friday morning?", "options": ["plays football", "sleeps late", "visits grandmother", "watches a movie"], "correctIndex": 1, "explanation": "The text says: 'On Friday morning, I sleep late.'"},
+      {"question": "The grandmother makes ___.", "options": ["soup", "cookies", "pizza", "bread"], "correctIndex": 1, "explanation": "The text says: 'She makes delicious cookies.'"},
+      {"question": "What does the writer do on Saturday?", "options": ["visits grandmother", "goes to the park", "cleans the room", "does homework"], "correctIndex": 1, "explanation": "The text says: 'On Saturday, I go to the park.'"},
+      {"question": "In the evening, the writer watches a movie with ___.", "options": ["friends", "grandmother", "family", "brother"], "correctIndex": 2, "explanation": "The text says: 'I watch a movie with my family.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_20", "title": "A New Bicycle", "level": "A1", "wordCount": 52,
+    "text": "Last week, my father bought me a new bicycle. It is red and very beautiful. It has a small bell and a basket. I was very happy. I ride it every day after school. I ride to the park with my friends. I also ride to the shop for my mother. I always wear my helmet when I ride. My bicycle is my favorite thing now.",
+    "questions": [
+      {"question": "Who bought the bicycle?", "options": ["the mother", "the father", "the brother", "a friend"], "correctIndex": 
