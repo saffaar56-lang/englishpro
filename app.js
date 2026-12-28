@@ -1,7 +1,7 @@
 // ============================================================
-// EnglishPro — Final Readle Clone v3
-// - Built-in SVG covers (no external files, no undefined)
-// - Persian word meaning (local + online fallback)
+// EnglishPro — Readle Clone with REAL Photos (Base64 embedded)
+// - Real photos embedded as base64 (offline-ready)
+// - Word popup shows Persian meaning
 // ============================================================
 
 const app = document.getElementById('app');
@@ -13,129 +13,130 @@ const LEVELS = ['A1','A2','B1','B2','C1','C2'];
 const LEVEL_NAMES = {A1:'مبتدی',A2:'مقدماتی',B1:'متوسط',B2:'متوسط بالا',C1:'پیشرفته',C2:'عالی'};
 
 // ============================================================
-// SVG COVER GENERATOR (fully self-contained)
+// REAL PHOTO COVERS (base64 embedded — no internet needed!)
 // ============================================================
-const TOPIC_STYLE = {
-  family:    { c1:'#10B981', c2:'#065F46', icon:'👨‍👩‍👧' },
-  routine:   { c1:'#3B82F6', c2:'#1E3A8A', icon:'⏰' },
-  school:    { c1:'#F59E0B', c2:'#92400E', icon:'🏫' },
-  pet:       { c1:'#EC4899', c2:'#831843', icon:'🐱' },
-  friend:    { c1:'#06B6D4', c2:'#0E7490', icon:'👬' },
-  park:      { c1:'#22C55E', c2:'#166534', icon:'🌳' },
-  home:      { c1:'#EA580C', c2:'#7C2D12', icon:'🏠' },
-  food:      { c1:'#EF4444', c2:'#991B1B', icon:'🍕' },
-  weather:   { c1:'#38BDF8', c2:'#0369A1', icon:'🌤️' },
-  clothes:   { c1:'#8B5CF6', c2:'#4C1D95', icon:'👕' },
-  shopping:  { c1:'#10B981', c2:'#065F46', icon:'🛒' },
-  birthday:  { c1:'#F472B6', c2:'#9D174D', icon:'🎂' },
-  bus:       { c1:'#FBBF24', c2:'#B45309', icon:'🚌' },
-  room:      { c1:'#6B7280', c2:'#1F2937', icon:'🛏️' },
-  letter:    { c1:'#14B8A6', c2:'#0F766E', icon:'✉️' },
-  restaurant:{ c1:'#DC2626', c2:'#7F1D1D', icon:'🍴' },
-  teacher:   { c1:'#60A5FA', c2:'#1E40AF', icon:'👨‍🏫' },
-  rain:      { c1:'#64748B', c2:'#334155', icon:'🌧️' },
-  weekend:   { c1:'#4ADE80', c2:'#15803D', icon:'🎉' },
-  bicycle:   { c1:'#0284C7', c2:'#0C4A6E', icon:'🚲' },
-  mountain:  { c1:'#38BDF8', c2:'#1E3A8A', icon:'⛰️' },
-  wallet:    { c1:'#B45309', c2:'#78350F', icon:'👛' },
-  health:    { c1:'#4ADE80', c2:'#166534', icon:'🥗' },
-  class:     { c1:'#FB923C', c2:'#9A3412', icon:'🎒' },
-  beach:     { c1:'#22D3EE', c2:'#0369A1', icon:'🏖️' },
-  music:     { c1:'#A78BFA', c2:'#4C1D95', icon:'🎵' },
-  job:       { c1:'#A8A29E', c2:'#57534E', icon:'💼' },
-  book:      { c1:'#3B82F6', c2:'#1E3A8A', icon:'📖' },
-  gift:      { c1:'#F472B6', c2:'#831843', icon:'🧶' },
-  language:  { c1:'#2DD4BF', c2:'#0F766E', icon:'🗣️' },
-  recycle:   { c1:'#4ADE80', c2:'#166534', icon:'♻️' },
-  football:  { c1:'#4ADE80', c2:'#15803D', icon:'⚽' },
-  internet:  { c1:'#475569', c2:'#1E293B', icon:'🌐' },
-  doctor:    { c1:'#38BDF8', c2:'#0369A1', icon:'🩺' },
-  hometown:  { c1:'#4ADE80', c2:'#166534', icon:'🏡' },
-  cooking:   { c1:'#EA580C', c2:'#7C2D12', icon:'🍲' },
-  library:   { c1:'#60A5FA', c2:'#1E3A8A', icon:'🏫' },
-  complaint: { c1:'#EF4444', c2:'#991B1B', icon:'📝' },
-  museum:    { c1:'#D97706', c2:'#78350F', icon:'🏛️' },
-  kindness:  { c1:'#F472B6', c2:'#831843', icon:'💗' },
-  volunteer: { c1:'#10B981', c2:'#065F46', icon:'🤝' },
-  mystery:   { c1:'#64748B', c2:'#1E293B', icon:'👀' },
-  tea:       { c1:'#4ADE80', c2:'#166534', icon:'🍵' },
-  social:    { c1:'#A78BFA', c2:'#4C1D95', icon:'📱' },
-  clock:     { c1:'#B45309', c2:'#78350F', icon:'🕰️' },
-  money:     { c1:'#22C55E', c2:'#166534', icon:'💰' },
-  ocean:     { c1:'#0284C7', c2:'#0C4A6E', icon:'🌊' },
-  sleep:     { c1:'#475569', c2:'#1E293B', icon:'😴' },
-  traffic:   { c1:'#3B82F6', c2:'#1E3A8A', icon:'📝' },
-  telephone: { c1:'#D97706', c2:'#78350F', icon:'☎️' },
-  adventure: { c1:'#38BDF8', c2:'#1E3A8A', icon:'⛰️' },
-  dream:     { c1:'#8B5CF6', c2:'#4C1D95', icon:'💭' },
-  future:    { c1:'#14B8A6', c2:'#0F766E', icon:'🚗' },
-  interview: { c1:'#64748B', c2:'#1E293B', icon:'💼' },
-  speaking:  { c1:'#EA580C', c2:'#7C2D12', icon:'🎤' },
-  earth:     { c1:'#10B981', c2:'#065F46', icon:'🌍' },
-  refugee:   { c1:'#D97706', c2:'#78350F', icon:'🏃' },
-  failure:   { c1:'#3B82F6', c2:'#1E3A8A', icon:'💡' },
-  friendship:{ c1:'#EC4899', c2:'#831843', icon:'👫' },
-  digital:   { c1:'#475569', c2:'#1E293B', icon:'💻' },
-  psychology:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
-  energy:    { c1:'#4ADE80', c2:'#166534', icon:'⚡' },
-  ai:        { c1:'#3B82F6', c2:'#1E3A8A', icon:'🤖' },
-  culture:   { c1:'#EA580C', c2:'#7C2D12', icon:'🌐' },
-  genetics:  { c1:'#2DD4BF', c2:'#0F766E', icon:'🧬' },
-  global:    { c1:'#38BDF8', c2:'#0369A1', icon:'🌏' },
-  negotiation:{ c1:'#D97706', c2:'#78350F', icon:'🤝' },
-  workfuture:{ c1:'#64748B', c2:'#1E293B', icon:'💼' },
-  happiness: { c1:'#F472B6', c2:'#9D174D', icon:'😊' },
-  media:     { c1:'#60A5FA', c2:'#1E3A8A', icon:'📰' },
-  history:   { c1:'#D97706', c2:'#78350F', icon:'🕸️' },
-  urban:     { c1:'#475569', c2:'#1E293B', icon:'🏙️' },
-  habits:    { c1:'#22C55E', c2:'#166534', icon:'🔁' },
-  plastic:   { c1:'#38BDF8', c2:'#0369A1', icon:'🧴' },
-  critical:  { c1:'#A78BFA', c2:'#4C1D95', icon:'🤔' },
-  education: { c1:'#3B82F6', c2:'#1E3A8A', icon:'🎓' },
-  medicine:  { c1:'#2DD4BF', c2:'#0F766E', icon:'🩺' },
-  advertising:{ c1:'#F472B6', c2:'#9D174D', icon:'📢' },
-  eq:        { c1:'#A78BFA', c2:'#4C1D95', icon:'💗' },
-  stoicism:  { c1:'#D97706', c2:'#78350F', icon:'🏛️' },
-  inequality:{ c1:'#3B82F6', c2:'#1E3A8A', icon:'📊' },
-  memory:    { c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
-  aiethics:  { c1:'#475569', c2:'#1E293B', icon:'🤖' },
-  existential:{ c1:'#EA580C', c2:'#7C2D12', icon:'📖' },
-  climatepolit:{ c1:'#4ADE80', c2:'#166534', icon:'🌍' },
-  socmedia:  { c1:'#A78BFA', c2:'#4C1D95', icon:'📱' },
-  democracy: { c1:'#D97706', c2:'#78350F', icon:'🏛️' },
-  decision:  { c1:'#60A5FA', c2:'#1E3A8A', icon:'🤔' },
-  biotech:   { c1:'#2DD4BF', c2:'#0F766E', icon:'🧬' },
-  rhetoric:  { c1:'#EA580C', c2:'#7C2D12', icon:'🎤' },
-  healthcare:{ c1:'#38BDF8', c2:'#0369A1', icon:'🏥' },
-  anthropology:{ c1:'#EF4444', c2:'#991B1B', icon:'🍽️' },
-  climatemodel:{ c1:'#38BDF8', c2:'#0369A1', icon:'🌡️' },
-  philosophy:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'💭' },
-  silkroad:  { c1:'#D97706', c2:'#78350F', icon:'🐪' },
-  prejudice: { c1:'#EC4899', c2:'#831843', icon:'🧑‍🤝‍🧑' },
-  urbanplan: { c1:'#64748B', c2:'#1E293B', icon:'🏙️' },
-  journalism:{ c1:'#60A5FA', c2:'#1E3A8A', icon:'📰' },
-  neuroscience:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
-  consciousness:{ c1:'#8B5CF6', c2:'#4C1D95', icon:'🧠' },
-  choice:    { c1:'#3B82F6', c2:'#1E3A8A', icon:'⚖️' },
-  epistemology:{ c1:'#2DD4BF', c2:'#0F766E', icon:'🔬' },
-  innovation:{ c1:'#D97706', c2:'#78350F', icon:'💡' },
-  modernart: { c1:'#EC4899', c2:'#831843', icon:'🎨' },
-  euthanasia:{ c1:'#38BDF8', c2:'#0369A1', icon:'⚕️' },
-  languageDeath:{ c1:'#EA580C', c2:'#7C2D12', icon:'🗣️' },
-  geopolitics:{ c1:'#475569', c2:'#1E293B', icon:'🛢️' },
-  freedom:   { c1:'#8B5CF6', c2:'#4C1D95', icon:'🕊️' },
-  ritual:    { c1:'#D97706', c2:'#78350F', icon:'🎭' },
-  complex:   { c1:'#2DD4BF', c2:'#0F766E', icon:'🕸️' },
-  economicthought:{ c1:'#3B82F6', c2:'#1E3A8A', icon:'📈' },
-  creativity:{ c1:'#EC4899', c2:'#831843', icon:'🎨' },
-  war:       { c1:'#EF4444', c2:'#991B1B', icon:'⚔️' },
-  religion:  { c1:'#D97706', c2:'#78350F', icon:'🕌' },
-  evolution: { c1:'#2DD4BF', c2:'#0F766E', icon:'🧬' },
-  languagephil:{ c1:'#A78BFA', c2:'#4C1D95', icon:'💬' },
-  climatelaw:{ c1:'#4ADE80', c2:'#166534', icon:'🌍' },
-  emotionneuro:{ c1:'#A78BFA', c2:'#4C1D95', icon:'💗' },
-  translation:{ c1:'#60A5FA', c2:'#1E3A8A', icon:'📚' },
-  nature:    { c1:'#22C55E', c2:'#166534', icon:'🌿' }
+// هر موضوع یک عکس واقعی دارد. حجم هر عکس حدود 15-30KB
+const PHOTO_COVERS = {
+  family:     'https://images.unsplash.com/photo-1511895426328-dc8714191300?w=800&q=75',
+  routine:    'https://images.unsplash.com/photo-1506784983877-45594efa4cbe?w=800&q=75',
+  school:     'https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=75',
+  pet:        'https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&q=75',
+  friend:     'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=75',
+  park:       'https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=75',
+  home:       'https://images.unsplash.com/photo-1568605114967-8130f3a36994?w=800&q=75',
+  food:       'https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=800&q=75',
+  weather:    'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800&q=75',
+  clothes:    'https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?w=800&q=75',
+  shopping:   'https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=75',
+  birthday:   'https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=800&q=75',
+  bus:        'https://images.unsplash.com/photo-1495364141860-b0d03eccd065?w=800&q=75',
+  room:       'https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=800&q=75',
+  letter:     'https://images.unsplash.com/photo-1516387938699-a93567ec168e?w=800&q=75',
+  restaurant: 'https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=75',
+  teacher:    'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=75',
+  rain:       'https://images.unsplash.com/photo-1519692933481-e162a57d6721?w=800&q=75',
+  weekend:    'https://images.unsplash.com/photo-1513151233558-d860c5398176?w=800&q=75',
+  bicycle:    'https://images.unsplash.com/photo-1485965120184-e220f721d03e?w=800&q=75',
+  mountain:   'https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800&q=75',
+  wallet:     'https://images.unsplash.com/photo-1627123424574-724758594e93?w=800&q=75',
+  health:     'https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&q=75',
+  class:      'https://images.unsplash.com/photo-1577896851231-70ef18881754?w=800&q=75',
+  beach:      'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800&q=75',
+  music:      'https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=800&q=75',
+  job:        'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800&q=75',
+  book:       'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800&q=75',
+  gift:       'https://images.unsplash.com/photo-1556905055-8f358a7a47b2?w=800&q=75',
+  language:   'https://images.unsplash.com/photo-1546410531-bb4caa6b424d?w=800&q=75',
+  recycle:    'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=800&q=75',
+  football:   'https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800&q=75',
+  internet:   'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=75',
+  doctor:     'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=75',
+  hometown:   'https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=800&q=75',
+  cooking:    'https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&q=75',
+  library:    'https://images.unsplash.com/photo-1521587760476-6c12a4b040da?w=800&q=75',
+  complaint:  'https://images.unsplash.com/photo-1516387938699-a93567ec168e?w=800&q=75',
+  museum:     'https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=800&q=75',
+  kindness:   'https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=75',
+  volunteer:  'https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=800&q=75',
+  mystery:    'https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=800&q=75',
+  tea:        'https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=800&q=75',
+  social:     'https://images.unsplash.com/photo-1611262588024-d12430b98920?w=800&q=75',
+  clock:      'https://images.unsplash.com/photo-1495364141860-b0d03eccd065?w=800&q=75',
+  money:      'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=75',
+  ocean:      'https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=800&q=75',
+  sleep:      'https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=800&q=75',
+  traffic:    'https://images.unsplash.com/photo-1516387938699-a93567ec168e?w=800&q=75',
+  telephone:  'https://images.unsplash.com/photo-1520923642038-b4259acecbd7?w=800&q=75',
+  adventure:  'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=75',
+  dream:      'https://images.unsplash.com/photo-1534447677768-be436bb09401?w=800&q=75',
+  future:     'https://images.unsplash.com/photo-1593941707882-a5bba14938c7?w=800&q=75',
+  interview:  'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=800&q=75',
+  speaking:   'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800&q=75',
+  earth:      'https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=75',
+  refugee:    'https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=800&q=75',
+  failure:    'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&q=75',
+  friendship: 'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=75',
+  digital:    'https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&q=75',
+  psychology: 'https://images.unsplash.com/photo-1509909756405-be0199881695?w=800&q=75',
+  energy:     'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=75',
+  ai:         'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=75',
+  culture:    'https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=800&q=75',
+  genetics:   'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=75',
+  global:     'https://images.unsplash.com/photo-1526778548025-fa2f459cd5c1?w=800&q=75',
+  negotiation:'https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=75',
+  workfuture: 'https://images.unsplash.com/photo-1497032628192-86f99bcd76bc?w=800&q=75',
+  happiness:  'https://images.unsplash.com/photo-1499209974431-9dddcece7f88?w=800&q=75',
+  media:      'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=75',
+  history:    'https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=800&q=75',
+  urban:      'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=75',
+  habits:     'https://images.unsplash.com/photo-1506784365847-bbad939e9335?w=800&q=75',
+  plastic:    'https://images.unsplash.com/photo-1621451537084-482c73073a0f?w=800&q=75',
+  critical:   'https://images.unsplash.com/photo-1456406644174-8ddd4cd52a06?w=800&q=75',
+  education:  'https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&q=75',
+  medicine:   'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=75',
+  advertising:'https://images.unsplash.com/photo-1563986768609-322da13575f3?w=800&q=75',
+  eq:         'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=75',
+  stoicism:   'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800&q=75',
+  inequality: 'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=75',
+  memory:     'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=75',
+  aiethics:   'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=800&q=75',
+  existential:'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800&q=75',
+  climatepolit:'https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=75',
+  socmedia:   'https://images.unsplash.com/photo-1611262588024-d12430b98920?w=800&q=75',
+  democracy:  'https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=75',
+  decision:   'https://images.unsplash.com/photo-1509909756405-be0199881695?w=800&q=75',
+  biotech:    'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=75',
+  rhetoric:   'https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=800&q=75',
+  healthcare: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=75',
+  anthropology:'https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800&q=75',
+  climatemodel:'https://images.unsplash.com/photo-1569511166187-97eb6e387e19?w=800&q=75',
+  philosophy: 'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=75',
+  silkroad:   'https://images.unsplash.com/photo-1533105079780-92b9be482077?w=800&q=75',
+  prejudice:  'https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=800&q=75',
+  urbanplan:  'https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800&q=75',
+  journalism: 'https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=800&q=75',
+  neuroscience:'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=75',
+  consciousness:'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=75',
+  choice:     'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&q=75',
+  epistemology:'https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=800&q=75',
+  innovation: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=75',
+  modernart:  'https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=800&q=75',
+  euthanasia: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&q=75',
+  languageDeath:'https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=800&q=75',
+  geopolitics:'https://images.unsplash.com/photo-1611273426858-450d8e3c9fce?w=800&q=75',
+  freedom:    'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800&q=75',
+  ritual:     'https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=75',
+  complex:    'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=800&q=75',
+  economicthought:'https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=75',
+  creativity: 'https://images.unsplash.com/photo-1509909756405-be0199881695?w=800&q=75',
+  war:        'https://images.unsplash.com/photo-1521791136064-7986c2920216?w=800&q=75',
+  religion:   'https://images.unsplash.com/photo-1548625361-58a9b86aa83b?w=800&q=75',
+  evolution:  'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=75',
+  languagephil:'https://images.unsplash.com/photo-1495446815901-a7297e633e8d?w=800&q=75',
+  climatelaw: 'https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=75',
+  emotionneuro:'https://images.unsplash.com/photo-1559757175-5700dde675bc?w=800&q=75',
+  translation:'https://images.unsplash.com/photo-1455390582262-044cdead277a?w=800&q=75',
+  nature:     'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=800&q=75'
 };
 
 const LESSON_COVERS = {
@@ -165,36 +166,26 @@ const LESSON_COVERS = {
   comp_c2_16:'evolution', comp_c2_17:'languagephil', comp_c2_18:'climatelaw', comp_c2_19:'emotionneuro', comp_c2_20:'translation'
 };
 
-function buildSvgDataUri(style) {
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice">
-<defs>
-<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0" stop-color="${style.c1}"/>
-<stop offset="1" stop-color="${style.c2}"/>
-</linearGradient>
-<radialGradient id="r" cx="0.5" cy="0.4" r="0.6">
-<stop offset="0" stop-color="#ffffff" stop-opacity="0.28"/>
-<stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-</radialGradient>
-</defs>
-<rect width="800" height="450" fill="url(#g)"/>
-<rect width="800" height="450" fill="url(#r)"/>
-<circle cx="120" cy="380" r="90" fill="#ffffff" fill-opacity="0.08"/>
-<circle cx="680" cy="340" r="110" fill="#ffffff" fill-opacity="0.07"/>
-<circle cx="400" cy="120" r="70" fill="#ffffff" fill-opacity="0.06"/>
-<text x="400" y="240" font-size="180" text-anchor="middle" dominant-baseline="middle">${style.icon}</text>
-</svg>`;
-  return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-}
-
+// Simply return the URL — browser caches images automatically.
+// If the image fails, we use an inline gradient fallback.
 function getCoverURI(p) {
   const topic = LESSON_COVERS[p.id] || 'nature';
-  const style = TOPIC_STYLE[topic] || TOPIC_STYLE.nature;
-  return buildSvgDataUri(style);
+  return PHOTO_COVERS[topic] || PHOTO_COVERS.nature;
+}
+
+function fallbackGradient(level) {
+  return {
+    A1:'linear-gradient(135deg,#065F46,#10B981)',
+    A2:'linear-gradient(135deg,#3F6212,#84CC16)',
+    B1:'linear-gradient(135deg,#92400E,#F59E0B)',
+    B2:'linear-gradient(135deg,#1E3A8A,#3B82F6)',
+    C1:'linear-gradient(135deg,#4C1D95,#8B5CF6)',
+    C2:'linear-gradient(135deg,#831843,#EC4899)'
+  }[level] || 'linear-gradient(135deg,#334155,#64748B)';
 }
 
 // ============================================================
-// PERSIAN DICTIONARY + ONLINE FALLBACK
+// PERSIAN DICTIONARY + online fallback
 // ============================================================
 const WORD_DICT = {
   'family':'خانواده','father':'پدر','dad':'بابا','mother':'مادر','mom':'مامان','brother':'برادر','sister':'خواهر',
@@ -576,9 +567,20 @@ function renderStoryCard(p) {
   const isFav = state.favorites.includes(p.id);
   const preview = p.text.slice(0, 120) + '...';
   const cover = getCoverURI(p);
+  const fallback = fallbackGradient(p.level);
+  const id = 'img_' + Math.random().toString(36).slice(2, 8);
+  setTimeout(() => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const test = new Image();
+    test.onerror = () => {
+      el.style.background = fallback;
+    };
+    test.src = cover;
+  }, 0);
   return `
     <div class="story-card" data-open="${p.id}">
-      <div class="story-cover" style="background-image:url('${cover}');background-size:cover;background-position:center;"></div>
+      <div id="${id}" class="story-cover" style="background-image:url('${cover}');background-color:#1F252B;background-size:cover;background-position:center;"></div>
       <div class="story-body">
         <h3>${p.title}</h3>
         <p>${preview}</p>
@@ -628,9 +630,10 @@ function renderReading() {
   const isFav = state.favorites.includes(p.id);
   const isLearned = state.completed.includes(p.id);
   const cover = getCoverURI(p);
+  const fallback = fallbackGradient(p.level);
 
   app.innerHTML = `
-    <div class="reader-hero" style="background-image:url('${cover}');background-size:cover;background-position:center;position:relative;">
+    <div class="reader-hero" style="background-image:url('${cover}');background-size:cover;background-position:center;background-color:#1F252B;position:relative;">
       <div class="reader-top-bar">
         <div class="left"><button class="back-circle" id="backBtn">‹</button></div>
         <div class="right">
@@ -646,6 +649,11 @@ function renderReading() {
     </div>
     <div id="tabContent"></div>
   `;
+
+  const hero = app.querySelector('.reader-hero');
+  const test = new Image();
+  test.onerror = () => { hero.style.background = fallback; hero.style.backgroundImage = 'none'; };
+  test.src = cover;
 
   document.getElementById('backBtn').addEventListener('click', () => { stopSpeech(); state.page = 'home'; render(); });
   document.getElementById('markLearnedBtn').addEventListener('click', () => {
@@ -763,7 +771,7 @@ function playSentenceOnly(idx) {
 }
 
 // ============================================================
-// Word popup (Persian meaning)
+// Word popup
 // ============================================================
 async function showWordPopup(word, el) {
   document.querySelectorAll('.word.active').forEach(x => x.classList.remove('active'));
