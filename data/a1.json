@@ -1,0 +1,44 @@
+[
+  {
+    "id": "comp_a1_01",
+    "title": "My Family",
+    "level": "A1",
+    "wordCount": 45,
+    "text": "Hello! My name is Ali. I am from Iran. I have a small family. My father is a teacher. My mother is a doctor. I have one brother and one sister. My brother is ten years old. My sister is six years old. We live in a big house. I love my family very much.",
+    "questions": [
+      {"question": "Ali is from ___.", "options": ["Iran", "Turkey", "England", "France"], "correctIndex": 0, "explanation": "Ali says: 'I am from Iran.'"},
+      {"question": "Ali's father is a ___.", "options": ["doctor", "teacher", "driver", "farmer"], "correctIndex": 1, "explanation": "The text says: 'My father is a teacher.'"},
+      {"question": "How many brothers does Ali have?", "options": ["one", "two", "three", "four"], "correctIndex": 0, "explanation": "Ali says: 'I have one brother.'"},
+      {"question": "Ali's sister is ___ years old.", "options": ["ten", "six", "eight", "five"], "correctIndex": 1, "explanation": "The text says: 'My sister is six years old.'"},
+      {"question": "What is the main idea of the text?", "options": ["Ali's school", "Ali's family", "Ali's city", "Ali's friends"], "correctIndex": 1, "explanation": "The text is about Ali and his family."}
+    ]
+  },
+  {
+    "id": "comp_a1_02",
+    "title": "My Day",
+    "level": "A1",
+    "wordCount": 55,
+    "text": "I wake up at seven o'clock every morning. I wash my face and brush my teeth. Then I eat breakfast. I usually have bread and cheese for breakfast. I go to school at eight o'clock. I study English and math at school. I come home at two o'clock. In the afternoon, I do my homework. In the evening, I watch TV or read a book. I go to bed at ten o'clock.",
+    "questions": [
+      {"question": "When does the writer wake up?", "options": ["at six", "at seven", "at eight", "at nine"], "correctIndex": 1, "explanation": "The text says: 'I wake up at seven o'clock.'"},
+      {"question": "What does the writer eat for breakfast?", "options": ["eggs and milk", "bread and cheese", "rice and meat", "fruit"], "correctIndex": 1, "explanation": "The text says: 'I usually have bread and cheese.'"},
+      {"question": "The writer goes to school at ___.", "options": ["seven", "eight", "two", "ten"], "correctIndex": 1, "explanation": "The text says: 'I go to school at eight o'clock.'"},
+      {"question": "What does the writer do in the afternoon?", "options": ["watches TV", "does homework", "plays football", "reads a book"], "correctIndex": 1, "explanation": "The text says: 'In the afternoon, I do my homework.'"},
+      {"question": "What time does the writer go to bed?", "options": ["eight", "nine", "ten", "eleven"], "correctIndex": 2, "explanation": "The text says: 'I go to bed at ten o'clock.'"}
+    ]
+  },
+  {
+    "id": "comp_a1_03",
+    "title": "My School",
+    "level": "A1",
+    "wordCount": 50,
+    "text": "My school is big and beautiful. It has many classrooms. My classroom is on the second floor. There are twenty students in my class. My teacher's name is Mrs. Smith. She is very kind. We have a big library in our school. I like to read books there. We also have a playground. I play football with my friends there.",
+    "questions": [
+      {"question": "The classroom is on the ___ floor.", "options": ["first", "second", "third", "fourth"], "correctIndex": 1, "explanation": "The text says: 'My classroom is on the second floor.'"},
+      {"question": "How many students are in the class?", "options": ["fifteen", "twenty", "twenty-five", "thirty"], "correctIndex": 1, "explanation": "The text says: 'There are twenty students in my class.'"},
+      {"question": "Mrs. Smith is ___.", "options": ["strict", "kind", "tall", "old"], "correctIndex": 1, "explanation": "The text says: 'She is very kind.'"},
+      {"question": "What does the writer do in the library?", "options": ["plays football", "reads books", "does homework", "sings songs"], "correctIndex": 1, "explanation": "The text says: 'I like to read books there.'"},
+      {"question": "The writer plays football with ___.", "options": ["his teacher", "his brother", "his friends", "his father"], "correctIndex": 2, "explanation": "The text says: 'I play football with my friends.'"}
+    ]
+  }
+]
