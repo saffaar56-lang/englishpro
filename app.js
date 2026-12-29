@@ -452,8 +452,12 @@ async function loadAllData() {
 
 function applySettings() {
   document.documentElement.style.setProperty('--font-size-mult', state.settings.largeFont ? '1.22' : '1');
-  document.body.style.background = state.settings.darkMode ? '#0B0E11' : '#F9FAFB';
-  document.body.style.color = state.settings.darkMode ? '#FFFFFF' : '#111827';
+  if (state.settings.darkMode) {
+    document.body.classList.remove('light-mode');
+  } else {
+    document.body.classList.add('light-mode');
+  }
+}
 }
 
 function saveAll() {
