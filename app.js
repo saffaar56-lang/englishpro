@@ -1,8 +1,10 @@
 // ============================================================
-// EnglishPro — Final Version (Option C)
-// 1) Rich artistic SVG covers (always visible, offline-ready)
-// 2) Real Unsplash photos overlay (when internet available)
-// 3) Persian word meaning (local dict + online fallback)
+// EnglishPro — Final Version
+// - Rich SVG covers + real Unsplash photos
+// - Persian word meaning (local dict + online fallback)
+// - Persian sentence translation (translations.js + fallback)
+// - Light / Dark mode
+// - Audio, Quiz, Keywords, Training, Flashcards, Library
 // ============================================================
 
 const app = document.getElementById('app');
@@ -14,7 +16,7 @@ const LEVELS = ['A1','A2','B1','B2','C1','C2'];
 const LEVEL_NAMES = {A1:'مبتدی',A2:'مقدماتی',B1:'متوسط',B2:'متوسط بالا',C1:'پیشرفته',C2:'عالی'};
 
 // ============================================================
-// SVG + Real photo per topic
+// Topic style for SVG + Photo covers
 // ============================================================
 const TOPICS = {
   family:     { c1:'#10B981', c2:'#065F46', icon:'👨‍👩‍👧', scene:'forest',   photo:'1511895426328-dc8714191300' },
@@ -167,7 +169,7 @@ const LESSON_COVERS = {
 };
 
 // ============================================================
-// SVG ARTISTIC COVER GENERATOR
+// SVG cover generator
 // ============================================================
 function buildSvgCover(style) {
   const scenes = {
@@ -250,7 +252,6 @@ ${scene}
   return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
 }
 
-// Return SVG (always works) + Real photo URL (tries to overlay)
 function getCoverData(p) {
   const topic = LESSON_COVERS[p.id] || 'nature';
   const style = TOPICS[topic] || TOPICS.nature;
@@ -262,7 +263,7 @@ function getCoverData(p) {
 }
 
 // ============================================================
-// Persian dictionary + online fallback
+// Persian dictionary (for words)
 // ============================================================
 const WORD_DICT = {
   'family':'خانواده','father':'پدر','dad':'بابا','mother':'مادر','mom':'مامان','brother':'برادر','sister':'خواهر',
@@ -350,33 +351,20 @@ const WORD_DICT = {
   'four':'چهار','five':'پنج','six':'شش','seven':'هفت','eight':'هشت','nine':'نه','ten':'ده'
 };
 
-const PHRASE_DICT = {
-  'i am from iran':'من اهل ایران هستم',
-  'my name is ali':'اسم من علی است',
-  'nice to meet you':'از آشنایی خوشحالم',
-  'how are you':'حالت چطور است',
-  'i am fine':'خوبم',
-  'my father is a teacher':'پدر من معلم است',
-  'my mother is a doctor':'مادر من دکتر است',
-  'i have one brother and one sister':'من یک برادر و یک خواهر دارم',
-  'we live in a big house':'ما در یک خانه بزرگ زندگی می‌کنیم',
-  'i love my family very much':'من خانواده‌ام را خیلی دوست دارم',
-  'i go to school at eight o\'clock':'من ساعت هشت به مدرسه می‌روم'
-};
-
 function localWordMeaning(w) {
   const clean = w.toLowerCase().replace(/[^a-z']/g, '');
   return WORD_DICT[clean] || null;
 }
 
 function localSentenceMeaning(sent) {
-  const lower = sent.toLowerCase().replace(/[.?!,]/g, '').trim();
-  for (const k in PHRASE_DICT) if (lower.includes(k)) return PHRASE_DICT[k];
   const parts = sent.split(/\s+/).map(w => WORD_DICT[w.toLowerCase().replace(/[^a-z']/g,'')]).filter(Boolean);
   if (parts.length >= sent.split(/\s+/).length * 0.6) return parts.join(' ');
   return null;
 }
 
+// ============================================================
+// Online translation (MyMemory)
+// ============================================================
 const transCache = {};
 async function onlineTranslate(text) {
   const key = text.toLowerCase().trim();
@@ -402,20 +390,19 @@ async function getSentenceMeaning(sent) {
   const trimmed = sent.trim();
   const pid = state.activePassage ? state.activePassage.id : null;
 
-  // 1. اول از ترجمه‌های روان آماده (translations.js)
+  // 1. ترجمه روان آماده از translations.js
   if (pid && window.SENTENCE_TRANSLATIONS && window.SENTENCE_TRANSLATIONS[pid]) {
     const dict = window.SENTENCE_TRANSLATIONS[pid];
     if (dict[trimmed]) return dict[trimmed];
   }
 
-  // 2. دیکشنری محلی (کلمه‌به‌کلمه)
+  // 2. دیکشنری محلی
   const local = localSentenceMeaning(trimmed);
   if (local) return local;
 
-  // 3. در نهایت آنلاین
+  // 3. آنلاین
   const online = await onlineTranslate(trimmed);
   return online || '(ترجمه در دسترس نیست)';
-}
 }
 
 // ============================================================
@@ -470,7 +457,6 @@ function applySettings() {
   } else {
     document.body.classList.add('light-mode');
   }
-}
 }
 
 function saveAll() {
@@ -636,7 +622,7 @@ function renderHome() {
       `).join('')}
     </div>
     <div class="discover-bar">
-      <div style="font-size:14px;color:#D1D5DB;font-weight:600;">Explore by level: ${state.selectedLevel === 'ALL' ? 'All' : state.selectedLevel}</div>
+      <div style="font-size:14px;color:var(--text);font-weight:600;">Explore by level: ${state.selectedLevel === 'ALL' ? 'All' : state.selectedLevel}</div>
       <button class="hide-learned-btn" id="hideLearnedBtn">Hide learned ${state.hideLearned ? '✓' : '○'}</button>
     </div>
     <div class="filter-chips">
@@ -666,9 +652,7 @@ function renderStoryCard(p) {
   setTimeout(() => {
     const el = document.getElementById(imgId);
     if (!el) return;
-    // Start with SVG (guaranteed visible)
     el.style.backgroundImage = `url('${cover.svg}')`;
-    // Try to upgrade to real photo
     const test = new Image();
     test.onload = () => {
       el.style.backgroundImage = `url('${cover.photo}'), url('${cover.svg}')`;
@@ -794,31 +778,21 @@ function renderTabContent(isFav) {
     const sentencesWrap = document.getElementById('sentencesWrap');
     sentencesWrap.innerHTML = sentences.map((s, i) => renderSentenceBlock(s, i)).join('');
     attachSentenceEvents();
-    async function fillSentenceTranslations(sentences) {
-  const p = state.activePassage;
-  const pid = p ? p.id : null;
-  const dict = (pid && window.SENTENCE_TRANSLATIONS && window.SENTENCE_TRANSLATIONS[pid]) || {};
-
-  for (let i = 0; i < sentences.length; i++) {
-    const el = document.querySelector(`[data-tr-idx="${i}"]`);
-    if (!el) continue;
-    const trimmed = sentences[i].trim();
-
-    // اول ترجمه روان آماده
-    if (dict[trimmed]) {
-      el.textContent = dict[trimmed];
-      continue;
-    }
-    // بعد دیکشنری محلی
-    const local = localSentenceMeaning(trimmed);
-    if (local) {
-      el.textContent = local;
-      continue;
-    }
-    // در نهایت آنلاین
-    el.textContent = 'در حال ترجمه...';
-    const meaning = await getSentenceMeaning(trimmed);
-    el.textContent = meaning;
+    fillSentenceTranslations(sentences);
+    document.getElementById('eyeBtn').addEventListener('click', () => {
+      state.showTranslation = !state.showTranslation;
+      document.querySelectorAll('.sentence-translation').forEach(el => el.classList.toggle('show', state.showTranslation));
+      document.getElementById('eyeBtn').textContent = state.showTranslation ? '👁️' : '🙈';
+    });
+    document.getElementById('metaFavBtn').addEventListener('click', () => {
+      if (state.favorites.includes(p.id)) state.favorites = state.favorites.filter(x => x !== p.id);
+      else state.favorites.push(p.id);
+      saveAll(); renderReading();
+    });
+  } else if (state.storyTab === 'quiz') {
+    renderQuizTab(wrap);
+  } else {
+    renderKeywordsTab(wrap);
   }
 }
 
@@ -845,10 +819,25 @@ function renderSentenceBlock(sentence, idx) {
 }
 
 async function fillSentenceTranslations(sentences) {
+  const p = state.activePassage;
+  const pid = p ? p.id : null;
+  const dict = (pid && window.SENTENCE_TRANSLATIONS && window.SENTENCE_TRANSLATIONS[pid]) || {};
+
   for (let i = 0; i < sentences.length; i++) {
     const el = document.querySelector(`[data-tr-idx="${i}"]`);
     if (!el) continue;
-    const meaning = await getSentenceMeaning(sentences[i]);
+    const trimmed = sentences[i].trim();
+
+    if (dict[trimmed]) {
+      el.textContent = dict[trimmed];
+      continue;
+    }
+    const local = localSentenceMeaning(trimmed);
+    if (local) {
+      el.textContent = local;
+      continue;
+    }
+    const meaning = await getSentenceMeaning(trimmed);
     el.textContent = meaning;
   }
 }
@@ -999,12 +988,12 @@ function finishQuiz(wrap) {
     <div class="quiz-wrap">
       <div class="question-card" style="text-align:center;">
         <h3 style="text-align:center;margin-bottom:8px;">${percent >= 80 ? 'Excellent!' : percent >= 50 ? 'Good job!' : 'Keep trying!'}</h3>
-        <p style="color:#9CA3AF;margin-bottom:12px;">You got ${correct} / ${total}</p>
+        <p style="color:var(--text-secondary);margin-bottom:12px;">You got ${correct} / ${total}</p>
         <div style="font-size:22px;font-weight:800;color:#10B981;">${percent}%</div>
-        <div style="color:#9CA3AF;font-size:13px;margin-top:4px;">+${xpGained} XP</div>
+        <div style="color:var(--text-secondary);font-size:13px;margin-top:4px;">+${xpGained} XP</div>
       </div>
       <button class="cta-btn" id="retryQuizBtn">Retry quiz</button>
-      <button class="cta-btn" style="background:#374151" id="backHomeFromQuiz">Back to stories</button>
+      <button class="cta-btn" style="background:var(--surface-2);color:var(--text)" id="backHomeFromQuiz">Back to stories</button>
     </div>
   `;
   document.getElementById('retryQuizBtn').addEventListener('click', () => {
@@ -1065,7 +1054,7 @@ async function startKeywordSprint(keyWords) {
         <div class="quiz-wrap">
           <div class="question-card" style="text-align:center;">
             <h3 style="text-align:center;">Sprint complete!</h3>
-            <p style="color:#9CA3AF;">مرور کلمات تمام شد</p>
+            <p style="color:var(--text-secondary);">مرور کلمات تمام شد</p>
           </div>
           <button class="cta-btn" id="backToKwBtn">Back to keywords</button>
         </div>
@@ -1080,7 +1069,7 @@ async function startKeywordSprint(keyWords) {
       <div class="quiz-wrap">
         <div class="question-card" style="text-align:center;">
           <div style="font-size:26px;font-weight:800;color:#10B981;direction:ltr;margin-bottom:10px;">${w}</div>
-          <div style="font-size:16px;color:#E5E7EB;direction:rtl;">${meaning}</div>
+          <div style="font-size:16px;color:var(--text);direction:rtl;">${meaning}</div>
         </div>
         <button class="cta-btn" id="sprintNextBtn">Next word →</button>
       </div>
@@ -1171,14 +1160,14 @@ function renderFlashcard() {
   const current = list[state.flashIndex];
   if (!current) {
     app.innerHTML = `
-      <div class="screen-title"><span>${packName(state.trainingPack)} pack</span><button class="back-circle" id="backToPacks" style="background:#1F252B;">‹</button></div>
+      <div class="screen-title"><span>${packName(state.trainingPack)} pack</span><button class="back-circle" id="backToPacks" style="background:var(--surface-2);color:var(--text);">‹</button></div>
       <div class="empty-state">این بسته خالی است.</div>
     `;
     document.getElementById('backToPacks').addEventListener('click', () => { state.trainingView = 'packs'; render(); });
     return;
   }
   app.innerHTML = `
-    <div class="screen-title"><span>${packName(state.trainingPack)} — ${state.flashIndex + 1}/${list.length}</span><button class="back-circle" id="backToPacks" style="background:#1F252B;">‹</button></div>
+    <div class="screen-title"><span>${packName(state.trainingPack)} — ${state.flashIndex + 1}/${list.length}</span><button class="back-circle" id="backToPacks" style="background:var(--surface-2);color:var(--text);">‹</button></div>
     <div class="flash-wrap">
       <div class="flash-card" id="flashCard">
         <div class="fc-word">${current.word}</div>
@@ -1213,7 +1202,7 @@ function renderLibrary() {
   if (state.libraryView === 'favorites') {
     const list = getAllPassages().filter(p => state.favorites.includes(p.id));
     app.innerHTML = `
-      <div class="screen-title"><span>Favorites</span><button class="back-circle" id="backLib" style="background:#1F252B;">‹</button></div>
+      <div class="screen-title"><span>Favorites</span><button class="back-circle" id="backLib" style="background:var(--surface-2);color:var(--text);">‹</button></div>
       <div class="stories-list">
         ${list.length === 0 ? `<div class="empty-state">هنوز داستانی را به علاقه‌مندی اضافه نکردی.</div>` : list.map(p => renderStoryCard(p)).join('')}
       </div>
@@ -1224,7 +1213,7 @@ function renderLibrary() {
   if (state.libraryView === 'learned') {
     const list = getAllPassages().filter(p => state.completed.includes(p.id));
     app.innerHTML = `
-      <div class="screen-title"><span>Learned stories</span><button class="back-circle" id="backLib" style="background:#1F252B;">‹</button></div>
+      <div class="screen-title"><span>Learned stories</span><button class="back-circle" id="backLib" style="background:var(--surface-2);color:var(--text);">‹</button></div>
       <div class="stories-list">
         ${list.length === 0 ? `<div class="empty-state">هنوز درسی را یادگرفته علامت نزدی.</div>` : list.map(p => renderStoryCard(p)).join('')}
       </div>
