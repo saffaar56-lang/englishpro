@@ -399,10 +399,23 @@ async function getWordMeaning(word) {
 }
 
 async function getSentenceMeaning(sent) {
-  const local = localSentenceMeaning(sent);
+  const trimmed = sent.trim();
+  const pid = state.activePassage ? state.activePassage.id : null;
+
+  // 1. اول از ترجمه‌های روان آماده (translations.js)
+  if (pid && window.SENTENCE_TRANSLATIONS && window.SENTENCE_TRANSLATIONS[pid]) {
+    const dict = window.SENTENCE_TRANSLATIONS[pid];
+    if (dict[trimmed]) return dict[trimmed];
+  }
+
+  // 2. دیکشنری محلی (کلمه‌به‌کلمه)
+  const local = localSentenceMeaning(trimmed);
   if (local) return local;
-  const online = await onlineTranslate(sent);
+
+  // 3. در نهایت آنلاین
+  const online = await onlineTranslate(trimmed);
   return online || '(ترجمه در دسترس نیست)';
+}
 }
 
 // ============================================================
@@ -781,21 +794,31 @@ function renderTabContent(isFav) {
     const sentencesWrap = document.getElementById('sentencesWrap');
     sentencesWrap.innerHTML = sentences.map((s, i) => renderSentenceBlock(s, i)).join('');
     attachSentenceEvents();
-    fillSentenceTranslations(sentences);
-    document.getElementById('eyeBtn').addEventListener('click', () => {
-      state.showTranslation = !state.showTranslation;
-      document.querySelectorAll('.sentence-translation').forEach(el => el.classList.toggle('show', state.showTranslation));
-      document.getElementById('eyeBtn').textContent = state.showTranslation ? '👁️' : '🙈';
-    });
-    document.getElementById('metaFavBtn').addEventListener('click', () => {
-      if (state.favorites.includes(p.id)) state.favorites = state.favorites.filter(x => x !== p.id);
-      else state.favorites.push(p.id);
-      saveAll(); renderReading();
-    });
-  } else if (state.storyTab === 'quiz') {
-    renderQuizTab(wrap);
-  } else {
-    renderKeywordsTab(wrap);
+    async function fillSentenceTranslations(sentences) {
+  const p = state.activePassage;
+  const pid = p ? p.id : null;
+  const dict = (pid && window.SENTENCE_TRANSLATIONS && window.SENTENCE_TRANSLATIONS[pid]) || {};
+
+  for (let i = 0; i < sentences.length; i++) {
+    const el = document.querySelector(`[data-tr-idx="${i}"]`);
+    if (!el) continue;
+    const trimmed = sentences[i].trim();
+
+    // اول ترجمه روان آماده
+    if (dict[trimmed]) {
+      el.textContent = dict[trimmed];
+      continue;
+    }
+    // بعد دیکشنری محلی
+    const local = localSentenceMeaning(trimmed);
+    if (local) {
+      el.textContent = local;
+      continue;
+    }
+    // در نهایت آنلاین
+    el.textContent = 'در حال ترجمه...';
+    const meaning = await getSentenceMeaning(trimmed);
+    el.textContent = meaning;
   }
 }
 
