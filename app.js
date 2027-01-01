@@ -28,7 +28,7 @@ const AD_CONFIG = {
   enabled: true,
   image: '',   // مثال: 'ad-banner.jpg' یا 'https://.../banner.jpg'
   link:  '',   // مثال: 'https://...'
-  html:   ''   // مثال: کد iframe تبلیغات شبکه‌ای که استفاده می‌کنید
+  html:   '<div id="pos-article-display-125236"></div>'   // کد جایگاه یکتانت (تصویری)
 };
 
 function renderAdSlot() {

@@ -148,7 +148,8 @@ body {
   text-decoration: none;
 }
 .ad-slot-inner .ad-img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.ad-slot-inner.ad-html { align-items: center; justify-content: center; border-style: solid; }
+.ad-slot-inner.ad-html { align-items: center; justify-content: center; border-style: solid; height: auto; min-height: 100px; }
+.ad-slot-inner.ad-html > div { width: 100%; }
 .ad-slot-inner.ad-html iframe, .ad-slot-inner.ad-html img { max-width: 100%; }
 .ad-placeholder {
   flex-direction: column;
