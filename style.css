@@ -127,6 +127,40 @@ body {
   padding: 6px 18px 10px;
 }
 .discover-bar > div { color: var(--text) !important; }
+
+/* ===== Ad Slot (صفحه اصلی) ===== */
+.ad-slot { margin: 2px 18px 14px; }
+.ad-label {
+  display: block;
+  font-size: 10px;
+  color: var(--text-secondary);
+  opacity: .75;
+  margin-bottom: 4px;
+}
+.ad-slot-inner {
+  display: flex;
+  width: 100%;
+  height: 100px;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--surface-2);
+  border: 1px dashed var(--border);
+  text-decoration: none;
+}
+.ad-slot-inner .ad-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ad-slot-inner.ad-html { align-items: center; justify-content: center; border-style: solid; }
+.ad-slot-inner.ad-html iframe, .ad-slot-inner.ad-html img { max-width: 100%; }
+.ad-placeholder {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  text-align: center;
+  padding: 8px 12px;
+}
+.ad-placeholder-icon { font-size: 24px; line-height: 1; }
+.ad-placeholder-title { font-size: 15px; font-weight: 800; color: var(--text); }
+.ad-placeholder-sub { font-size: 11px; color: var(--text-secondary); }
 .filter-chips {
   display: flex; gap: 8px;
   overflow-x: auto;
