@@ -1,0 +1,2912 @@
+[
+ {
+  "id": "comp_c1_01",
+  "title": "The Philosophy of Stoicism",
+  "level": "C1",
+  "wordCount": 340,
+  "text": "Stoicism is an ancient Greek philosophy that was founded in Athens in the early 3rd century BC by Zeno of Citium. It flourished throughout the Roman and Greek world until the 3rd century AD. Stoicism teaches the development of self-control and fortitude as a means of overcoming destructive emotions. It holds that virtue is the only good, and that the path to happiness is found in accepting the moment as it presents itself, not by allowing oneself to be controlled by the desire for pleasure or fear of pain. A central tenet of Stoicism is the distinction between what is within our control and what is not. Epictetus, one of the most famous Stoic philosophers, famously said, 'Some things are in our control and others not. Things in our control are opinion, pursuit, desire, aversion, and, in a word, whatever are our own actions. Things not in our control are body, property, reputation, command, and, in one word, whatever are not our own actions.' According to Stoic philosophy, we should focus our energy on what we can control — our thoughts, judgments, and actions — and accept what we cannot control with equanimity. This does not mean that Stoics are passive or indifferent. On the contrary, they believe in actively engaging with the world and fulfilling one's duties to family, community, and humanity. However, they do so without attachment to outcomes. Stoicism has experienced a revival in recent years, particularly in the fields of cognitive-behavioral therapy and self-help.",
+  "questions": [
+   {
+    "question": "Who founded Stoicism?",
+    "options": [
+     "Epictetus",
+     "Zeno of Citium",
+     "Marcus Aurelius",
+     "Seneca"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: founded by Zeno of Citium."
+   },
+   {
+    "question": "What is the central tenet of Stoicism?",
+    "options": [
+     "Pursuing pleasure",
+     "The distinction between what is in our control and what is not",
+     "Avoiding all emotions",
+     "Seeking wealth"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: A central tenet of Stoicism is the distinction between what is within our control and what is not."
+   },
+   {
+    "question": "According to the text, what should Stoics focus on?",
+    "options": [
+     "Body and property",
+     "Reputation",
+     "Thoughts, judgments, and actions",
+     "Other people's opinions"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: our thoughts, judgments, and actions."
+   },
+   {
+    "question": "What does 'equanimity' mean?",
+    "options": [
+     "Emotional calmness and balance",
+     "Anger",
+     "Excitement",
+     "Fear"
+    ],
+    "correctIndex": 0,
+    "explanation": "Equanimity means mental calmness and composure."
+   },
+   {
+    "question": "What is the Stoic view on engaging with the world?",
+    "options": [
+     "They avoid the world.",
+     "They actively engage and fulfill duties without attachment to outcomes.",
+     "They only care about themselves.",
+     "They reject all social responsibilities."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: actively engaging with the world and fulfilling one's duties without attachment to outcomes."
+   },
+   {
+    "question": "Why has Stoicism experienced a revival?",
+    "options": [
+     "Because it is easy to understand",
+     "Because of its practical wisdom for modern challenges",
+     "Because it is a religion",
+     "Because it was rediscovered in ancient texts"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Many people find its practical wisdom relevant to modern challenges."
+   },
+   {
+    "question": "What does the author imply about Stoicism's relevance today?",
+    "options": [
+     "It is outdated.",
+     "It is only for philosophers.",
+     "It offers a framework for maintaining calm and purpose in adversity.",
+     "It is a form of passive resignation."
+    ],
+    "correctIndex": 2,
+    "explanation": "The passage concludes: Stoicism offers a framework for maintaining calm and purpose in the face of adversity."
+   },
+   {
+    "question": "The word 'fortitude' is closest in meaning to ___.",
+    "options": [
+     "weakness",
+     "courage in adversity",
+     "anger",
+     "indifference"
+    ],
+    "correctIndex": 1,
+    "explanation": "Fortitude means courage and strength in the face of pain or adversity."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_02",
+  "title": "The Economics of Inequality",
+  "level": "C1",
+  "wordCount": 350,
+  "text": "Economic inequality is one of the most pressing issues of our time. It refers to the unequal distribution of income and wealth among individuals and households. While some degree of inequality is inevitable in any market economy, the extent of inequality has grown dramatically in recent decades. Today, the richest 1% of the world's population owns more than half of global wealth. This concentration of wealth has serious consequences for society. High levels of inequality can undermine social cohesion, erode trust in institutions, and even threaten democracy. It can also hinder economic growth, as it reduces the purchasing power of the majority and limits opportunities for upward mobility. There are many causes of inequality. Technological change has increased the demand for skilled workers, raising their wages while leaving low-skilled workers behind. Globalization has put downward pressure on wages in developed countries, as companies move production to cheaper locations. The decline of labor unions has weakened the bargaining power of workers. And tax policies in many countries have become less progressive, allowing the wealthy to pay a smaller share of their income in taxes. Addressing inequality requires a comprehensive approach. Some economists advocate for higher taxes on the wealthy, more generous social safety nets, and greater investment in education and training. Others argue that we need to focus on creating more opportunities for upward mobility, rather than simply redistributing wealth. Critics of redistribution argue that high taxes discourage investment and innovation, which ultimately hurts everyone. Supporters argue that inequality is not only unfair but also economically inefficient, as it reduces aggregate demand and wastes human potential. The debate over inequality is not just about economics; it is also about values.",
+  "questions": [
+   {
+    "question": "What is economic inequality?",
+    "options": [
+     "The equal distribution of wealth",
+     "The unequal distribution of income and wealth",
+     "A type of tax",
+     "A government policy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text defines it as the unequal distribution of income and wealth among individuals and households."
+   },
+   {
+    "question": "What percentage of global wealth is owned by the richest 1%?",
+    "options": [
+     "10%",
+     "25%",
+     "More than half",
+     "All of it"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: the richest 1% of the world's population owns more than half of global wealth."
+   },
+   {
+    "question": "What is a consequence of high inequality?",
+    "options": [
+     "Stronger democracy",
+     "Increased social cohesion",
+     "Undermined social cohesion and trust",
+     "More economic growth"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: High levels of inequality can undermine social cohesion, erode trust in institutions."
+   },
+   {
+    "question": "What is a cause of inequality mentioned in the text?",
+    "options": [
+     "Technological change",
+     "More labor unions",
+     "Progressive tax policies",
+     "Increased minimum wages"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Technological change has increased the demand for skilled workers."
+   },
+   {
+    "question": "What do some economists advocate for?",
+    "options": [
+     "Lower taxes on the wealthy",
+     "Higher taxes on the wealthy and more generous social safety nets",
+     "Less investment in education",
+     "Weaker labor unions"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Some economists advocate for higher taxes on the wealthy, more generous social safety nets."
+   },
+   {
+    "question": "What do critics of redistribution argue?",
+    "options": [
+     "High taxes discourage investment and innovation",
+     "Inequality is not a problem",
+     "Redistribution is always good",
+     "Taxes should be higher"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Critics of redistribution argue that high taxes discourage investment and innovation."
+   },
+   {
+    "question": "What does the writer say about the debate over inequality?",
+    "options": [
+     "It is only about economics",
+     "It is about values and what kind of society we want",
+     "It is not important",
+     "It has been resolved"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The debate over inequality is not just about economics; it is also about values."
+   },
+   {
+    "question": "The word 'progressive' in the context of tax policy means ___.",
+    "options": [
+     "taxes that are the same for everyone",
+     "taxes that take a larger share from higher incomes",
+     "taxes that are only on the poor",
+     "taxes that are optional"
+    ],
+    "correctIndex": 1,
+    "explanation": "Progressive tax policies take a larger percentage from higher-income earners."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_03",
+  "title": "The Neuroscience of Memory",
+  "level": "C1",
+  "wordCount": 360,
+  "text": "Memory is one of the most fascinating and complex functions of the human brain. It is the process by which information is encoded, stored, and retrieved. Without memory, we would not be able to learn, form relationships, or even recognize ourselves. Neuroscientists have made significant progress in understanding how memory works, but many mysteries remain. Memory is not a single entity; it is a collection of different systems. Short-term memory holds information for a few seconds to a minute, while long-term memory can store information for days, years, or even a lifetime. Long-term memory is further divided into explicit memory (conscious recollection of facts and events) and implicit memory (unconscious memory of skills and habits). The process of forming a long-term memory is called consolidation. During consolidation, information is transferred from the hippocampus, a seahorse-shaped structure in the brain, to the neocortex, where it is stored more permanently. This process is thought to occur primarily during sleep, which is why sleep is so important for learning and memory. At the cellular level, memory is thought to be stored in the connections between neurons, called synapses. When we learn something new, the synapses between certain neurons become stronger. This process is called synaptic plasticity. However, memory is not a perfect recording of the past. It is reconstructive. Every time we recall a memory, we reconstruct it, and in the process, we may alter it. Forgetting is also a normal and important part of memory. Without forgetting, our brains would be overwhelmed with irrelevant information. Research has also shown that memory can be improved through various techniques, such as spaced repetition, active recall, and the method of loci.",
+  "questions": [
+   {
+    "question": "What is memory?",
+    "options": [
+     "A type of computer storage",
+     "The process by which information is encoded, stored, and retrieved",
+     "A part of the brain",
+     "A type of learning"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text defines it as the process by which information is encoded, stored, and retrieved."
+   },
+   {
+    "question": "What is the hippocampus?",
+    "options": [
+     "A type of memory",
+     "A seahorse-shaped structure in the brain",
+     "A neuron",
+     "A synapse"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the hippocampus, a seahorse-shaped structure in the brain."
+   },
+   {
+    "question": "What happens during consolidation?",
+    "options": [
+     "Information is forgotten",
+     "Information is transferred from the hippocampus to the neocortex",
+     "Memories are deleted",
+     "New neurons are created"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: information is transferred from the hippocampus to the neocortex."
+   },
+   {
+    "question": "What is synaptic plasticity?",
+    "options": [
+     "The ability of the brain to change shape",
+     "The strengthening of connections between neurons",
+     "The process of forgetting",
+     "The creation of new memories"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the synapses between certain neurons become stronger. This process is called synaptic plasticity."
+   },
+   {
+    "question": "Why can memories change over time?",
+    "options": [
+     "Because the brain is damaged",
+     "Because memory is reconstructive",
+     "Because we forget everything",
+     "Because neurons die"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: memory is not a perfect recording of the past. It is reconstructive."
+   },
+   {
+    "question": "Why is forgetting important?",
+    "options": [
+     "It is a sign of disease",
+     "It helps us focus on what is important",
+     "It is a sign of intelligence",
+     "It has no purpose"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Forgetting helps us to focus on what is important."
+   },
+   {
+    "question": "What technique can improve memory?",
+    "options": [
+     "Cramming",
+     "Spaced repetition",
+     "Sleeping less",
+     "Multitasking"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text mentions: spaced repetition, active recall, and the method of loci."
+   },
+   {
+    "question": "The word 'reconstructive' means ___.",
+    "options": [
+     "perfectly accurate",
+     "rebuilt or recreated each time",
+     "permanent",
+     "unchangeable"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reconstructive means that memories are rebuilt or recreated each time they are recalled."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_04",
+  "title": "The Ethics of Artificial Intelligence",
+  "level": "C1",
+  "wordCount": 370,
+  "text": "Artificial intelligence (AI) is rapidly transforming our world, and with it comes a host of ethical questions that society must confront. Unlike previous technological revolutions, AI has the potential to make decisions that were once the exclusive domain of human judgment. This raises profound questions about responsibility, fairness, and human autonomy. One of the most pressing ethical concerns is algorithmic bias. AI systems are trained on data, and if that data reflects historical inequalities or prejudices, the AI will reproduce and amplify them. This has already been documented in facial recognition systems, in hiring algorithms, and in criminal justice systems. Addressing algorithmic bias requires not only technical solutions but also a commitment to diversity and inclusion in the teams that design these systems. Another ethical issue is transparency. Many AI systems, particularly those based on deep learning, are 'black boxes' — their decision-making processes are opaque even to their creators. This makes it difficult to hold them accountable when things go wrong. A third concern is the impact of AI on human autonomy. As AI systems become more pervasive, they may increasingly shape our choices, from what we buy to whom we date. Finally, there is the question of what kind of future we want. The development of AI is not inevitable in any particular direction. It depends on the choices we make as a society. We must engage in a broad and inclusive public debate about the values that should guide AI development. With careful thought, democratic deliberation, and a commitment to human dignity, we can harness the power of AI for the common good.",
+  "questions": [
+   {
+    "question": "What is algorithmic bias?",
+    "options": [
+     "A type of computer virus",
+     "When AI systems reproduce and amplify inequalities from their training data",
+     "A programming error",
+     "A type of AI"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: if that data reflects historical inequalities or prejudices, the AI will reproduce and amplify them."
+   },
+   {
+    "question": "Why are some AI systems called 'black boxes'?",
+    "options": [
+     "Because they are painted black",
+     "Because their decision-making processes are opaque",
+     "Because they are small",
+     "Because they are old"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: their decision-making processes are opaque even to their creators."
+   },
+   {
+    "question": "What is a question of accountability in AI?",
+    "options": [
+     "Who should pay for AI?",
+     "Who is responsible when an AI system causes harm?",
+     "Who should own AI?",
+     "Who should program AI?"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text asks: If an autonomous vehicle causes an accident, who is responsible?"
+   },
+   {
+    "question": "What is a concern about human autonomy?",
+    "options": [
+     "AI may replace human workers",
+     "AI may shape our choices and manipulate us",
+     "AI may become too smart",
+     "AI may become too expensive"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: AI systems may increasingly shape our choices."
+   },
+   {
+    "question": "What does the author say about the development of AI?",
+    "options": [
+     "It is inevitable and uncontrollable",
+     "It depends on the choices we make as a society",
+     "It should be stopped completely",
+     "It is only a technical issue"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The development of AI is not inevitable in any particular direction. It depends on the choices we make."
+   },
+   {
+    "question": "What does the author recommend?",
+    "options": [
+     "Letting tech companies decide",
+     "A broad and inclusive public debate about AI values",
+     "Banning AI",
+     "Ignoring the ethical issues"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: We must engage in a broad and inclusive public debate about the values that should guide AI development."
+   },
+   {
+    "question": "What is the author's overall tone?",
+    "options": [
+     "Pessimistic and hopeless",
+     "Cautiously optimistic",
+     "Indifferent",
+     "Angry"
+    ],
+    "correctIndex": 1,
+    "explanation": "The author acknowledges challenges but concludes that we can harness the power of AI for the common good."
+   },
+   {
+    "question": "The word 'opaque' is closest in meaning to ___.",
+    "options": [
+     "transparent",
+     "difficult to understand",
+     "simple",
+     "clear"
+    ],
+    "correctIndex": 1,
+    "explanation": "Opaque means not able to be seen through or difficult to understand."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_05",
+  "title": "The Literature of Existentialism",
+  "level": "C1",
+  "wordCount": 330,
+  "text": "Existentialism is a philosophical and literary movement that emerged in the 19th and 20th centuries, though its roots can be traced back to earlier thinkers. It is characterized by a focus on individual existence, freedom, and choice. Existentialist writers and philosophers believe that 'existence precedes essence' — that is, we are born first, and then we define ourselves through our choices and actions. There is no predetermined human nature or purpose; we are radically free to create our own meaning. This freedom, however, comes with a heavy burden. Without any external source of meaning or values, we are responsible for our own lives. This can lead to anxiety and despair, a condition that existentialists call 'existential angst.' The Danish philosopher Søren Kierkegaard, often considered the father of existentialism, wrote about the 'dizziness of freedom.' The French philosopher Jean-Paul Sartre famously said that humans are 'condemned to be free.' Existentialist literature explores these themes through characters who grapple with the absurdity of existence, the struggle for authenticity, and the experience of alienation. Albert Camus's novel 'The Stranger' tells the story of Meursault, a man who feels disconnected from society and its conventions. Franz Kafka's 'The Metamorphosis' tells the story of Gregor Samsa, a man who wakes up one morning to find himself transformed into a giant insect. The story is a powerful metaphor for alienation and the dehumanizing effects of modern life. Existentialist literature is not merely pessimistic. It also affirms the possibility of authentic existence. As Sartre wrote, 'Man is nothing else but what he makes of himself.'",
+  "questions": [
+   {
+    "question": "What does 'existence precedes essence' mean?",
+    "options": [
+     "We are born with a predetermined purpose",
+     "We are born first, and then define ourselves through our choices",
+     "Essence is more important than existence",
+     "Existence is an illusion"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: we are born first, and then we define ourselves through our choices and actions."
+   },
+   {
+    "question": "What is 'existential angst'?",
+    "options": [
+     "A type of depression",
+     "Anxiety and despair resulting from freedom and lack of external meaning",
+     "A literary genre",
+     "A philosophical theory"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: This can lead to anxiety and despair, a condition that existentialists call existential angst."
+   },
+   {
+    "question": "Who is considered the father of existentialism?",
+    "options": [
+     "Jean-Paul Sartre",
+     "Albert Camus",
+     "Søren Kierkegaard",
+     "Franz Kafka"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: Søren Kierkegaard, often considered the father of existentialism."
+   },
+   {
+    "question": "What is 'The Stranger' about?",
+    "options": [
+     "A man who travels to a foreign country",
+     "A man who feels disconnected from society and is condemned for not showing remorse",
+     "A man who becomes an insect",
+     "A man who rejects rationalism"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Meursault, a man who feels disconnected from society."
+   },
+   {
+    "question": "What does 'The Metamorphosis' symbolize?",
+    "options": [
+     "The power of nature",
+     "Alienation and the dehumanizing effects of modern life",
+     "The joy of transformation",
+     "The importance of family"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: a powerful metaphor for alienation and the dehumanizing effects of modern life."
+   },
+   {
+    "question": "What does existentialist literature affirm?",
+    "options": [
+     "The meaninglessness of life",
+     "The possibility of authentic existence",
+     "The importance of conformity",
+     "The power of reason"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: It also affirms the possibility of authentic existence."
+   },
+   {
+    "question": "The word 'authenticity' is closest in meaning to ___.",
+    "options": [
+     "being fake",
+     "being true to oneself",
+     "being famous",
+     "being powerful"
+    ],
+    "correctIndex": 1,
+    "explanation": "Authenticity means being true to one's own personality, spirit, or character."
+   },
+   {
+    "question": "What is the main idea of the passage?",
+    "options": [
+     "Existentialism is a religion",
+     "Existentialist themes in literature",
+     "How to write a novel",
+     "The history of French literature"
+    ],
+    "correctIndex": 1,
+    "explanation": "The passage discusses existentialist themes in literature."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_06",
+  "title": "The Politics of Climate Change",
+  "level": "C1",
+  "wordCount": 360,
+  "text": "Climate change is not just an environmental issue; it is also a deeply political one. Addressing it requires collective action on an unprecedented scale, and this raises difficult questions about responsibility, fairness, and governance. One of the central political challenges is the question of historical responsibility. The industrialized countries of the Global North have contributed the most to greenhouse gas emissions over the past two centuries. Yet the countries of the Global South, which have contributed the least, are often the most vulnerable to the impacts of climate change. This has led to calls for 'climate justice' — the idea that those who have contributed most to the problem should bear the greatest burden in solving it. Another political challenge is the tension between short-term economic interests and long-term environmental goals. Many politicians are reluctant to impose costly regulations on industries or consumers, especially when the benefits of action will not be felt for decades. International cooperation is also essential. The Paris Agreement, adopted in 2015, was a landmark achievement in international climate diplomacy. However, the agreement relies on voluntary national commitments, and there is no enforcement mechanism. Finally, there is the question of democracy and participation. Climate change raises profound questions about how we make decisions that affect future generations. Do we have the right to sacrifice the well-being of future generations for our own short-term convenience? Addressing climate change will require not only technological innovation but also a fundamental shift in our political and economic systems.",
+  "questions": [
+   {
+    "question": "What is the main idea of the passage?",
+    "options": [
+     "Climate change is only an environmental issue",
+     "Climate change is a deeply political issue requiring collective action",
+     "Climate change is not a real problem",
+     "Climate change can be solved by technology alone"
+    ],
+    "correctIndex": 1,
+    "explanation": "The passage discusses the political dimensions of climate change."
+   },
+   {
+    "question": "What is 'climate justice'?",
+    "options": [
+     "Punishing polluters",
+     "The idea that those who contributed most should bear the greatest burden",
+     "A type of climate policy",
+     "A legal system for climate issues"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the idea that those who have contributed most to the problem should bear the greatest burden."
+   },
+   {
+    "question": "What is the 'collective action problem'?",
+    "options": [
+     "When countries refuse to cooperate",
+     "When costs are concentrated and immediate, while benefits are diffuse and long-term",
+     "When there is no problem",
+     "When everyone agrees"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the costs are concentrated and immediate, while the benefits are diffuse and long-term."
+   },
+   {
+    "question": "What is the Paris Agreement?",
+    "options": [
+     "A trade agreement",
+     "A landmark international climate agreement",
+     "A military treaty",
+     "A type of energy policy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The Paris Agreement was a landmark achievement in international climate diplomacy."
+   },
+   {
+    "question": "What is a criticism of the Paris Agreement?",
+    "options": [
+     "It is too strong",
+     "It is too weak and has no enforcement mechanism",
+     "It is too expensive",
+     "It is not international"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Critics argue that it is too weak and there is no enforcement mechanism."
+   },
+   {
+    "question": "What question does the author raise about democracy?",
+    "options": [
+     "Whether democracy is obsolete",
+     "How we make decisions that affect future generations",
+     "Whether democracy is too slow",
+     "Whether democracy is too expensive"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text asks: How we make decisions that affect future generations."
+   },
+   {
+    "question": "What does the author say is needed to address climate change?",
+    "options": [
+     "Only technological innovation",
+     "Both technological innovation and a fundamental shift in political and economic systems",
+     "Only political will",
+     "Only individual action"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: will require not only technological innovation but also a fundamental shift in our political and economic systems."
+   },
+   {
+    "question": "The word 'mitigation' is closest in meaning to ___.",
+    "options": [
+     "making something worse",
+     "reducing or preventing something harmful",
+     "ignoring a problem",
+     "creating a problem"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mitigation means reducing the severity or seriousness of something harmful."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_07",
+  "title": "The Sociology of Social Media",
+  "level": "C1",
+  "wordCount": 350,
+  "text": "Social media has become an integral part of modern life, and sociologists have been studying its effects on society with growing interest. Social media has fundamentally changed the way we communicate, form relationships, and construct our identities. One of the most significant sociological aspects of social media is its impact on identity formation. In the past, identity was largely shaped by one's family, community, and social class. Today, social media allows individuals to curate and present a highly edited version of themselves to the world. This has led to a phenomenon known as 'self-presentation,' where users carefully select the images, thoughts, and experiences they share. This can have positive effects, as it allows people to explore different aspects of their identity and connect with others who share their interests. But it can also have negative effects, as it may lead to anxiety, envy, and a sense of inadequacy. Another key sociological issue is the impact of social media on community. Some argue that social media has destroyed traditional communities, as people spend more time online and less time interacting face-to-face. Others argue that social media has created new forms of community, allowing people to connect with others who share their interests, regardless of geography. A third issue is the role of social media in public discourse. Social media has democratized access to information and given voice to marginalized groups. But it has also been criticized for creating 'echo chambers,' where people are exposed only to opinions that reinforce their own. Finally, sociologists are concerned about the concentration of power in the hands of a few tech companies. Social media is a powerful social force, and its effects are still unfolding.",
+  "questions": [
+   {
+    "question": "What is the main idea of the passage?",
+    "options": [
+     "Social media is good for society",
+     "Social media is bad for society",
+     "Sociologists are studying the complex effects of social media on society",
+     "Social media has no effect on society"
+    ],
+    "correctIndex": 2,
+    "explanation": "The passage discusses the various sociological aspects and effects of social media."
+   },
+   {
+    "question": "What is 'self-presentation'?",
+    "options": [
+     "Giving a speech",
+     "Curating and presenting an edited version of oneself on social media",
+     "Introducing yourself to others",
+     "A type of therapy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: users carefully select the images, thoughts, and experiences they share."
+   },
+   {
+    "question": "What is a negative effect of social media on identity?",
+    "options": [
+     "It makes people more creative",
+     "It can lead to anxiety, envy, and a sense of inadequacy",
+     "It makes people more confident",
+     "It makes people more social"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: it may lead to anxiety, envy, and a sense of inadequacy."
+   },
+   {
+    "question": "What is the debate about social media and community?",
+    "options": [
+     "Whether social media exists",
+     "Whether social media has destroyed traditional communities or created new ones",
+     "Whether social media is expensive",
+     "Whether social media is addictive"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text discusses both sides: some argue that social media has destroyed traditional communities, others argue that it has created new forms of community."
+   },
+   {
+    "question": "What is an 'echo chamber'?",
+    "options": [
+     "A type of social media",
+     "An environment where people are exposed only to opinions that reinforce their own",
+     "A place for public speaking",
+     "A type of computer"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: echo chambers, where people are exposed only to opinions that reinforce their own."
+   },
+   {
+    "question": "What is a concern about tech companies?",
+    "options": [
+     "They are too small",
+     "They have enormous influence over information and people",
+     "They are not profitable",
+     "They are too transparent"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Platforms like Facebook, Google, and Twitter have enormous influence over what information people see."
+   },
+   {
+    "question": "What does the author say about the effects of social media?",
+    "options": [
+     "They are fully understood",
+     "They are still unfolding and being studied",
+     "They are entirely negative",
+     "They are entirely positive"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: its effects are still unfolding. Sociologists will continue to study it."
+   },
+   {
+    "question": "The word 'marginalized' is closest in meaning to ___.",
+    "options": [
+     "powerful",
+     "treated as unimportant or excluded",
+     "popular",
+     "wealthy"
+    ],
+    "correctIndex": 1,
+    "explanation": "Marginalized means treated as insignificant or peripheral."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_08",
+  "title": "The History of Democracy",
+  "level": "C1",
+  "wordCount": 340,
+  "text": "Democracy is one of the most influential political ideas in human history, but its meaning and practice have evolved significantly over time. The word 'democracy' comes from the Greek words 'demos' (people) and 'kratos' (rule), meaning 'rule by the people.' The first known democracy was established in Athens in the 5th century BC. However, Athenian democracy was very different from modern democracy. Only adult male citizens could participate; women, slaves, and foreigners were excluded. Citizens participated directly in decision-making through the assembly, where they debated and voted on laws. This form of direct democracy was possible only because the citizen body was relatively small. As states grew larger, direct democracy became impractical, and the idea of representation emerged. In the Roman Republic, citizens elected representatives to govern on their behalf. The Enlightenment of the 17th and 18th centuries brought new ideas about democracy, including the concept of natural rights and the social contract. Thinkers like John Locke and Jean-Jacques Rousseau argued that government derives its authority from the consent of the governed. These ideas inspired the American and French Revolutions, which established the first modern democratic republics. The 19th and 20th centuries saw the gradual expansion of democratic rights. Universal suffrage, the right of all adult citizens to vote, was achieved through a long struggle, including the women's suffrage movement. Today, democracy is widely considered the most legitimate form of government, but it faces many challenges. These include low voter turnout, the influence of money in politics, the rise of populism, and the spread of misinformation.",
+  "questions": [
+   {
+    "question": "What does 'democracy' mean literally?",
+    "options": [
+     "Rule by the rich",
+     "Rule by the people",
+     "Rule by the king",
+     "Rule by the wise"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: meaning rule by the people."
+   },
+   {
+    "question": "Who could participate in Athenian democracy?",
+    "options": [
+     "All residents",
+     "Only adult male citizens",
+     "Women and slaves",
+     "Foreigners"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Only adult male citizens could participate; women, slaves, and foreigners were excluded."
+   },
+   {
+    "question": "What is direct democracy?",
+    "options": [
+     "Citizens elect representatives",
+     "Citizens participate directly in decision-making",
+     "A king makes all decisions",
+     "A small group makes decisions"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Citizens participated directly in decision-making through the assembly."
+   },
+   {
+    "question": "What is representative democracy?",
+    "options": [
+     "Citizens vote on every law",
+     "Citizens elect representatives to govern on their behalf",
+     "A king appoints officials",
+     "A council of elders makes decisions"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: citizens elected representatives to govern on their behalf."
+   },
+   {
+    "question": "What did Enlightenment thinkers argue?",
+    "options": [
+     "Government derives its authority from the consent of the governed",
+     "Kings have divine right to rule",
+     "Only the rich should vote",
+     "Democracy is impossible"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: government derives its authority from the consent of the governed."
+   },
+   {
+    "question": "What is universal suffrage?",
+    "options": [
+     "The right of all adult citizens to vote",
+     "The right of only men to vote",
+     "The right of only the rich to vote",
+     "The right to run for office"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: the right of all adult citizens to vote."
+   },
+   {
+    "question": "What is a challenge facing democracy today?",
+    "options": [
+     "Too much voter turnout",
+     "Low voter turnout and the influence of money in politics",
+     "Too many candidates",
+     "Too much transparency"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: These include low voter turnout, the influence of money in politics."
+   },
+   {
+    "question": "What does the author say about the future of democracy?",
+    "options": [
+     "It is guaranteed",
+     "It will depend on the choices we make today",
+     "It is doomed",
+     "It is irrelevant"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: its future will depend on the choices we make today."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_09",
+  "title": "The Psychology of Decision-Making",
+  "level": "C1",
+  "wordCount": 355,
+  "text": "Decision-making is a fundamental part of human life. Every day, we make countless decisions, from the trivial to the life-changing. For centuries, economists assumed that humans are rational decision-makers who carefully weigh the costs and benefits of each option. However, research in psychology and behavioral economics has shown that this is not always the case. Humans are subject to a wide range of cognitive biases that can lead us to make irrational decisions. One of the most famous is 'confirmation bias,' which is the tendency to seek out and interpret information in a way that confirms our preexisting beliefs. Another is 'anchoring bias,' which is the tendency to rely too heavily on the first piece of information we receive. A third is 'availability bias,' which is the tendency to overestimate the likelihood of events that are easily recalled. This is why people are more afraid of flying than driving, even though driving is statistically more dangerous. Emotions also play a crucial role in decision-making. Contrary to the traditional view that emotions interfere with rational thought, research shows that emotions are essential for good decision-making. People who have damage to the emotional centers of their brains often struggle to make even simple decisions, because they lack the 'gut feelings' that help guide us. Finally, there is the role of context. Our decisions are not made in a vacuum; they are influenced by the way options are presented, the social situation, and our current state of mind. Understanding these psychological factors can help us make better decisions. Decision-making is not just about logic; it is about understanding ourselves.",
+  "questions": [
+   {
+    "question": "What did economists traditionally assume about decision-making?",
+    "options": [
+     "Humans are irrational",
+     "Humans are rational decision-makers",
+     "Humans don't make decisions",
+     "Humans make decisions based on emotions"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: economists assumed that humans are rational decision-makers."
+   },
+   {
+    "question": "What is confirmation bias?",
+    "options": [
+     "The tendency to seek information that confirms our existing beliefs",
+     "The tendency to make decisions based on emotions",
+     "The tendency to avoid making decisions",
+     "The tendency to follow others"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: the tendency to seek out and interpret information in a way that confirms our preexisting beliefs."
+   },
+   {
+    "question": "What is anchoring bias?",
+    "options": [
+     "The tendency to rely too heavily on the first piece of information",
+     "The tendency to avoid making decisions",
+     "The tendency to make decisions based on emotions",
+     "The tendency to follow others"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: the tendency to rely too heavily on the first piece of information we receive."
+   },
+   {
+    "question": "Why are people more afraid of flying than driving?",
+    "options": [
+     "Because flying is more dangerous",
+     "Because plane crashes are more 'available' in our memory",
+     "Because driving is safer",
+     "Because flying is more expensive"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: plane crashes are dramatic and widely reported, they are more available in our memory."
+   },
+   {
+    "question": "What is the role of emotions in decision-making?",
+    "options": [
+     "Emotions interfere with rational thought",
+     "Emotions are essential for good decision-making",
+     "Emotions are irrelevant",
+     "Emotions always lead to bad decisions"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: research shows that emotions are essential for good decision-making."
+   },
+   {
+    "question": "What does the text say about context?",
+    "options": [
+     "Context has no effect on decisions",
+     "Decisions are influenced by the way options are presented, the social situation, and our state of mind",
+     "Context only matters for trivial decisions",
+     "Context is not important"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Our decisions are not made in a vacuum; they are influenced by the way options are presented, the social situation, and our current state of mind."
+   },
+   {
+    "question": "How can we make better decisions?",
+    "options": [
+     "By ignoring our biases",
+     "By being aware of our biases, recognizing the role of emotions, and being mindful of context",
+     "By relying only on logic",
+     "By making decisions quickly"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: By being aware of our biases... By recognizing the role of emotions... And by being mindful of context."
+   },
+   {
+    "question": "The word 'heuristic' is closest in meaning to ___.",
+    "options": [
+     "a detailed analysis",
+     "a mental shortcut",
+     "an emotional response",
+     "a logical argument"
+    ],
+    "correctIndex": 1,
+    "explanation": "A heuristic is a mental shortcut that allows people to solve problems and make judgments quickly."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_10",
+  "title": "The Future of Biotechnology",
+  "level": "C1",
+  "wordCount": 365,
+  "text": "Biotechnology is one of the most rapidly advancing fields of science, and it promises to transform medicine, agriculture, and industry in profound ways. Biotechnology is the use of living systems and organisms to develop or make products. It has a long history, dating back to the domestication of plants and animals and the use of fermentation to make bread, cheese, and beer. But modern biotechnology, particularly genetic engineering, has vastly expanded its potential. One of the most exciting developments is CRISPR-Cas9, a revolutionary gene-editing technology that allows scientists to modify DNA with unprecedented precision and ease. CRISPR has the potential to cure genetic diseases, improve crop yields, and even edit the genes of human embryos. However, it also raises profound ethical questions. Should we edit the human germline, which would affect future generations? Should we create 'designer babies' with enhanced traits? Another major development is synthetic biology, which involves designing and constructing new biological parts, devices, and systems. Biotechnology is also transforming agriculture. Genetically modified crops can be engineered to be resistant to pests, drought, and disease, and to have higher nutritional value. However, there are concerns about the environmental and health impacts of GM crops, and about the power of large agribusiness companies. Finally, biotechnology raises important questions about regulation and governance. Biotechnology has the potential to solve some of humanity's most pressing problems, but it must be developed and used responsibly.",
+  "questions": [
+   {
+    "question": "What is biotechnology?",
+    "options": [
+     "The use of computers in biology",
+     "The use of living systems and organisms to develop or make products",
+     "The study of genes",
+     "A type of medicine"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text defines it as the use of living systems and organisms to develop or make products."
+   },
+   {
+    "question": "What is CRISPR-Cas9?",
+    "options": [
+     "A type of organism",
+     "A revolutionary gene-editing technology",
+     "A type of vaccine",
+     "A farming method"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: CRISPR-Cas9, a revolutionary gene-editing technology."
+   },
+   {
+    "question": "What is an ethical concern about CRISPR?",
+    "options": [
+     "It is too expensive",
+     "Editing the human germline and creating 'designer babies'",
+     "It is not effective",
+     "It is illegal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text asks: Should we edit the human germline... Should we create designer babies?"
+   },
+   {
+    "question": "What is synthetic biology?",
+    "options": [
+     "The study of natural organisms",
+     "Designing and constructing new biological parts, devices, and systems",
+     "A type of agriculture",
+     "A type of medicine"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: designing and constructing new biological parts, devices, and systems."
+   },
+   {
+    "question": "What can genetically modified crops be engineered for?",
+    "options": [
+     "To be more expensive",
+     "To be resistant to pests, drought, and disease",
+     "To be less nutritious",
+     "To require more pesticides"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: resistant to pests, drought, and disease, and to have higher nutritional value."
+   },
+   {
+    "question": "What is a concern about GM crops?",
+    "options": [
+     "They are not effective",
+     "Environmental and health impacts, and the power of large agribusiness companies",
+     "They are illegal",
+     "They are too cheap"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: concerns about the environmental and health impacts of GM crops, and about the power of large agribusiness companies."
+   },
+   {
+    "question": "What does the author say about the future of biotechnology?",
+    "options": [
+     "It will solve all problems",
+     "It has potential to solve problems but must be developed and used responsibly",
+     "It should be banned",
+     "It has no future"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Biotechnology has the potential to solve some of humanity's most pressing problems, but it must be developed and used responsibly."
+   },
+   {
+    "question": "The word 'unprecedented' is closest in meaning to ___.",
+    "options": [
+     "never done before",
+     "common",
+     "ineffective",
+     "simple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Unprecedented means never done or known before."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_11",
+  "title": "The Art of Rhetoric",
+  "level": "C1",
+  "wordCount": 330,
+  "text": "Rhetoric is the art of effective or persuasive speaking or writing. It has been studied since ancient times, and it remains one of the most important skills in public life. The Greek philosopher Aristotle identified three main modes of persuasion: ethos, pathos, and logos. Ethos is an appeal to credibility and character. When a speaker demonstrates expertise, good character, and goodwill, the audience is more likely to trust them. Pathos is an appeal to emotion. By evoking feelings such as sympathy, anger, or fear, a speaker can move an audience to action. Logos is an appeal to logic and reason. By presenting clear arguments, evidence, and reasoning, a speaker can convince an audience intellectually. Effective rhetoric often combines all three modes. A politician, for example, might establish credibility by citing their experience (ethos), tell a moving story about a family in need (pathos), and present statistics showing the effectiveness of their policy (logos). Rhetoric is not inherently good or bad; it is a tool that can be used for noble or ignoble purposes. It can be used to promote justice and truth, or to manipulate and deceive. This is why rhetoric has always been viewed with suspicion by some philosophers, including Plato, who famously criticized the Sophists for teaching rhetoric without regard for truth. However, rhetoric is also essential for democracy. In a free society, citizens must be able to make their voices heard, to persuade others, and to engage in reasoned debate. The ability to speak and write persuasively is therefore a civic virtue. In the modern world, rhetoric has become even more important. Learning rhetoric is not about learning tricks or manipulation; it is about learning to think clearly, to understand your audience, and to communicate effectively.",
+  "questions": [
+   {
+    "question": "What is rhetoric?",
+    "options": [
+     "The art of lying",
+     "The art of effective or persuasive speaking or writing",
+     "The study of grammar",
+     "The art of storytelling"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text defines it as the art of effective or persuasive speaking or writing."
+   },
+   {
+    "question": "Who identified the three modes of persuasion?",
+    "options": [
+     "Plato",
+     "Socrates",
+     "Aristotle",
+     "Cicero"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: The Greek philosopher Aristotle identified three main modes of persuasion."
+   },
+   {
+    "question": "What is ethos?",
+    "options": [
+     "An appeal to emotion",
+     "An appeal to credibility and character",
+     "An appeal to logic",
+     "An appeal to authority"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Ethos is an appeal to credibility and character."
+   },
+   {
+    "question": "What is pathos?",
+    "options": [
+     "An appeal to credibility",
+     "An appeal to emotion",
+     "An appeal to logic",
+     "An appeal to tradition"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Pathos is an appeal to emotion."
+   },
+   {
+    "question": "What is logos?",
+    "options": [
+     "An appeal to emotion",
+     "An appeal to credibility",
+     "An appeal to logic and reason",
+     "An appeal to the audience"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: Logos is an appeal to logic and reason."
+   },
+   {
+    "question": "Why did Plato criticize the Sophists?",
+    "options": [
+     "They taught rhetoric without regard for truth",
+     "They were too expensive",
+     "They were not persuasive",
+     "They were foreigners"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Plato, who famously criticized the Sophists for teaching rhetoric without regard for truth."
+   },
+   {
+    "question": "Why is rhetoric essential for democracy?",
+    "options": [
+     "It helps citizens persuade others and engage in reasoned debate",
+     "It helps leaders manipulate voters",
+     "It is required by law",
+     "It helps people win arguments"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: citizens must be able to make their voices heard, to persuade others, and to engage in reasoned debate."
+   },
+   {
+    "question": "The word 'ignoble' is the opposite of ___.",
+    "options": [
+     "noble",
+     "dishonorable",
+     "cheap",
+     "simple"
+    ],
+    "correctIndex": 0,
+    "explanation": "Ignoble means dishonorable or not noble; its opposite is noble."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_12",
+  "title": "The Economics of Health Care",
+  "level": "C1",
+  "wordCount": 350,
+  "text": "Health care is one of the most complex and contested sectors of any modern economy. Unlike most goods and services, health care is characterized by several features that make it unlike a typical market. One of these features is information asymmetry. Doctors and other healthcare providers know far more about medicine than their patients do. This means that patients cannot easily evaluate the quality of the care they receive or make fully informed decisions. It also creates a principal-agent problem, where the doctor (the agent) is expected to act in the best interest of the patient (the principal), but may be influenced by other factors such as financial incentives. Another feature is the importance of insurance. Because health care can be extremely expensive, most people rely on insurance to pay for it. But insurance itself creates problems. It can lead to moral hazard, where people use more health care than they would if they had to pay for it themselves. It can also lead to adverse selection, where healthier people opt out of insurance, leaving insurers with a sicker pool of customers and driving up premiums. A third feature is the presence of externalities. When people are vaccinated, for example, they protect not only themselves but also others. This means that the market may underprovide certain health services unless the government intervenes. Finally, health care is often considered a merit good, meaning that society believes everyone should have access to it regardless of their ability to pay. This has led to a wide range of healthcare systems around the world. Some countries, like the United States, rely primarily on private insurance and private providers. Others, like the United Kingdom, have a government-funded national health service. Each system has its own strengths and weaknesses. The challenge for policymakers is to design a system that provides high-quality care to everyone at an affordable cost.",
+  "questions": [
+   {
+    "question": "What is information asymmetry?",
+    "options": [
+     "When both parties have equal information",
+     "When doctors know more about medicine than patients",
+     "When patients know more than doctors",
+     "When information is not available"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Doctors and other healthcare providers know far more about medicine than their patients do."
+   },
+   {
+    "question": "What is moral hazard?",
+    "options": [
+     "When people act recklessly because they are insured",
+     "When insurance companies raise prices",
+     "When people don't have insurance",
+     "When doctors make mistakes"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: people use more health care than they would if they had to pay for it themselves."
+   },
+   {
+    "question": "What is adverse selection?",
+    "options": [
+     "When healthier people opt out of insurance, leaving insurers with sicker customers",
+     "When insurance companies reject sick customers",
+     "When people buy more insurance",
+     "When insurance is free"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: healthier people opt out of insurance, leaving insurers with a sicker pool of customers."
+   },
+   {
+    "question": "What is an externality?",
+    "options": [
+     "A cost or benefit that affects a third party",
+     "A type of insurance",
+     "A government policy",
+     "A type of healthcare"
+    ],
+    "correctIndex": 0,
+    "explanation": "The example given is vaccination, which protects others as well as the individual."
+   },
+   {
+    "question": "What is a merit good?",
+    "options": [
+     "A good that is only for the rich",
+     "A good that society believes everyone should have access to",
+     "A good that is free",
+     "A good that is taxed"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: health care is often considered a merit good, meaning that society believes everyone should have access to it."
+   },
+   {
+    "question": "What is the U.S. healthcare system known for?",
+    "options": [
+     "Low costs and equal access",
+     "High quality and innovation but high costs and unequal access",
+     "Universal coverage",
+     "Long waiting times"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The U.S. system is known for its high quality and innovation but also for its high costs and unequal access."
+   },
+   {
+    "question": "What is the U.K. healthcare system known for?",
+    "options": [
+     "High quality and innovation",
+     "Universal coverage and low cost but long waiting times",
+     "Private insurance",
+     "Unequal access"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The U.K. system is known for its universal coverage and low cost but also for long waiting times."
+   },
+   {
+    "question": "The word 'principal-agent problem' refers to ___.",
+    "options": [
+     "A type of insurance",
+     "A conflict of interest between a decision-maker and the person they represent",
+     "A type of healthcare",
+     "A government policy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text describes it as a situation where the doctor (agent) may be influenced by factors other than the patient's (principal's) best interest."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_13",
+  "title": "The Anthropology of Food",
+  "level": "C1",
+  "wordCount": 340,
+  "text": "Food is not just a source of nutrition; it is also a fundamental part of human culture. Anthropologists have long recognized that what we eat, how we eat it, and with whom we eat it are deeply meaningful social and cultural practices. One of the key insights of the anthropology of food is that food choices are never purely rational or biological. Every culture has its own cuisine, which reflects its history, geography, and values. What is considered delicious in one culture may be considered disgusting in another. What is considered a delicacy in one society may be considered a taboo in another. These differences are not arbitrary; they are shaped by cultural norms and beliefs. Food also plays a crucial role in social life. Sharing a meal is one of the most universal ways of expressing hospitality, friendship, and solidarity. In many cultures, the preparation and sharing of food is a central part of religious rituals and celebrations. The Thanksgiving dinner in the United States, the Eid feast in Muslim countries, and the Seder meal in Jewish tradition are all examples of food as a ritual practice. Food is also a powerful marker of identity. Immigrants often maintain their traditional foodways as a way of preserving their cultural heritage. At the same time, food can be a site of cultural exchange and innovation. Fusion cuisines, such as Tex-Mex or Korean-Mexican, are examples of how food traditions can blend and evolve. Anthropologists also study the relationship between food and power. The distribution of food, the control of food production, and the meanings attached to different types of food are all sites of social and political struggle. The choice to be vegetarian or vegan, for example, is often a statement about ethics, health, and environmental values. Food is not just what we eat; it is who we are.",
+  "questions": [
+   {
+    "question": "What is the main idea of the passage?",
+    "options": [
+     "Food is only about nutrition",
+     "Food is a fundamental part of human culture",
+     "Anthropologists don't study food",
+     "Food is a matter of individual choice"
+    ],
+    "correctIndex": 1,
+    "explanation": "The passage discusses how food is deeply embedded in culture, ritual, identity, and power."
+   },
+   {
+    "question": "What is a cuisine?",
+    "options": [
+     "A type of restaurant",
+     "A culture's characteristic style of cooking",
+     "A type of food",
+     "A cooking tool"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Every culture has its own cuisine, which reflects its history, geography, and values."
+   },
+   {
+    "question": "Why are food choices not purely rational?",
+    "options": [
+     "Because people are irrational",
+     "Because they are shaped by cultural norms and beliefs",
+     "Because people don't like healthy food",
+     "Because food is expensive"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: These differences are not arbitrary; they are shaped by cultural norms and beliefs."
+   },
+   {
+    "question": "What is an example of food as a ritual practice?",
+    "options": [
+     "Eating breakfast",
+     "Thanksgiving dinner",
+     "Eating at a restaurant",
+     "Buying groceries"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text mentions The Thanksgiving dinner in the United States as an example of food as a ritual practice."
+   },
+   {
+    "question": "Why do immigrants maintain traditional foodways?",
+    "options": [
+     "Because they don't like local food",
+     "As a way of preserving their cultural heritage",
+     "Because it is cheaper",
+     "Because they are required to"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Immigrants often maintain their traditional foodways as a way of preserving their cultural heritage."
+   },
+   {
+    "question": "What is an example of fusion cuisine?",
+    "options": [
+     "Pizza",
+     "Tex-Mex",
+     "Sushi",
+     "Rice"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Fusion cuisines, such as Tex-Mex or Korean-Mexican."
+   },
+   {
+    "question": "Why is being vegetarian or vegan a statement?",
+    "options": [
+     "About ethics, health, and environmental values",
+     "About wealth",
+     "About religion",
+     "About tradition"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: a statement about ethics, health, and environmental values."
+   },
+   {
+    "question": "The word 'taboo' is closest in meaning to ___.",
+    "options": [
+     "popular",
+     "forbidden or strongly disapproved of",
+     "delicious",
+     "nutritious"
+    ],
+    "correctIndex": 1,
+    "explanation": "Taboo means forbidden or strongly disapproved of by a society."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_14",
+  "title": "The Science of Climate Models",
+  "level": "C1",
+  "wordCount": 370,
+  "text": "Climate models are mathematical representations of the Earth's climate system. They are used by scientists to understand past climate patterns, to attribute observed changes to human or natural causes, and to project future climate scenarios. Climate models are among the most complex mathematical models ever created, incorporating physics, chemistry, biology, and mathematics to simulate the interactions between the atmosphere, oceans, land, and ice. The basic idea behind a climate model is to divide the Earth's atmosphere and oceans into a three-dimensional grid of cells. Each cell represents a region of the Earth, and the model calculates the physical processes within and between cells. One of the biggest challenges in climate modeling is the problem of scale. The Earth's climate operates on a wide range of spatial and temporal scales, from the formation of individual clouds to the slow circulation of the deep ocean over centuries. It is impossible to simulate all of these processes explicitly. Climate models must therefore parameterize some processes — that is, represent them with simplified formulas based on empirical data. This introduces a degree of uncertainty into the models. Scientists address this uncertainty by running an ensemble of model simulations and comparing the results. Despite these uncertainties, climate models have made a number of robust predictions that have been confirmed by observations. For example, models predicted that the Arctic would warm faster than the rest of the world, that the stratosphere would cool, and that sea levels would rise. All of these predictions have been confirmed. The Intergovernmental Panel on Climate Change (IPCC) has concluded that human activities are the dominant cause of the observed warming since the mid-20th century. Climate models are not perfect, but they are the best tools we have for understanding and projecting the future of our climate.",
+  "questions": [
+   {
+    "question": "What are climate models?",
+    "options": [
+     "Physical models of the Earth",
+     "Mathematical representations of the Earth's climate system",
+     "Weather forecasts",
+     "Computer games"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Climate models are mathematical representations of the Earth's climate system."
+   },
+   {
+    "question": "What is a challenge in climate modeling?",
+    "options": [
+     "The problem of scale",
+     "Too many scientists",
+     "Too much data",
+     "Lack of computers"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: One of the biggest challenges in climate modeling is the problem of scale."
+   },
+   {
+    "question": "What does 'parameterize' mean in climate modeling?",
+    "options": [
+     "To measure exactly",
+     "To represent with simplified formulas based on empirical data",
+     "To ignore",
+     "To double-check"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: parameterize some processes — that is, represent them with simplified formulas based on empirical data."
+   },
+   {
+    "question": "How do scientists address uncertainty?",
+    "options": [
+     "By ignoring it",
+     "By running an ensemble of model simulations and comparing results",
+     "By using one model only",
+     "By asking politicians"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Scientists address this uncertainty by running an ensemble of model simulations and comparing the results."
+   },
+   {
+    "question": "Which prediction has been confirmed by observations?",
+    "options": [
+     "The Arctic would warm faster than the rest of the world",
+     "The Earth would cool",
+     "Sea levels would fall",
+     "The stratosphere would warm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: models predicted that the Arctic would warm faster than the rest of the world."
+   },
+   {
+    "question": "What is the IPCC?",
+    "options": [
+     "A climate model",
+     "A scientific body that synthesizes climate research",
+     "A government agency",
+     "A type of weather station"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The Intergovernmental Panel on Climate Change (IPCC), which synthesizes the work of thousands of climate scientists."
+   },
+   {
+    "question": "What is the IPCC's conclusion?",
+    "options": [
+     "Climate change is not happening",
+     "Human activities are the dominant cause of recent warming",
+     "Climate change is entirely natural",
+     "Climate models are useless"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: human activities, particularly the emission of greenhouse gases, are the dominant cause of the observed warming."
+   },
+   {
+    "question": "The word 'mitigate' is closest in meaning to ___.",
+    "options": [
+     "make worse",
+     "reduce or lessen",
+     "ignore",
+     "accelerate"
+    ],
+    "correctIndex": 1,
+    "explanation": "Mitigate means to reduce or lessen the severity of something."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_15",
+  "title": "The Philosophy of Mind",
+  "level": "C1",
+  "wordCount": 360,
+  "text": "The philosophy of mind is the branch of philosophy that studies the nature of the mind, mental events, mental functions, mental properties, consciousness, and their relationship to the physical body. It is one of the oldest and most fundamental areas of philosophy, and it intersects with psychology, neuroscience, and computer science. The central question in the philosophy of mind is the mind-body problem: what is the relationship between mental states and physical states? There are several major positions on this question. Dualism holds that the mind and body are distinct substances. Substance dualism, associated with René Descartes, claims that the mind is a non-physical substance that can exist independently of the body. Property dualism, on the other hand, holds that there is only one substance (physical matter) but that mental properties are irreducible to physical properties. Physicalism (or materialism) holds that the mind is entirely physical. Identity theory claims that mental states are literally identical to brain states. Functionalism, a more recent development, claims that mental states are defined by their functional role — that is, by what they do, rather than by what they are made of. Another important concept in the philosophy of mind is intentionality, which is the 'aboutness' of mental states. Beliefs and desires are about things in the world; they have content. How can physical states have content? This is a puzzle for physicalism. Finally, there is the question of consciousness, which many philosophers consider the most difficult problem in the philosophy of mind. How can physical processes give rise to subjective experience? This is the 'hard problem of consciousness.' The philosophy of mind remains a vibrant and contested field, with ongoing debates about the nature of mental causation, the possibility of artificial consciousness, and the relationship between the mind and the self.",
+  "questions": [
+   {
+    "question": "What is the philosophy of mind?",
+    "options": [
+     "The study of the brain",
+     "The branch of philosophy that studies the nature of the mind and its relationship to the body",
+     "The study of psychology",
+     "The study of consciousness"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the branch of philosophy that studies the nature of the mind and their relationship to the physical body."
+   },
+   {
+    "question": "What is the mind-body problem?",
+    "options": [
+     "A medical condition",
+     "The question of the relationship between mental states and physical states",
+     "A philosophical paradox",
+     "A type of therapy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: what is the relationship between mental states and physical states?"
+   },
+   {
+    "question": "What is substance dualism?",
+    "options": [
+     "The view that the mind is a non-physical substance",
+     "The view that everything is physical",
+     "The view that mental states are brain states",
+     "The view that the mind is an illusion"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: the mind is a non-physical substance that can exist independently of the body."
+   },
+   {
+    "question": "What is physicalism?",
+    "options": [
+     "The view that the mind is entirely physical",
+     "The view that the mind is non-physical",
+     "The view that there are two substances",
+     "The view that consciousness is an illusion"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Physicalism (or materialism) holds that the mind is entirely physical."
+   },
+   {
+    "question": "What is functionalism?",
+    "options": [
+     "The view that mental states are defined by their functional role",
+     "The view that mental states are brain states",
+     "The view that the mind is non-physical",
+     "The view that consciousness is a mystery"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: mental states are defined by their functional role."
+   },
+   {
+    "question": "What is intentionality?",
+    "options": [
+     "The ability to make decisions",
+     "The 'aboutness' of mental states",
+     "The ability to focus",
+     "The ability to remember"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: intentionality, which is the aboutness of mental states."
+   },
+   {
+    "question": "Why is intentionality a puzzle for physicalism?",
+    "options": [
+     "Because physical states cannot have content",
+     "Because physicalism is wrong",
+     "Because intentionality is not real",
+     "Because physicalism is too complex"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text asks: How can physical states have content? This is a puzzle for physicalism."
+   },
+   {
+    "question": "The word 'irreducible' means ___.",
+    "options": [
+     "cannot be reduced to something simpler",
+     "can be easily reduced",
+     "is not important",
+     "is physical"
+    ],
+    "correctIndex": 0,
+    "explanation": "Irreducible means cannot be reduced or simplified to something else."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_16",
+  "title": "The History of the Silk Road",
+  "level": "C1",
+  "wordCount": 345,
+  "text": "The Silk Road was not a single road but a network of trade routes that connected the East and West for more than two thousand years. It stretched from China in the east to the Mediterranean Sea in the west, passing through Central Asia, Persia, and the Middle East. The Silk Road was established during the Han Dynasty in China (206 BC – 220 AD), when the Chinese emperor sent an envoy named Zhang Qian to explore the lands to the west. The routes became increasingly important as trade between China and the Roman Empire grew. The Silk Road was named after the lucrative silk trade, but silk was only one of many goods that were exchanged. Merchants also traded spices, tea, porcelain, jade, and precious metals from the East, and glass, wool, gold, and silver from the West. The Silk Road was not just a conduit for goods; it was also a channel for the exchange of ideas, technologies, religions, and cultures. Buddhism traveled from India to China along the Silk Road. Papermaking, gunpowder, and the compass were transmitted from China to the West. The arts, music, and cuisine of different regions influenced each other. The Silk Road was a cosmopolitan space where people of different cultures met, traded, and learned from each other. The Silk Road declined in the 15th century, when European explorers began to find sea routes to Asia. The rise of maritime trade and the fall of the Mongol Empire, which had protected the overland routes, contributed to its decline. In recent years, China has launched a modern version of the Silk Road, called the Belt and Road Initiative, which aims to reconnect Asia, Europe, and Africa through infrastructure investment and trade.",
+  "questions": [
+   {
+    "question": "What was the Silk Road?",
+    "options": [
+     "A single road in China",
+     "A network of trade routes connecting East and West",
+     "A type of silk",
+     "A modern highway"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: a network of trade routes that connected the East and West."
+   },
+   {
+    "question": "When was the Silk Road established?",
+    "options": [
+     "During the Roman Empire",
+     "During the Han Dynasty",
+     "During the Mongol Empire",
+     "During the Ming Dynasty"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: established during the Han Dynasty in China."
+   },
+   {
+    "question": "What was traded along the Silk Road?",
+    "options": [
+     "Only silk",
+     "Silk, spices, tea, porcelain, and many other goods",
+     "Only gold",
+     "Only ideas"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: silk was only one of many goods that were exchanged."
+   },
+   {
+    "question": "What religion traveled along the Silk Road?",
+    "options": [
+     "Christianity",
+     "Buddhism",
+     "Islam",
+     "Hinduism"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Buddhism traveled from India to China along the Silk Road."
+   },
+   {
+    "question": "What technologies were transmitted from China to the West?",
+    "options": [
+     "Papermaking, gunpowder, and the compass",
+     "Printing, the wheel, and iron",
+     "Fireworks, silk, and tea",
+     "Glass, wool, and gold"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Papermaking, gunpowder, and the compass were transmitted from China to the West."
+   },
+   {
+    "question": "Why did the Silk Road decline?",
+    "options": [
+     "Because of war",
+     "Because of the rise of maritime trade and the fall of the Mongol Empire",
+     "Because silk was no longer popular",
+     "Because the routes were too dangerous"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The rise of maritime trade and the fall of the Mongol Empire contributed to its decline."
+   },
+   {
+    "question": "What is the Belt and Road Initiative?",
+    "options": [
+     "A historical trade route",
+     "A modern version of the Silk Road",
+     "A Chinese military alliance",
+     "A type of silk"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: a modern version of the Silk Road, called the Belt and Road Initiative."
+   },
+   {
+    "question": "The word 'cosmopolitan' is closest in meaning to ___.",
+    "options": [
+     "local",
+     "international and diverse",
+     "isolated",
+     "traditional"
+    ],
+    "correctIndex": 1,
+    "explanation": "Cosmopolitan means familiar with and at ease in many different countries and cultures."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_17",
+  "title": "The Psychology of Prejudice",
+  "level": "C1",
+  "wordCount": 355,
+  "text": "Prejudice is a complex and pervasive social phenomenon. It refers to preconceived opinions or attitudes about a person or group that are not based on reason or actual experience. Prejudice can be positive or negative, but it is most often studied in its negative forms, such as racism, sexism, and xenophobia. Psychologists have identified several factors that contribute to prejudice. One is social categorization. Humans have a natural tendency to categorize people into groups, such as 'us' (the ingroup) and 'them' (the outgroup). This categorization can lead to ingroup favoritism and outgroup derogation. Another factor is stereotyping. Stereotypes are generalized beliefs about a group of people. They can be positive, negative, or neutral, but they are always oversimplified and often inaccurate. Stereotypes can lead to prejudice because they cause us to make assumptions about individuals based on their group membership. A third factor is socialization. Prejudice is often learned from parents, peers, and the media. A fourth factor is competition for resources. According to realistic conflict theory, prejudice increases when groups compete for scarce resources, such as jobs, land, or political power. A fifth factor is the need for self-esteem. According to social identity theory, people derive part of their self-esteem from their group membership. To feel good about their own group, they may denigrate other groups. Prejudice can have serious consequences. It can lead to discrimination, which is the unfair treatment of people based on their group membership. It can also lead to violence, hate crimes, and even genocide. Combating prejudice requires a multifaceted approach. Education can help people recognize and challenge their own biases. Intergroup contact, under the right conditions, can reduce prejudice by allowing people from different groups to get to know each other as individuals. And institutional policies, such as anti-discrimination laws, can help ensure that everyone is treated fairly.",
+  "questions": [
+   {
+    "question": "What is prejudice?",
+    "options": [
+     "A positive attitude toward a group",
+     "Preconceived opinions about a person or group not based on reason",
+     "A type of discrimination",
+     "A psychological disorder"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: preconceived opinions or attitudes about a person or group that are not based on reason or actual experience."
+   },
+   {
+    "question": "What is social categorization?",
+    "options": [
+     "The tendency to categorize people into groups",
+     "A type of discrimination",
+     "A psychological theory",
+     "A social policy"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Humans have a natural tendency to categorize people into groups."
+   },
+   {
+    "question": "What is a stereotype?",
+    "options": [
+     "A positive attitude",
+     "A generalized belief about a group of people",
+     "A type of discrimination",
+     "A psychological disorder"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Stereotypes are generalized beliefs about a group of people."
+   },
+   {
+    "question": "What is realistic conflict theory?",
+    "options": [
+     "Prejudice increases when groups compete for scarce resources",
+     "Prejudice is learned from parents",
+     "Prejudice is based on stereotypes",
+     "Prejudice is a type of discrimination"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: According to realistic conflict theory, prejudice increases when groups compete for scarce resources."
+   },
+   {
+    "question": "What is social identity theory?",
+    "options": [
+     "People derive self-esteem from group membership",
+     "People are naturally prejudiced",
+     "Prejudice is learned from the media",
+     "Prejudice is based on competition"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: people derive part of their self-esteem from their group membership."
+   },
+   {
+    "question": "What is discrimination?",
+    "options": [
+     "Unfair treatment of people based on their group membership",
+     "A type of prejudice",
+     "A psychological theory",
+     "A social policy"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: discrimination, which is the unfair treatment of people based on their group membership."
+   },
+   {
+    "question": "What can reduce prejudice?",
+    "options": [
+     "Ignoring it",
+     "Intergroup contact under the right conditions",
+     "Competition for resources",
+     "Stereotyping"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Intergroup contact, under the right conditions, can reduce prejudice."
+   },
+   {
+    "question": "The word 'derogation' is closest in meaning to ___.",
+    "options": [
+     "praise",
+     "criticism or belittlement",
+     "equality",
+     "cooperation"
+    ],
+    "correctIndex": 1,
+    "explanation": "Derogation means criticism or belittlement of someone or something."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_18",
+  "title": "The Future of Urban Planning",
+  "level": "C1",
+  "wordCount": 350,
+  "text": "Urban planning is the process of designing and regulating the use of land in cities and towns. It is a multidisciplinary field that draws on architecture, engineering, economics, sociology, and public health. The goal of urban planning is to create communities that are functional, sustainable, and livable. Urban planning has a long history, dating back to ancient civilizations. The Romans, for example, built cities with a grid pattern, aqueducts, and public spaces. In the 20th century, urban planning was dominated by the ideas of modernism, which emphasized large-scale, top-down projects, such as highways and high-rise housing. However, many of these projects had negative consequences, such as the destruction of traditional neighborhoods and the increase of car dependency. In recent decades, there has been a shift toward more sustainable and people-centered approaches to urban planning. One key concept is mixed-use development, which combines residential, commercial, and recreational uses in the same area. This reduces the need for long commutes and creates more vibrant neighborhoods. Another concept is transit-oriented development, which focuses on building compact, walkable communities around public transportation hubs. A third concept is green infrastructure, which uses natural systems, such as parks, wetlands, and green roofs, to manage stormwater, reduce heat, and improve air quality. The rise of technology has also transformed urban planning. 'Smart cities' use sensors, data analytics, and digital platforms to manage traffic, energy, and public services more efficiently. However, smart cities also raise concerns about privacy and surveillance. Finally, urban planning must address the challenges of climate change. Cities are particularly vulnerable to heatwaves, floods, and sea-level rise. Urban planners must design cities that are resilient to these threats.",
+  "questions": [
+   {
+    "question": "What is urban planning?",
+    "options": [
+     "The design of buildings",
+     "The process of designing and regulating the use of land in cities",
+     "The construction of roads",
+     "The management of cities"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the process of designing and regulating the use of land in cities and towns."
+   },
+   {
+    "question": "What did the Romans build?",
+    "options": [
+     "Highways and high-rise housing",
+     "Cities with a grid pattern, aqueducts, and public spaces",
+     "Green roofs and parks",
+     "Smart cities"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: The Romans, for example, built cities with a grid pattern, aqueducts, and public spaces."
+   },
+   {
+    "question": "What is mixed-use development?",
+    "options": [
+     "Building only residential areas",
+     "Combining residential, commercial, and recreational uses in the same area",
+     "Building only commercial areas",
+     "Building in rural areas"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: combines residential, commercial, and recreational uses in the same area."
+   },
+   {
+    "question": "What is transit-oriented development?",
+    "options": [
+     "Building compact, walkable communities around public transportation hubs",
+     "Building highways",
+     "Building airports",
+     "Building parking lots"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: building compact, walkable communities around public transportation hubs."
+   },
+   {
+    "question": "What is green infrastructure?",
+    "options": [
+     "Using natural systems to manage stormwater, reduce heat, and improve air quality",
+     "Building more roads",
+     "Building more factories",
+     "Building more power plants"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: uses natural systems, such as parks, wetlands, and green roofs."
+   },
+   {
+    "question": "What is a smart city?",
+    "options": [
+     "A city with sensors, data analytics, and digital platforms",
+     "A city with no cars",
+     "A city with only green spaces",
+     "A city with no technology"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Smart cities use sensors, data analytics, and digital platforms."
+   },
+   {
+    "question": "What challenge must urban planning address?",
+    "options": [
+     "Climate change",
+     "Population decline",
+     "Lack of technology",
+     "Lack of money"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: urban planning must address the challenges of climate change."
+   },
+   {
+    "question": "The word 'livable' is closest in meaning to ___.",
+    "options": [
+     "suitable for living",
+     "crowded",
+     "expensive",
+     "dangerous"
+    ],
+    "correctIndex": 0,
+    "explanation": "Livable means suitable for living in, especially with regard to comfort and quality of life."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_19",
+  "title": "The Ethics of Journalism",
+  "level": "C1",
+  "wordCount": 340,
+  "text": "Journalism is often called the 'fourth estate' because of its role in holding power accountable and informing the public. But with this power comes responsibility. Journalists face a range of ethical dilemmas in their work, and the choices they make can have profound consequences for individuals and society. One of the central ethical principles of journalism is accuracy. Journalists have a duty to report the truth and to verify their information before publishing it. A second principle is independence. Journalists should be free from conflicts of interest and should not be influenced by advertisers, political parties, or personal relationships. A third principle is fairness. Journalists should present all sides of a story and give people the opportunity to respond to criticism. A fourth principle is accountability. Journalists should be transparent about their methods and open to correcting their mistakes. A fifth principle is privacy. Journalists should respect the privacy of individuals, especially those who are not public figures, and should not publish private information without a compelling public interest. In recent years, journalism has faced new challenges. The rise of social media has made it easier for misinformation to spread, and it has eroded the economic model of traditional news organizations. Many journalists now work in precarious conditions, with low pay and little job security. At the same time, the public's trust in the media has declined, and many people now get their news from partisan sources that reinforce their existing beliefs. Despite these challenges, journalism remains essential for democracy. A free and responsible press is a cornerstone of a free society.",
+  "questions": [
+   {
+    "question": "Why is journalism called the 'fourth estate'?",
+    "options": [
+     "Because it is the fourth branch of government",
+     "Because of its role in holding power accountable and informing the public",
+     "Because it is the fourth oldest profession",
+     "Because it has four main types"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: because of its role in holding power accountable and informing the public."
+   },
+   {
+    "question": "What is the first principle of journalism mentioned?",
+    "options": [
+     "Accuracy",
+     "Independence",
+     "Fairness",
+     "Accountability"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: One of the central ethical principles of journalism is accuracy."
+   },
+   {
+    "question": "What does independence mean for journalists?",
+    "options": [
+     "Being free from conflicts of interest",
+     "Working alone",
+     "Not having a boss",
+     "Working for themselves"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Journalists should be free from conflicts of interest."
+   },
+   {
+    "question": "What is fairness in journalism?",
+    "options": [
+     "Presenting all sides of a story",
+     "Being nice to everyone",
+     "Not criticizing anyone",
+     "Reporting only good news"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Journalists should present all sides of a story and give people the opportunity to respond to criticism."
+   },
+   {
+    "question": "What is accountability in journalism?",
+    "options": [
+     "Being transparent about methods and open to correcting mistakes",
+     "Being accountable to advertisers",
+     "Being accountable to the government",
+     "Being accountable to the public"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: Journalists should be transparent about their methods and open to correcting their mistakes."
+   },
+   {
+    "question": "What is a challenge facing journalism today?",
+    "options": [
+     "The rise of social media and misinformation",
+     "Too much money",
+     "Too many journalists",
+     "Too much trust"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: The rise of social media has made it easier for misinformation to spread."
+   },
+   {
+    "question": "What is the public's trust in the media?",
+    "options": [
+     "Increasing",
+     "Declining",
+     "Stable",
+     "Irrelevant"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the public's trust in the media has declined."
+   },
+   {
+    "question": "The word 'precarious' is closest in meaning to ___.",
+    "options": [
+     "secure",
+     "uncertain or unstable",
+     "well-paid",
+     "comfortable"
+    ],
+    "correctIndex": 1,
+    "explanation": "Precarious means uncertain, unstable, or insecure."
+   }
+  ]
+ },
+ {
+  "id": "comp_c1_20",
+  "title": "The Neuroscience of Learning",
+  "level": "C1",
+  "wordCount": 365,
+  "text": "Learning is the process by which we acquire new knowledge, skills, and behaviors. It is one of the most important functions of the human brain, and neuroscientists have made significant progress in understanding how it works. At the cellular level, learning is thought to involve changes in the strength of connections between neurons, called synapses. This phenomenon is known as synaptic plasticity. When we learn something new, the synapses between certain neurons become stronger, and new synapses may even form. This process is often described by the Hebbian principle: 'neurons that fire together, wire together.' One of the most important mechanisms of synaptic plasticity is long-term potentiation (LTP), which is a lasting strengthening of synapses based on recent patterns of activity. LTP is thought to be a cellular basis of learning and memory. Learning is also influenced by sleep. During sleep, the brain consolidates what it has learned during the day. This process, called memory consolidation, involves the transfer of information from short-term to long-term memory. Research shows that people who sleep well after learning something new are better able to remember it. Another important factor in learning is attention. The brain cannot process everything it is exposed to; it must select what is relevant. Attention acts as a filter, focusing the brain's resources on the most important information. This is why multitasking is often less effective than focused attention. Emotion also plays a role in learning. We tend to remember things that are emotionally significant, such as a first kiss or a traumatic event. This is because the brain's emotional centers, such as the amygdala, are connected to the memory centers. Finally, learning is influenced by motivation. When we are motivated to learn something, our brains release dopamine, a neurotransmitter that is associated with reward and pleasure. Dopamine enhances the brain's ability to learn and remember. Understanding the neuroscience of learning has important implications for education.",
+  "questions": [
+   {
+    "question": "What is synaptic plasticity?",
+    "options": [
+     "The ability of the brain to change shape",
+     "The strengthening of connections between neurons",
+     "The process of forgetting",
+     "The creation of new neurons"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: changes in the strength of connections between neurons."
+   },
+   {
+    "question": "What is the Hebbian principle?",
+    "options": [
+     "'Neurons that fire together, wire together'",
+     "'Neurons that fire apart, wire together'",
+     "'Practice makes perfect'",
+     "'Use it or lose it'"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text quotes the Hebbian principle: neurons that fire together, wire together."
+   },
+   {
+    "question": "What is long-term potentiation (LTP)?",
+    "options": [
+     "A lasting strengthening of synapses based on activity",
+     "A type of memory loss",
+     "A form of brain damage",
+     "A type of medication"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: LTP is a lasting strengthening of synapses based on recent patterns of activity."
+   },
+   {
+    "question": "What happens during sleep according to the text?",
+    "options": [
+     "The brain shuts down",
+     "The brain consolidates what it has learned",
+     "The brain deletes memories",
+     "The brain creates new neurons"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: During sleep, the brain consolidates what it has learned during the day."
+   },
+   {
+    "question": "Why is multitasking less effective?",
+    "options": [
+     "Because it is not fun",
+     "Because attention acts as a filter",
+     "Because it is illegal",
+     "Because the brain cannot multitask"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: Attention acts as a filter... This is why multitasking is often less effective than focused attention."
+   },
+   {
+    "question": "Why do we remember emotionally significant events?",
+    "options": [
+     "Because they are important",
+     "Because emotional centers are connected to memory centers",
+     "Because they are repeated",
+     "Because they are recent"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: the brain's emotional centers, such as the amygdala, are connected to the memory centers."
+   },
+   {
+    "question": "What neurotransmitter is associated with motivation?",
+    "options": [
+     "Serotonin",
+     "Dopamine",
+     "Adrenaline",
+     "Cortisol"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: our brains release dopamine."
+   },
+   {
+    "question": "The word 'consolidation' is closest in meaning to ___.",
+    "options": [
+     "forgetting",
+     "strengthening and stabilizing",
+     "breaking down",
+     "creating"
+    ],
+    "correctIndex": 1,
+    "explanation": "Consolidation means the process of making something stronger or more solid, especially memory."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_01",
+  "type": "conversation",
+  "title": "Conversation: At the Market",
+  "titleFa": "بازار",
+  "level": "C1",
+  "wordCount": 96,
+  "text": "Jack: Mary, I have been weighing up apples against our previous experience in the park.\nMary: It is worth doing, provided that we can secure three kilos in time.\nJack: Precisely. Moreover, opting for apples Saturday would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding apples and send it to you Saturday.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene Saturday to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up apples against our previous experience in the park.",
+    "translation": "Mary، سیب را در برابر تجربه قبلی‌مان در پارک سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure three kilos in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم سه کیلو را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for apples Saturday would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب سیب در شنبه بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding apples and send it to you Saturday.",
+    "translation": "پیشنهادی درباره سیب تهیه می‌کنم و شنبه برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene Saturday to finalise the details.",
+    "translation": "واقعاً. شنبه دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "apples",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about apples."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "park",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "park is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: three kilos?",
+    "options": [
+     "It is not mentioned",
+     "three kilos",
+     "Mazandaran",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "three kilos is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_02",
+  "type": "conversation",
+  "title": "Conversation: Booking a Hotel",
+  "titleFa": "رزرو هتل",
+  "level": "C1",
+  "wordCount": 107,
+  "text": "Jack: Mary, I have been weighing up a single room against our previous experience in the hotel.\nMary: It is worth doing, provided that we can secure two nights in time.\nJack: Precisely. Moreover, opting for a single room Friday would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding a single room and send it to you Friday.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene Friday to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up a single room against our previous experience in the hotel.",
+    "translation": "Mary، یک اتاق یک‌نفره را در برابر تجربه قبلی‌مان در هتل سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure two nights in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم دو شب را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for a single room Friday would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب یک اتاق یک‌نفره در جمعه بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding a single room and send it to you Friday.",
+    "translation": "پیشنهادی درباره یک اتاق یک‌نفره تهیه می‌کنم و جمعه برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene Friday to finalise the details.",
+    "translation": "واقعاً. جمعه دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "a single room",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about a single room."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "hotel",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "hotel is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: two nights?",
+    "options": [
+     "It is not mentioned",
+     "two nights",
+     "Tehran",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "two nights is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_03",
+  "type": "conversation",
+  "title": "Conversation: At the Doctor",
+  "titleFa": "پزشک",
+  "level": "C1",
+  "wordCount": 95,
+  "text": "Jack: Mary, I have been weighing up a headache against our previous experience in the clinic.\nMary: It is worth doing, provided that we can secure a fever in time.\nJack: Precisely. Moreover, opting for a headache today would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding a headache and send it to you today.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene today to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up a headache against our previous experience in the clinic.",
+    "translation": "Mary، سردرد را در برابر تجربه قبلی‌مان در درمانگاه سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure a fever in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم تب را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for a headache today would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب سردرد در امروز بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding a headache and send it to you today.",
+    "translation": "پیشنهادی درباره سردرد تهیه می‌کنم و امروز برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene today to finalise the details.",
+    "translation": "واقعاً. امروز دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "a headache",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about a headache."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "clinic",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "clinic is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: a fever?",
+    "options": [
+     "It is not mentioned",
+     "a fever",
+     "7 days",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "a fever is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_04",
+  "type": "conversation",
+  "title": "Conversation: Job Interview",
+  "titleFa": "مصاحبه شغلی",
+  "level": "C1",
+  "wordCount": 100,
+  "text": "Jack: Mary, I have been weighing up this job against our previous experience in a company.\nMary: It is worth doing, provided that we can secure three years in time.\nJack: Precisely. Moreover, opting for this job Monday would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding this job and send it to you Monday.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene Monday to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up this job against our previous experience in a company.",
+    "translation": "Mary، این شغل را در برابر تجربه قبلی‌مان در یک شرکت سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure three years in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم سه سال را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for this job Monday would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب این شغل در دوشنبه بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding this job and send it to you Monday.",
+    "translation": "پیشنهادی درباره این شغل تهیه می‌کنم و دوشنبه برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene Monday to finalise the details.",
+    "translation": "واقعاً. دوشنبه دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this job",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this job."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "a company",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "a company is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: three years?",
+    "options": [
+     "It is not mentioned",
+     "three years",
+     "Yasuj",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "three years is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_05",
+  "type": "conversation",
+  "title": "Conversation: Planning a Trip",
+  "titleFa": "برنامه‌ریزی سفر",
+  "level": "C1",
+  "wordCount": 99,
+  "text": "Jack: Mary, I have been weighing up this trip against our previous experience in Isfahan.\nMary: It is worth doing, provided that we can secure four days in time.\nJack: Precisely. Moreover, opting for this trip spring would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding this trip and send it to you spring.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene spring to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up this trip against our previous experience in Isfahan.",
+    "translation": "Mary، این سفر را در برابر تجربه قبلی‌مان در اصفهان سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure four days in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم چهار روز را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for this trip spring would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب این سفر در بهار بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding this trip and send it to you spring.",
+    "translation": "پیشنهادی درباره این سفر تهیه می‌کنم و بهار برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene spring to finalise the details.",
+    "translation": "واقعاً. بهار دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this trip",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this trip."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "Isfahan",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "Isfahan is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: four days?",
+    "options": [
+     "It is not mentioned",
+     "four days",
+     "Shiraz",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "four days is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_06",
+  "type": "conversation",
+  "title": "Conversation: At the University",
+  "titleFa": "دانشگاه",
+  "level": "C1",
+  "wordCount": 102,
+  "text": "Jack: Mary, I have been weighing up this course against our previous experience in university.\nMary: It is worth doing, provided that we can secure one term in time.\nJack: Precisely. Moreover, opting for this course next week would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding this course and send it to you next week.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene next week to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up this course against our previous experience in university.",
+    "translation": "Mary، این درس را در برابر تجربه قبلی‌مان در دانشگاه سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure one term in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم یک ترم را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for this course next week would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب این درس در هفته آینده بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding this course and send it to you next week.",
+    "translation": "پیشنهادی درباره این درس تهیه می‌کنم و هفته آینده برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene next week to finalise the details.",
+    "translation": "واقعاً. هفته آینده دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this course",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this course."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "university",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "university is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: one semester?",
+    "options": [
+     "It is not mentioned",
+     "one semester",
+     "Shiraz University",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "one semester is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_07",
+  "type": "conversation",
+  "title": "Conversation: Buying a Phone",
+  "titleFa": "خرید تلفن",
+  "level": "C1",
+  "wordCount": 99,
+  "text": "Jack: Mary, I have been weighing up this phone against our previous experience in the shop.\nMary: It is worth doing, provided that we can secure one year in time.\nJack: Precisely. Moreover, opting for this phone tomorrow would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding this phone and send it to you tomorrow.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene tomorrow to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up this phone against our previous experience in the shop.",
+    "translation": "Mary، این تلفن را در برابر تجربه قبلی‌مان در فروشگاه سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure one year in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم یک سال را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for this phone tomorrow would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب این تلفن در فردا بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding this phone and send it to you tomorrow.",
+    "translation": "پیشنهادی درباره این تلفن تهیه می‌کنم و فردا برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene tomorrow to finalise the details.",
+    "translation": "واقعاً. فردا دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this phone",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this phone."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "shop",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "shop is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: one year?",
+    "options": [
+     "It is not mentioned",
+     "one year",
+     "Kerman",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "one year is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_08",
+  "type": "conversation",
+  "title": "Conversation: Lost and Found",
+  "titleFa": "اشیای گمشده",
+  "level": "C1",
+  "wordCount": 96,
+  "text": "Jack: Mary, I have been weighing up the umbrella against our previous experience in the station.\nMary: It is worth doing, provided that we can secure this morning in time.\nJack: Precisely. Moreover, opting for the umbrella yesterday would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding the umbrella and send it to you yesterday.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene yesterday to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up the umbrella against our previous experience in the station.",
+    "translation": "Mary، چتر را در برابر تجربه قبلی‌مان در ایستگاه سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure this morning in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم امروز صبح را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for the umbrella yesterday would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب چتر در دیروز بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding the umbrella and send it to you yesterday.",
+    "translation": "پیشنهادی درباره چتر تهیه می‌کنم و دیروز برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene yesterday to finalise the details.",
+    "translation": "واقعاً. دیروز دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "the umbrella",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about the umbrella."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "station",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "station is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: this morning?",
+    "options": [
+     "It is not mentioned",
+     "this morning",
+     "Tabriz",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "this morning is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_09",
+  "type": "conversation",
+  "title": "Conversation: A Birthday Party",
+  "titleFa": "مهمانی تولد",
+  "level": "C1",
+  "wordCount": 97,
+  "text": "Jack: Mary, I have been weighing up the party against our previous experience in home.\nMary: It is worth doing, provided that we can secure a chocolate cake in time.\nJack: Precisely. Moreover, opting for the party Sunday would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding the party and send it to you Sunday.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene Sunday to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up the party against our previous experience in home.",
+    "translation": "Mary، مهمانی را در برابر تجربه قبلی‌مان در خانه سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure a chocolate cake in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم یک کیک شکلاتی را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for the party Sunday would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب مهمانی در یکشنبه بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding the party and send it to you Sunday.",
+    "translation": "پیشنهادی درباره مهمانی تهیه می‌کنم و یکشنبه برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene Sunday to finalise the details.",
+    "translation": "واقعاً. یکشنبه دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "the party",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about the party."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "home",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "home is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: a chocolate cake?",
+    "options": [
+     "It is not mentioned",
+     "a chocolate cake",
+     "Mashhad",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "a chocolate cake is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_c1_10",
+  "type": "conversation",
+  "title": "Conversation: Learning a Language",
+  "titleFa": "یادگیری زبان",
+  "level": "C1",
+  "wordCount": 100,
+  "text": "Jack: Mary, I have been weighing up English against our previous experience in the language institute.\nMary: It is worth doing, provided that we can secure six months in time.\nJack: Precisely. Moreover, opting for English every day would be far more cost-effective.\nMary: Nevertheless, we should consider the risks before committing ourselves.\nJack: Agreed. If we proceed methodically, the outcome should be satisfactory.\nMary: I will draft a proposal regarding English and send it to you every day.\nJack: Excellent. That will enable us to reach a well-informed decision.\nMary: Indeed. Let us reconvene every day to finalise the details.",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Mary, I have been weighing up English against our previous experience in the language institute.",
+    "translation": "Mary، انگلیسی را در برابر تجربه قبلی‌مان در آموزشگاه زبان سنجیده‌ام."
+   },
+   {
+    "speaker": "Mary",
+    "text": "It is worth doing, provided that we can secure six months in time.",
+    "translation": "ارزشش را دارد، به شرطی که بتوانیم شش ماه را سر وقت تأمین کنیم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Precisely. Moreover, opting for English every day would be far more cost-effective.",
+    "translation": "دقیقاً. علاوه بر این، انتخاب انگلیسی در هر روز بسیار به‌صرفه‌تر تمام می‌شود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Nevertheless, we should consider the risks before committing ourselves.",
+    "translation": "با این حال، پیش از متعهد شدن باید ریسک‌ها را در نظر بگیریم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Agreed. If we proceed methodically, the outcome should be satisfactory.",
+    "translation": "موافقم. اگر روشمند پیش برویم، نتیجه رضایت‌بخش خواهد بود."
+   },
+   {
+    "speaker": "Mary",
+    "text": "I will draft a proposal regarding English and send it to you every day.",
+    "translation": "پیشنهادی درباره انگلیسی تهیه می‌کنم و هر روز برایت می‌فرستم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Excellent. That will enable us to reach a well-informed decision.",
+    "translation": "عالی. این کار امکان تصمیمی آگاهانه را فراهم می‌کند."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Indeed. Let us reconvene every day to finalise the details.",
+    "translation": "واقعاً. هر روز دوباره دور هم جمع می‌شویم تا جزئیات را نهایی کنیم."
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "English",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about English."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "language institute",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "language institute is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: six months?",
+    "options": [
+     "It is not mentioned",
+     "six months",
+     "Ahvaz",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "six months is mentioned in the dialogue."
+   }
+  ]
+ }
+]

@@ -1,6 +1,6 @@
 {
-  "name": "EnglishPro — آموزش زبان انگلیسی",
-  "short_name": "EnglishPro",
+  "name": "آموزش انگلیسی از پایه تا عالی",
+  "short_name": "آموزش انگلیسی",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
@@ -9,8 +9,11 @@
   "orientation": "portrait",
   "lang": "fa",
   "dir": "rtl",
-  "description": "اپلیکیشن جامع آموزش زبان انگلیسی از مبتدی تا عالی",
-  "categories": ["education", "productivity"],
+  "description": "اپلیکیشن آموزش زبان انگلیسی از پایه تا عالی",
+  "categories": [
+    "education",
+    "productivity"
+  ],
   "icons": [
     {
       "src": "./android-chrome-192x192.png",

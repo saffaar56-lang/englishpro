@@ -1,0 +1,2252 @@
+[
+ {
+  "id": "comp_a2_01",
+  "title": "A Trip to the Mountains",
+  "level": "A2",
+  "wordCount": 85,
+  "text": "Last summer, my friends and I went to the mountains. We decided to go hiking for three days. We packed our bags with food, water, and warm clothes. The first day was difficult because the path was steep. We walked for six hours. In the evening, we set up our tents near a small river. The next morning, we woke up early to watch the sunrise. It was the most beautiful view I have ever seen. On the last day, it rained heavily, so we had to return home early. Although the trip was tiring, we enjoyed every moment of it. We plan to go again next year.",
+  "questions": [
+   {
+    "question": "How many days did the trip last?",
+    "options": [
+     "two days",
+     "three days",
+     "four days",
+     "five days"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'go hiking for three days.'"
+   },
+   {
+    "question": "Why was the first day difficult?",
+    "options": [
+     "It rained.",
+     "The path was steep.",
+     "They were lost.",
+     "They had no food."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'The first day was difficult because the path was steep.'"
+   },
+   {
+    "question": "Where did they set up their tents?",
+    "options": [
+     "near a lake",
+     "near a small river",
+     "in a forest",
+     "on a mountain top"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'we set up our tents near a small river.'"
+   },
+   {
+    "question": "What happened on the last day?",
+    "options": [
+     "They watched the sunrise.",
+     "It rained heavily.",
+     "They met new friends.",
+     "They lost their bags."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'On the last day, it rained heavily.'"
+   },
+   {
+    "question": "How did they feel about the trip?",
+    "options": [
+     "They regretted it.",
+     "They enjoyed every moment.",
+     "They were bored.",
+     "They were scared."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'we enjoyed every moment of it.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_02",
+  "title": "The Lost Wallet",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "One afternoon, a man named Mr. Karimi was walking home from work when he found a wallet on the sidewalk. He picked it up and opened it. Inside, he saw a lot of money, some credit cards, and an ID card. The name on the ID card was Mr. Ahmadi. Mr. Karimi thought for a moment. He could have kept the money, but he was an honest man. He looked at the address on the ID card and decided to return the wallet. He took a bus to Mr. Ahmadi's house. Mr. Ahmadi was very surprised and grateful. He tried to give Mr. Karimi some money as a reward, but Mr. Karimi refused. 'Doing the right thing is its own reward,' he said and walked away with a smile.",
+  "questions": [
+   {
+    "question": "What did Mr. Karimi find?",
+    "options": [
+     "a bag",
+     "a wallet",
+     "a phone",
+     "a book"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'he found a wallet on the sidewalk.'"
+   },
+   {
+    "question": "What was NOT in the wallet?",
+    "options": [
+     "money",
+     "credit cards",
+     "an ID card",
+     "a passport"
+    ],
+    "correctIndex": 3,
+    "explanation": "The text mentions money, credit cards, and an ID card, but not a passport."
+   },
+   {
+    "question": "What did Mr. Karimi decide to do?",
+    "options": [
+     "keep the money",
+     "return the wallet",
+     "call the police",
+     "leave it there"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'he decided to return the wallet.'"
+   },
+   {
+    "question": "Why did Mr. Karimi refuse the reward?",
+    "options": [
+     "He was rich.",
+     "He didn't like Mr. Ahmadi.",
+     "He believed doing the right thing is its own reward.",
+     "He was in a hurry."
+    ],
+    "correctIndex": 2,
+    "explanation": "He said: 'Doing the right thing is its own reward.'"
+   },
+   {
+    "question": "What does 'grateful' mean?",
+    "options": [
+     "angry",
+     "thankful",
+     "worried",
+     "surprised"
+    ],
+    "correctIndex": 1,
+    "explanation": "Grateful means thankful."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_03",
+  "title": "A Healthy Lifestyle",
+  "level": "A2",
+  "wordCount": 88,
+  "text": "Living a healthy lifestyle is important for everyone. First, you should eat a balanced diet. This means eating plenty of fruits, vegetables, and whole grains. You should also drink a lot of water and avoid too much sugar and fast food. Second, regular exercise is necessary. You don't need to go to the gym every day. Walking for thirty minutes a day is enough. Third, you should get enough sleep. Most people need seven to eight hours of sleep each night. Finally, try to reduce stress. You can do this by reading, listening to music, or spending time with friends. When you follow these habits, you will feel more energetic and happier.",
+  "questions": [
+   {
+    "question": "What is the main idea of the text?",
+    "options": [
+     "How to go to the gym",
+     "The importance of a healthy lifestyle",
+     "How to cook healthy food",
+     "The dangers of fast food"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text is about the importance of a healthy lifestyle."
+   },
+   {
+    "question": "According to the text, how much exercise is enough?",
+    "options": [
+     "one hour at the gym",
+     "walking 30 minutes a day",
+     "running every morning",
+     "swimming twice a week"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Walking for thirty minutes a day is enough.'"
+   },
+   {
+    "question": "How many hours of sleep do most people need?",
+    "options": [
+     "five to six",
+     "six to seven",
+     "seven to eight",
+     "nine to ten"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'seven to eight hours of sleep.'"
+   },
+   {
+    "question": "What should you avoid?",
+    "options": [
+     "fruits and vegetables",
+     "water",
+     "too much sugar and fast food",
+     "whole grains"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'avoid too much sugar and fast food.'"
+   },
+   {
+    "question": "The word 'reduce' is closest in meaning to ___.",
+    "options": [
+     "increase",
+     "decrease",
+     "ignore",
+     "create"
+    ],
+    "correctIndex": 1,
+    "explanation": "Reduce means to make smaller, i.e., decrease."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_04",
+  "title": "The New Student",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "On Monday morning, a new student named Sara came to our class. She was from another city. She looked nervous and didn't talk to anyone. Our teacher, Mrs. Rezaei, asked me to show Sara around the school. I introduced her to my friends and showed her the library and the playground. At lunchtime, we sat together and talked. Sara told me she loves painting and playing the piano. By the end of the day, she was smiling and laughing with us. She thanked me for being kind. I was happy to help. Now, Sara is one of my best friends. She is no longer nervous and has become very confident.",
+  "questions": [
+   {
+    "question": "Why was Sara nervous?",
+    "options": [
+     "She lost her bag.",
+     "She was new to the school.",
+     "She had an exam.",
+     "She didn't like the class."
+    ],
+    "correctIndex": 1,
+    "explanation": "She was new and came from another city, which made her nervous."
+   },
+   {
+    "question": "What did the teacher ask the writer to do?",
+    "options": [
+     "help Sara with homework",
+     "show Sara around the school",
+     "take Sara home",
+     "introduce Sara to the principal"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Mrs. Rezaei asked me to show Sara around the school.'"
+   },
+   {
+    "question": "What are Sara's hobbies?",
+    "options": [
+     "reading and writing",
+     "painting and playing the piano",
+     "football and swimming",
+     "cooking and singing"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'she loves painting and playing the piano.'"
+   },
+   {
+    "question": "How did Sara feel by the end of the day?",
+    "options": [
+     "still nervous",
+     "angry",
+     "happy and confident",
+     "tired"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'she was smiling and laughing' and 'has become very confident.'"
+   },
+   {
+    "question": "What is the relationship between Sara and the writer now?",
+    "options": [
+     "classmates only",
+     "best friends",
+     "sisters",
+     "neighbors"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Sara is one of my best friends.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_05",
+  "title": "A Day at the Beach",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Last Friday, my family and I went to the beach. It was a sunny day, and the sky was clear. We arrived at 9 a.m. and found a good spot on the sand. My father and I went swimming in the sea. The water was cool and refreshing. My mother sat under an umbrella and read a magazine. My little sister built a sandcastle. We played volleyball with some other families. For lunch, we ate sandwiches and fruit. In the afternoon, the waves became stronger, so we stopped swimming. I forgot to wear sunscreen, and I got a sunburn. It was a little painful, but overall, we had a wonderful day.",
+  "questions": [
+   {
+    "question": "When did the family go to the beach?",
+    "options": [
+     "last Thursday",
+     "last Friday",
+     "last Saturday",
+     "last Sunday"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Last Friday.'"
+   },
+   {
+    "question": "What did the mother do?",
+    "options": [
+     "swam in the sea",
+     "built a sandcastle",
+     "read a magazine",
+     "played volleyball"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'My mother sat under an umbrella and read a magazine.'"
+   },
+   {
+    "question": "Why did they stop swimming in the afternoon?",
+    "options": [
+     "It started raining.",
+     "The waves became stronger.",
+     "They were tired.",
+     "They were hungry."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'the waves became stronger, so we stopped swimming.'"
+   },
+   {
+    "question": "What happened to the writer?",
+    "options": [
+     "Lost a shoe",
+     "Got a sunburn",
+     "Dropped the phone",
+     "Forgot the umbrella"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I forgot to wear sunscreen, and I got a sunburn.'"
+   },
+   {
+    "question": "How was the day overall?",
+    "options": [
+     "terrible",
+     "boring",
+     "wonderful",
+     "tiring"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'overall, we had a wonderful day.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_06",
+  "title": "The Power of Music",
+  "level": "A2",
+  "wordCount": 88,
+  "text": "Music is a powerful thing. It can change our mood and make us feel better. When I am sad, I listen to happy songs, and I feel happier. When I am stressed, I listen to slow music, and I relax. Many people listen to music while they are working or studying. Some scientists say that music can help us remember things. For example, children learn the alphabet by singing a song. Also, learning to play a musical instrument is good for the brain. It improves memory and concentration. Music is not just entertainment; it is also good for our health.",
+  "questions": [
+   {
+    "question": "What is the main idea of the text?",
+    "options": [
+     "How to play an instrument",
+     "The benefits of music",
+     "The history of music",
+     "Different types of music"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text discusses the positive effects of music on mood, memory, and health."
+   },
+   {
+    "question": "What does the writer do when feeling stressed?",
+    "options": [
+     "listens to happy songs",
+     "listens to slow music",
+     "plays an instrument",
+     "goes for a walk"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'When I am stressed, I listen to slow music, and I relax.'"
+   },
+   {
+    "question": "According to the text, music can help children learn ___.",
+    "options": [
+     "math",
+     "the alphabet",
+     "history",
+     "science"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'children learn the alphabet by singing a song.'"
+   },
+   {
+    "question": "Learning an instrument improves ___.",
+    "options": [
+     "memory and concentration",
+     "eyesight",
+     "strength",
+     "speed"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: 'It improves memory and concentration.'"
+   },
+   {
+    "question": "The word 'entertainment' is closest in meaning to ___.",
+    "options": [
+     "education",
+     "amusement",
+     "work",
+     "health"
+    ],
+    "correctIndex": 1,
+    "explanation": "Entertainment means amusement or fun."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_07",
+  "title": "My First Job",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Last summer, I got my first part-time job at a small bookstore. I worked there three days a week. My job was to organize the books on the shelves and help customers find what they wanted. At first, I was shy and afraid to talk to customers. But my manager, Mr. Ahmadi, was very patient and taught me how to communicate politely. I learned a lot about books and how to deal with people. The salary was not high, but I didn't care. The experience was more important to me. I made some new friends and gained confidence. By the end of the summer, I was a different person. I'm grateful for that job because it taught me responsibility.",
+  "questions": [
+   {
+    "question": "Where did the writer work?",
+    "options": [
+     "at a restaurant",
+     "at a bookstore",
+     "at a library",
+     "at a supermarket"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I got my first part-time job at a small bookstore.'"
+   },
+   {
+    "question": "How many days a week did the writer work?",
+    "options": [
+     "two",
+     "three",
+     "four",
+     "five"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I worked there three days a week.'"
+   },
+   {
+    "question": "What was the writer's main responsibility?",
+    "options": [
+     "selling books online",
+     "organizing books and helping customers",
+     "cleaning the store",
+     "managing the cash register"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'organize the books on the shelves and help customers.'"
+   },
+   {
+    "question": "Why was the writer grateful for the job?",
+    "options": [
+     "The salary was high.",
+     "It taught responsibility.",
+     "It was close to home.",
+     "It was easy."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'it taught me responsibility.'"
+   },
+   {
+    "question": "What did the writer gain from the experience?",
+    "options": [
+     "money only",
+     "confidence and new friends",
+     "a car",
+     "a degree"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I made some new friends and gained confidence.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_08",
+  "title": "The Importance of Reading",
+  "level": "A2",
+  "wordCount": 88,
+  "text": "Reading is one of the best habits you can develop. It has many benefits for people of all ages. First, reading increases your knowledge. You can learn about different cultures, countries, and ideas. Second, reading improves your vocabulary and language skills. The more you read, the better you write and speak. Third, reading stimulates your imagination. When you read a story, you create pictures in your mind. Finally, reading can reduce stress. Many people find that reading a good book helps them relax after a long day. If you don't like reading, start with short stories or magazines. Just ten minutes a day can make a big difference.",
+  "questions": [
+   {
+    "question": "What is the main idea of the text?",
+    "options": [
+     "How to write a book",
+     "The benefits of reading",
+     "The history of literature",
+     "Why reading is difficult"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text lists several benefits of reading."
+   },
+   {
+    "question": "According to the text, reading improves ___.",
+    "options": [
+     "physical strength",
+     "vocabulary and language skills",
+     "cooking skills",
+     "musical ability"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'reading improves your vocabulary and language skills.'"
+   },
+   {
+    "question": "How does reading stimulate imagination?",
+    "options": [
+     "By showing pictures",
+     "By creating pictures in your mind",
+     "By playing music",
+     "By watching videos"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'you create pictures in your mind.'"
+   },
+   {
+    "question": "What does the writer suggest for people who don't like reading?",
+    "options": [
+     "Read long novels",
+     "Start with short stories or magazines",
+     "Read only textbooks",
+     "Stop reading"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'start with short stories or magazines.'"
+   },
+   {
+    "question": "The word 'stimulates' is closest in meaning to ___.",
+    "options": [
+     "reduces",
+     "activates",
+     "stops",
+     "ignores"
+    ],
+    "correctIndex": 1,
+    "explanation": "Stimulates means to encourage or activate something."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_09",
+  "title": "A Special Gift",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "For my twelfth birthday, my grandmother gave me a special gift. It was a handmade sweater. She had knitted it herself. The sweater was blue with a small star on the front. It took her two months to make it. I was so happy when I opened the box. I wore it every day that winter. My friends asked me where I bought it, and I proudly told them my grandmother made it. Now, I am older, and the sweater is too small for me. But I keep it in my closet. It reminds me of my grandmother's love. It is not just a sweater; it is a memory. This gift is more valuable to me than any expensive present.",
+  "questions": [
+   {
+    "question": "What did the grandmother give?",
+    "options": [
+     "a book",
+     "a handmade sweater",
+     "a bicycle",
+     "a watch"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'It was a handmade sweater.'"
+   },
+   {
+    "question": "How long did it take to make the sweater?",
+    "options": [
+     "two weeks",
+     "one month",
+     "two months",
+     "three months"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'It took her two months to make it.'"
+   },
+   {
+    "question": "Why does the writer keep the sweater now?",
+    "options": [
+     "It still fits.",
+     "It is expensive.",
+     "It reminds her of her grandmother's love.",
+     "She wants to sell it."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'It reminds me of my grandmother's love.'"
+   },
+   {
+    "question": "What is the color of the sweater?",
+    "options": [
+     "red",
+     "blue",
+     "green",
+     "yellow"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'The sweater was blue.'"
+   },
+   {
+    "question": "The word 'valuable' is closest in meaning to ___.",
+    "options": [
+     "cheap",
+     "precious",
+     "useless",
+     "common"
+    ],
+    "correctIndex": 1,
+    "explanation": "Valuable means precious or worth a lot."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_10",
+  "title": "Learning a New Language",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Learning a new language is not easy, but it is possible with effort. Many people think they are too old to learn a new language. However, experts say that anyone can learn at any age. The most important thing is motivation. You must ask yourself: Why do I want to learn this language? Another key factor is practice. You should practice every day, even if it's just for ten minutes. Don't be afraid of making mistakes. Mistakes are a natural part of learning. The more you practice, the fewer mistakes you will make. Also, try to listen to native speakers and watch movies in that language. Finally, be patient. Becoming fluent takes time. Don't give up!",
+  "questions": [
+   {
+    "question": "What is the main idea of the text?",
+    "options": [
+     "Why learning a language is impossible",
+     "Tips for learning a new language",
+     "The history of languages",
+     "How to teach English"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text provides advice and encouragement for language learners."
+   },
+   {
+    "question": "According to the text, what is the most important thing for learning?",
+    "options": [
+     "Age",
+     "Motivation",
+     "Money",
+     "Books"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'The most important thing is motivation.'"
+   },
+   {
+    "question": "What should learners do about mistakes?",
+    "options": [
+     "Avoid them",
+     "Be afraid of them",
+     "Accept them as natural",
+     "Ignore them"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'Mistakes are a natural part of learning.'"
+   },
+   {
+    "question": "How often should you practice?",
+    "options": [
+     "once a week",
+     "every day",
+     "once a month",
+     "only on weekends"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'You should practice every day.'"
+   },
+   {
+    "question": "The word 'fluent' means ___.",
+    "options": [
+     "able to speak easily and well",
+     "unable to speak",
+     "speaking with difficulty",
+     "speaking only a little"
+    ],
+    "correctIndex": 0,
+    "explanation": "Fluent means able to speak a language easily and well."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_11",
+  "title": "The Recycling Problem",
+  "level": "A2",
+  "wordCount": 88,
+  "text": "Every day, people throw away a lot of waste. Much of this waste is plastic, paper, and glass. These materials can be recycled, but many people don't recycle them. Recycling is important because it protects the environment. When we recycle, we use less energy and produce less pollution. Also, recycling saves natural resources. For example, recycling paper saves trees. Recycling plastic saves oil. How can we recycle more? First, we should separate our waste into different bins. Paper goes in one bin, plastic in another, and glass in a third. Second, we should buy products made from recycled materials. Finally, we should teach our children to recycle. Every small action makes a difference.",
+  "questions": [
+   {
+    "question": "Why is recycling important?",
+    "options": [
+     "It makes money.",
+     "It protects the environment.",
+     "It is easy.",
+     "It saves time."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Recycling is important because it protects the environment.'"
+   },
+   {
+    "question": "Recycling paper saves ___.",
+    "options": [
+     "water",
+     "trees",
+     "oil",
+     "energy"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'recycling paper saves trees.'"
+   },
+   {
+    "question": "How should we separate waste?",
+    "options": [
+     "Put everything in one bin",
+     "Use different bins for paper, plastic, and glass",
+     "Burn it",
+     "Bury it"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'separate our waste into different bins.'"
+   },
+   {
+    "question": "What should we buy?",
+    "options": [
+     "new products",
+     "products made from recycled materials",
+     "plastic bags",
+     "expensive things"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'we should buy products made from recycled materials.'"
+   },
+   {
+    "question": "The word 'waste' is closest in meaning to ___.",
+    "options": [
+     "useful things",
+     "garbage",
+     "energy",
+     "water"
+    ],
+    "correctIndex": 1,
+    "explanation": "Waste means garbage or unwanted material."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_12",
+  "title": "A Football Match",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Last Saturday, I went to a football match with my father. It was the final game of the season. The stadium was full of people. Everyone was cheering for their team. The match started at 4 p.m. Both teams played very well. In the first half, neither team scored a goal. During the break, we bought some snacks and drinks. In the second half, our team scored a beautiful goal. The crowd went crazy. My father and I jumped up and cheered loudly. The other team tried hard to score, but our goalkeeper was excellent. In the end, our team won 1-0. We were so happy. It was an unforgettable day.",
+  "questions": [
+   {
+    "question": "When did the match start?",
+    "options": [
+     "at 3 p.m.",
+     "at 4 p.m.",
+     "at 5 p.m.",
+     "at 6 p.m."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'The match started at 4 p.m.'"
+   },
+   {
+    "question": "What happened in the first half?",
+    "options": [
+     "Our team scored.",
+     "Neither team scored.",
+     "The other team scored.",
+     "The game was cancelled."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'In the first half, neither team scored a goal.'"
+   },
+   {
+    "question": "What was the final score?",
+    "options": [
+     "2-1",
+     "1-0",
+     "0-0",
+     "3-2"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'our team won 1-0.'"
+   },
+   {
+    "question": "Who was excellent?",
+    "options": [
+     "the striker",
+     "the goalkeeper",
+     "the coach",
+     "the referee"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'our goalkeeper was excellent.'"
+   },
+   {
+    "question": "How did the writer feel at the end?",
+    "options": [
+     "disappointed",
+     "happy",
+     "angry",
+     "bored"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'We were so happy.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_13",
+  "title": "The Internet in Our Lives",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "The internet has changed our lives in many ways. Today, we use the internet for almost everything. We use it to communicate with friends and family. We send emails, messages, and make video calls. We also use it to find information. Students use the internet to do research for their homework. People use it to shop online, pay bills, and watch movies. However, the internet also has some disadvantages. Some people spend too much time online and neglect their families and friends. This is called internet addiction. Also, there is a lot of false information online. We must be careful about what we read. In conclusion, the internet is a useful tool, but we should use it wisely.",
+  "questions": [
+   {
+    "question": "What is the main idea of the text?",
+    "options": [
+     "The history of the internet",
+     "The benefits and disadvantages of the internet",
+     "How to use email",
+     "Why students should not use the internet"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text discusses both positive and negative aspects of the internet."
+   },
+   {
+    "question": "What do students use the internet for?",
+    "options": [
+     "shopping",
+     "doing research for homework",
+     "playing games",
+     "watching movies"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Students use the internet to do research for their homework.'"
+   },
+   {
+    "question": "What is 'internet addiction'?",
+    "options": [
+     "Using the internet for work",
+     "Spending too much time online and neglecting family and friends",
+     "Buying things online",
+     "Watching movies online"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'spend too much time online and neglect their families and friends.'"
+   },
+   {
+    "question": "What should we be careful about?",
+    "options": [
+     "The cost of the internet",
+     "False information online",
+     "The speed of the internet",
+     "The color of websites"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'there is a lot of false information online. We must be careful.'"
+   },
+   {
+    "question": "The word 'neglect' is closest in meaning to ___.",
+    "options": [
+     "care for",
+     "ignore",
+     "help",
+     "love"
+    ],
+    "correctIndex": 1,
+    "explanation": "Neglect means to ignore or fail to care for."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_14",
+  "title": "A Visit to the Doctor",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Last week, I didn't feel well. I had a headache and a fever. My mother took me to the doctor. The doctor asked me some questions. She asked if I had a sore throat or a cough. I said I had a sore throat but no cough. She checked my temperature and listened to my heart. Then she said I had the flu. She told me to stay in bed and rest. She also gave me some medicine. She said I should drink a lot of water and eat soup. I followed her advice. After three days, I felt much better. I recovered quickly. Now I know that it's important to see a doctor when you are sick.",
+  "questions": [
+   {
+    "question": "What were the writer's symptoms?",
+    "options": [
+     "a headache and a fever",
+     "a cough and a cold",
+     "a stomachache",
+     "a broken arm"
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: 'I had a headache and a fever.'"
+   },
+   {
+    "question": "What did the doctor say the writer had?",
+    "options": [
+     "a cold",
+     "the flu",
+     "a sore throat only",
+     "a stomachache"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'she said I had the flu.'"
+   },
+   {
+    "question": "What did the doctor tell the writer to do?",
+    "options": [
+     "go to school",
+     "stay in bed and rest",
+     "exercise",
+     "eat more"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'She told me to stay in bed and rest.'"
+   },
+   {
+    "question": "How long did it take to feel better?",
+    "options": [
+     "one day",
+     "two days",
+     "three days",
+     "a week"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'After three days, I felt much better.'"
+   },
+   {
+    "question": "The word 'recovered' is closest in meaning to ___.",
+    "options": [
+     "got sick",
+     "got better",
+     "got worse",
+     "got tired"
+    ],
+    "correctIndex": 1,
+    "explanation": "Recovered means got better or returned to health."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_15",
+  "title": "My Hometown",
+  "level": "A2",
+  "wordCount": 88,
+  "text": "My hometown is a small village in the north of Iran. It is surrounded by green mountains and forests. The air is fresh and clean. The people are very friendly and kind. Everyone knows everyone. Life in my hometown is quiet and peaceful. There are no big shopping malls or tall buildings. There is a small market where we buy food. There is also a school and a mosque. In the spring, the village is full of colorful flowers. In the winter, it is cold and snowy. I love my hometown. Although it is small, it is a wonderful place to live. I hope to visit it every year.",
+  "questions": [
+   {
+    "question": "Where is the writer's hometown?",
+    "options": [
+     "in the south",
+     "in the north",
+     "in the east",
+     "in the west"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'a small village in the north of Iran.'"
+   },
+   {
+    "question": "What surrounds the village?",
+    "options": [
+     "a river and a lake",
+     "green mountains and forests",
+     "deserts",
+     "a big city"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'It is surrounded by green mountains and forests.'"
+   },
+   {
+    "question": "What is NOT mentioned in the text?",
+    "options": [
+     "a small market",
+     "a school",
+     "a mosque",
+     "a hospital"
+    ],
+    "correctIndex": 3,
+    "explanation": "The text mentions a market, a school, and a mosque, but not a hospital."
+   },
+   {
+    "question": "How is life in the village?",
+    "options": [
+     "noisy and crowded",
+     "quiet and peaceful",
+     "boring and dark",
+     "busy and stressful"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Life in my hometown is quiet and peaceful.'"
+   },
+   {
+    "question": "The word 'crowded' is the opposite of ___.",
+    "options": [
+     "busy",
+     "empty",
+     "noisy",
+     "full"
+    ],
+    "correctIndex": 1,
+    "explanation": "Crowded means full of people; its opposite is empty."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_16",
+  "title": "A Cooking Lesson",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Last weekend, I learned how to cook a new dish. My grandmother taught me how to make her famous chicken soup. First, we went to the market to buy the ingredients. We bought chicken, onions, carrots, potatoes, and some herbs. Then we went to the kitchen. My grandmother showed me how to cut the vegetables. She told me to be careful with the knife. We put everything in a big pot and added water and salt. We cooked the soup for two hours. The kitchen smelled wonderful. Finally, the soup was ready. I tasted it. It was delicious! My grandmother said I did a great job. I felt proud and happy. Now I can cook this soup by myself.",
+  "questions": [
+   {
+    "question": "What did the writer learn to cook?",
+    "options": [
+     "pizza",
+     "chicken soup",
+     "rice",
+     "salad"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'how to make her famous chicken soup.'"
+   },
+   {
+    "question": "Who taught the writer?",
+    "options": [
+     "the mother",
+     "the father",
+     "the grandmother",
+     "a chef"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'My grandmother taught me.'"
+   },
+   {
+    "question": "How long did the soup cook?",
+    "options": [
+     "30 minutes",
+     "one hour",
+     "two hours",
+     "three hours"
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'We cooked the soup for two hours.'"
+   },
+   {
+    "question": "What did the grandmother warn the writer about?",
+    "options": [
+     "The soup is hot.",
+     "Be careful with the knife.",
+     "Don't add too much salt.",
+     "The market is crowded."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'She told me to be careful with the knife.'"
+   },
+   {
+    "question": "How did the writer feel at the end?",
+    "options": [
+     "tired",
+     "proud and happy",
+     "sad",
+     "hungry"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I felt proud and happy.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_17",
+  "title": "The School Library",
+  "level": "A2",
+  "wordCount": 88,
+  "text": "Our school has a big library. It is on the second floor. The library has thousands of books. There are books about science, history, art, and many other subjects. There are also magazines and newspapers. Students can borrow books for two weeks. If they don't return the books on time, they must pay a fine. The library has a quiet room for studying. There are big tables and comfortable chairs. There are also computers for students to use. Our librarian, Mrs. Sadeghi, is very helpful. She helps us find the books we need. She always says, 'A library is a treasure house of knowledge.' I love going to the library.",
+  "questions": [
+   {
+    "question": "Where is the library?",
+    "options": [
+     "on the first floor",
+     "on the second floor",
+     "on the third floor",
+     "in the basement"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'It is on the second floor.'"
+   },
+   {
+    "question": "How long can students borrow books?",
+    "options": [
+     "one week",
+     "two weeks",
+     "three weeks",
+     "one month"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Students can borrow books for two weeks.'"
+   },
+   {
+    "question": "What happens if students return books late?",
+    "options": [
+     "They must pay a fine.",
+     "They can't borrow again.",
+     "They get a warning.",
+     "Nothing happens."
+    ],
+    "correctIndex": 0,
+    "explanation": "The text says: 'they must pay a fine.'"
+   },
+   {
+    "question": "Who is Mrs. Sadeghi?",
+    "options": [
+     "a teacher",
+     "the librarian",
+     "the principal",
+     "a student"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'Our librarian, Mrs. Sadeghi.'"
+   },
+   {
+    "question": "What does the librarian call a library?",
+    "options": [
+     "a place to sleep",
+     "a treasure house of knowledge",
+     "a meeting place",
+     "a computer room"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text quotes her: 'A library is a treasure house of knowledge.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_18",
+  "title": "A Letter of Complaint",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Dear Sir or Madam, I am writing to complain about a product I ordered from your website last week. The product was a pair of headphones. I ordered them on May 10th, and they arrived on May 14th. However, when I opened the box, I found that the headphones were broken. The left side did not work at all. I am very disappointed because I paid $50 for this product. I would like you to send me a new pair or give me a full refund. I have attached a photo of the broken headphones. I hope you will solve this problem quickly. I look forward to hearing from you soon. Yours faithfully, Reza Mohammadi.",
+  "questions": [
+   {
+    "question": "What is the purpose of the letter?",
+    "options": [
+     "To order a product",
+     "To complain about a product",
+     "To thank the company",
+     "To ask for information"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I am writing to complain about a product.'"
+   },
+   {
+    "question": "What did the writer order?",
+    "options": [
+     "a phone",
+     "a pair of headphones",
+     "a computer",
+     "a watch"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'a pair of headphones.'"
+   },
+   {
+    "question": "What was the problem with the product?",
+    "options": [
+     "It was the wrong color.",
+     "It was broken.",
+     "It was too expensive.",
+     "It arrived late."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'the headphones were broken.'"
+   },
+   {
+    "question": "What does the writer want?",
+    "options": [
+     "A discount",
+     "A new pair or a full refund",
+     "An apology only",
+     "A different product"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'send me a new pair or give me a full refund.'"
+   },
+   {
+    "question": "The word 'refund' means ___.",
+    "options": [
+     "a new product",
+     "money returned",
+     "a discount",
+     "an apology"
+    ],
+    "correctIndex": 1,
+    "explanation": "Refund means money returned to the customer."
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_19",
+  "title": "A Trip to the Museum",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Last Thursday, our class went to the city museum. We went by bus. It took us thirty minutes to get there. When we arrived, a guide welcomed us. She told us about the museum's history. The museum has many interesting exhibits. We saw ancient pottery, old coins, and beautiful paintings. My favorite part was the section about ancient Persia. I learned a lot about the kings and queens of the past. We also saw a display of traditional clothes and instruments. The guide explained everything clearly. We asked many questions. After two hours, we were tired but happy. We bought some postcards from the gift shop. It was an educational and fun day.",
+  "questions": [
+   {
+    "question": "Where did the class go?",
+    "options": [
+     "to the park",
+     "to the city museum",
+     "to the library",
+     "to the cinema"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'our class went to the city museum.'"
+   },
+   {
+    "question": "How did they go there?",
+    "options": [
+     "by car",
+     "by bus",
+     "by train",
+     "on foot"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'We went by bus.'"
+   },
+   {
+    "question": "What was the writer's favorite part?",
+    "options": [
+     "the gift shop",
+     "the section about ancient Persia",
+     "the paintings",
+     "the traditional clothes"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'My favorite part was the section about ancient Persia.'"
+   },
+   {
+    "question": "How long did they stay in the museum?",
+    "options": [
+     "one hour",
+     "two hours",
+     "three hours",
+     "four hours"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'After two hours, we were tired but happy.'"
+   },
+   {
+    "question": "What did they buy from the gift shop?",
+    "options": [
+     "books",
+     "postcards",
+     "clothes",
+     "pottery"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'We bought some postcards from the gift shop.'"
+   }
+  ]
+ },
+ {
+  "id": "comp_a2_20",
+  "title": "The Power of Kindness",
+  "level": "A2",
+  "wordCount": 90,
+  "text": "Kindness is a simple but powerful thing. You don't need money or special skills to be kind. A kind word, a smile, or a small act of help can make someone's day better. Once, I was on a bus, and an old woman got on. She was carrying heavy bags. I gave her my seat. She smiled and thanked me. It was a small thing, but it made both of us happy. Another time, a stranger helped me when my car broke down. He didn't ask for anything in return. These experiences taught me that kindness is contagious. When you are kind to someone, they often want to be kind to others too. Let's make the world a kinder place, one small act at a time.",
+  "questions": [
+   {
+    "question": "What is the main idea of the text?",
+    "options": [
+     "How to drive a car",
+     "The power and importance of kindness",
+     "How to take a bus",
+     "Why strangers are dangerous"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text is about how small acts of kindness can make a difference."
+   },
+   {
+    "question": "What did the writer do on the bus?",
+    "options": [
+     "Helped an old woman with her bags",
+     "Gave her seat to an old woman",
+     "Talked to the driver",
+     "Paid for someone's ticket"
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'I gave her my seat.'"
+   },
+   {
+    "question": "What happened when the writer's car broke down?",
+    "options": [
+     "He called a taxi.",
+     "A stranger helped him.",
+     "He fixed it himself.",
+     "He walked home."
+    ],
+    "correctIndex": 1,
+    "explanation": "The text says: 'a stranger helped me when my car broke down.'"
+   },
+   {
+    "question": "What does 'contagious' mean in the text?",
+    "options": [
+     "Dangerous",
+     "Spreading easily",
+     "Expensive",
+     "Difficult"
+    ],
+    "correctIndex": 1,
+    "explanation": "Contagious means spreading from one person to another."
+   },
+   {
+    "question": "What is the writer's message?",
+    "options": [
+     "Only rich people can be kind.",
+     "Kindness is difficult.",
+     "Small acts of kindness can change the world.",
+     "Kindness is a waste of time."
+    ],
+    "correctIndex": 2,
+    "explanation": "The text says: 'Let's make the world a kinder place, one small act at a time.'"
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_01",
+  "type": "conversation",
+  "title": "Conversation: At the Market",
+  "titleFa": "بازار",
+  "level": "A2",
+  "wordCount": 74,
+  "text": "Jack: Hi Mary, do you have time to talk about apples?\nMary: Yes, Jack. I was thinking about it Saturday.\nJack: I need three kilos for apples, but I am not sure.\nMary: Last time we went to the park, everything was ready.\nJack: Can we plan it together Saturday?\nMary: Of course. Bring apples and I will bring the rest.\nJack: Perfect. Let us meet at the the park then.\nMary: See you Saturday, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about apples?",
+    "translation": "سلام Mary، وقت داری درباره سیب صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it Saturday.",
+    "translation": "بله Jack. شنبه به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need three kilos for apples, but I am not sure.",
+    "translation": "برای سیب به سه کیلو نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to the park, everything was ready.",
+    "translation": "دفعه قبل که به پارک رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together Saturday?",
+    "translation": "می‌توانیم شنبه با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring apples and I will bring the rest.",
+    "translation": "حتماً. سیب را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the the park then.",
+    "translation": "عالی. پس در پارک همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you Saturday, Jack!",
+    "translation": "شنبه می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "apples",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about apples."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "park",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "park is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: three kilos?",
+    "options": [
+     "It is not mentioned",
+     "three kilos",
+     "Mazandaran",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "three kilos is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_02",
+  "type": "conversation",
+  "title": "Conversation: Booking a Hotel",
+  "titleFa": "رزرو هتل",
+  "level": "A2",
+  "wordCount": 85,
+  "text": "Jack: Hi Mary, do you have time to talk about a single room?\nMary: Yes, Jack. I was thinking about it Friday.\nJack: I need two nights for a single room, but I am not sure.\nMary: Last time we went to the hotel, everything was ready.\nJack: Can we plan it together Friday?\nMary: Of course. Bring a single room and I will bring the rest.\nJack: Perfect. Let us meet at the the hotel then.\nMary: See you Friday, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about a single room?",
+    "translation": "سلام Mary، وقت داری درباره یک اتاق یک‌نفره صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it Friday.",
+    "translation": "بله Jack. جمعه به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need two nights for a single room, but I am not sure.",
+    "translation": "برای یک اتاق یک‌نفره به دو شب نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to the hotel, everything was ready.",
+    "translation": "دفعه قبل که به هتل رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together Friday?",
+    "translation": "می‌توانیم جمعه با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring a single room and I will bring the rest.",
+    "translation": "حتماً. یک اتاق یک‌نفره را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the the hotel then.",
+    "translation": "عالی. پس در هتل همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you Friday, Jack!",
+    "translation": "جمعه می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "a single room",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about a single room."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "hotel",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "hotel is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: two nights?",
+    "options": [
+     "It is not mentioned",
+     "two nights",
+     "Tehran",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "two nights is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_03",
+  "type": "conversation",
+  "title": "Conversation: At the Doctor",
+  "titleFa": "پزشک",
+  "level": "A2",
+  "wordCount": 73,
+  "text": "Jack: Hi Mary, do you have time to talk about a headache?\nMary: Yes, Jack. I was thinking about it today.\nJack: I need a fever for a headache, but I am not sure.\nMary: Last time we went to the clinic, everything was ready.\nJack: Can we plan it together today?\nMary: Of course. Bring a headache and I will bring the rest.\nJack: Perfect. Let us meet at the the clinic then.\nMary: See you today, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about a headache?",
+    "translation": "سلام Mary، وقت داری درباره سردرد صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it today.",
+    "translation": "بله Jack. امروز به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need a fever for a headache, but I am not sure.",
+    "translation": "برای سردرد به تب نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to the clinic, everything was ready.",
+    "translation": "دفعه قبل که به درمانگاه رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together today?",
+    "translation": "می‌توانیم امروز با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring a headache and I will bring the rest.",
+    "translation": "حتماً. سردرد را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the the clinic then.",
+    "translation": "عالی. پس در درمانگاه همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you today, Jack!",
+    "translation": "امروز می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "a headache",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about a headache."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "clinic",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "clinic is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: a fever?",
+    "options": [
+     "It is not mentioned",
+     "a fever",
+     "7 days",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "a fever is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_04",
+  "type": "conversation",
+  "title": "Conversation: Job Interview",
+  "titleFa": "مصاحبه شغلی",
+  "level": "A2",
+  "wordCount": 79,
+  "text": "Jack: Hi Mary, do you have time to talk about this job?\nMary: Yes, Jack. I was thinking about it Monday.\nJack: I need three years for this job, but I am not sure.\nMary: Last time we went to a company, everything was ready.\nJack: Can we plan it together Monday?\nMary: Of course. Bring this job and I will bring the rest.\nJack: Perfect. Let us meet at the a company then.\nMary: See you Monday, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about this job?",
+    "translation": "سلام Mary، وقت داری درباره این شغل صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it Monday.",
+    "translation": "بله Jack. دوشنبه به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need three years for this job, but I am not sure.",
+    "translation": "برای این شغل به سه سال نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to a company, everything was ready.",
+    "translation": "دفعه قبل که به یک شرکت رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together Monday?",
+    "translation": "می‌توانیم دوشنبه با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring this job and I will bring the rest.",
+    "translation": "حتماً. این شغل را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the a company then.",
+    "translation": "عالی. پس در یک شرکت همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you Monday, Jack!",
+    "translation": "دوشنبه می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this job",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this job."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "a company",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "a company is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: three years?",
+    "options": [
+     "It is not mentioned",
+     "three years",
+     "Yasuj",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "three years is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_05",
+  "type": "conversation",
+  "title": "Conversation: Planning a Trip",
+  "titleFa": "برنامه‌ریزی سفر",
+  "level": "A2",
+  "wordCount": 77,
+  "text": "Jack: Hi Mary, do you have time to talk about this trip?\nMary: Yes, Jack. I was thinking about it spring.\nJack: I need four days for this trip, but I am not sure.\nMary: Last time we went to Isfahan, everything was ready.\nJack: Can we plan it together spring?\nMary: Of course. Bring this trip and I will bring the rest.\nJack: Perfect. Let us meet at the Isfahan then.\nMary: See you spring, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about this trip?",
+    "translation": "سلام Mary، وقت داری درباره این سفر صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it spring.",
+    "translation": "بله Jack. بهار به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need four days for this trip, but I am not sure.",
+    "translation": "برای این سفر به چهار روز نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to Isfahan, everything was ready.",
+    "translation": "دفعه قبل که به اصفهان رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together spring?",
+    "translation": "می‌توانیم بهار با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring this trip and I will bring the rest.",
+    "translation": "حتماً. این سفر را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the Isfahan then.",
+    "translation": "عالی. پس در اصفهان همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you spring, Jack!",
+    "translation": "بهار می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this trip",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this trip."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "Isfahan",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "Isfahan is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: four days?",
+    "options": [
+     "It is not mentioned",
+     "four days",
+     "Shiraz",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "four days is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_06",
+  "type": "conversation",
+  "title": "Conversation: At the University",
+  "titleFa": "دانشگاه",
+  "level": "A2",
+  "wordCount": 80,
+  "text": "Jack: Hi Mary, do you have time to talk about this course?\nMary: Yes, Jack. I was thinking about it next week.\nJack: I need one term for this course, but I am not sure.\nMary: Last time we went to university, everything was ready.\nJack: Can we plan it together next week?\nMary: Of course. Bring this course and I will bring the rest.\nJack: Perfect. Let us meet at the university then.\nMary: See you next week, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about this course?",
+    "translation": "سلام Mary، وقت داری درباره این درس صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it next week.",
+    "translation": "بله Jack. هفته آینده به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need one term for this course, but I am not sure.",
+    "translation": "برای این درس به یک ترم نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to university, everything was ready.",
+    "translation": "دفعه قبل که به دانشگاه رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together next week?",
+    "translation": "می‌توانیم هفته آینده با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring this course and I will bring the rest.",
+    "translation": "حتماً. این درس را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the university then.",
+    "translation": "عالی. پس در دانشگاه همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you next week, Jack!",
+    "translation": "هفته آینده می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this course",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this course."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "university",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "university is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: one semester?",
+    "options": [
+     "It is not mentioned",
+     "one semester",
+     "Shiraz University",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "one semester is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_07",
+  "type": "conversation",
+  "title": "Conversation: Buying a Phone",
+  "titleFa": "خرید تلفن",
+  "level": "A2",
+  "wordCount": 77,
+  "text": "Jack: Hi Mary, do you have time to talk about this phone?\nMary: Yes, Jack. I was thinking about it tomorrow.\nJack: I need one year for this phone, but I am not sure.\nMary: Last time we went to the shop, everything was ready.\nJack: Can we plan it together tomorrow?\nMary: Of course. Bring this phone and I will bring the rest.\nJack: Perfect. Let us meet at the the shop then.\nMary: See you tomorrow, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about this phone?",
+    "translation": "سلام Mary، وقت داری درباره این تلفن صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it tomorrow.",
+    "translation": "بله Jack. فردا به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need one year for this phone, but I am not sure.",
+    "translation": "برای این تلفن به یک سال نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to the shop, everything was ready.",
+    "translation": "دفعه قبل که به فروشگاه رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together tomorrow?",
+    "translation": "می‌توانیم فردا با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring this phone and I will bring the rest.",
+    "translation": "حتماً. این تلفن را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the the shop then.",
+    "translation": "عالی. پس در فروشگاه همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you tomorrow, Jack!",
+    "translation": "فردا می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "this phone",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about this phone."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "shop",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "shop is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: one year?",
+    "options": [
+     "It is not mentioned",
+     "one year",
+     "Kerman",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "one year is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_08",
+  "type": "conversation",
+  "title": "Conversation: Lost and Found",
+  "titleFa": "اشیای گمشده",
+  "level": "A2",
+  "wordCount": 74,
+  "text": "Jack: Hi Mary, do you have time to talk about the umbrella?\nMary: Yes, Jack. I was thinking about it yesterday.\nJack: I need this morning for the umbrella, but I am not sure.\nMary: Last time we went to the station, everything was ready.\nJack: Can we plan it together yesterday?\nMary: Of course. Bring the umbrella and I will bring the rest.\nJack: Perfect. Let us meet at the the station then.\nMary: See you yesterday, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about the umbrella?",
+    "translation": "سلام Mary، وقت داری درباره چتر صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it yesterday.",
+    "translation": "بله Jack. دیروز به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need this morning for the umbrella, but I am not sure.",
+    "translation": "برای چتر به امروز صبح نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to the station, everything was ready.",
+    "translation": "دفعه قبل که به ایستگاه رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together yesterday?",
+    "translation": "می‌توانیم دیروز با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring the umbrella and I will bring the rest.",
+    "translation": "حتماً. چتر را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the the station then.",
+    "translation": "عالی. پس در ایستگاه همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you yesterday, Jack!",
+    "translation": "دیروز می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "the umbrella",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about the umbrella."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "station",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "station is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: this morning?",
+    "options": [
+     "It is not mentioned",
+     "this morning",
+     "Tabriz",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "this morning is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_09",
+  "type": "conversation",
+  "title": "Conversation: A Birthday Party",
+  "titleFa": "مهمانی تولد",
+  "level": "A2",
+  "wordCount": 75,
+  "text": "Jack: Hi Mary, do you have time to talk about the party?\nMary: Yes, Jack. I was thinking about it Sunday.\nJack: I need a chocolate cake for the party, but I am not sure.\nMary: Last time we went to home, everything was ready.\nJack: Can we plan it together Sunday?\nMary: Of course. Bring the party and I will bring the rest.\nJack: Perfect. Let us meet at the home then.\nMary: See you Sunday, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about the party?",
+    "translation": "سلام Mary، وقت داری درباره مهمانی صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it Sunday.",
+    "translation": "بله Jack. یکشنبه به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need a chocolate cake for the party, but I am not sure.",
+    "translation": "برای مهمانی به یک کیک شکلاتی نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to home, everything was ready.",
+    "translation": "دفعه قبل که به خانه رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together Sunday?",
+    "translation": "می‌توانیم یکشنبه با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring the party and I will bring the rest.",
+    "translation": "حتماً. مهمانی را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the home then.",
+    "translation": "عالی. پس در خانه همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you Sunday, Jack!",
+    "translation": "یکشنبه می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "the party",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about the party."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "home",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "home is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: a chocolate cake?",
+    "options": [
+     "It is not mentioned",
+     "a chocolate cake",
+     "Mashhad",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "a chocolate cake is mentioned in the dialogue."
+   }
+  ]
+ },
+ {
+  "id": "conv_a2_10",
+  "type": "conversation",
+  "title": "Conversation: Learning a Language",
+  "titleFa": "یادگیری زبان",
+  "level": "A2",
+  "wordCount": 79,
+  "text": "Jack: Hi Mary, do you have time to talk about English?\nMary: Yes, Jack. I was thinking about it every day.\nJack: I need six months for English, but I am not sure.\nMary: Last time we went to the language institute, everything was ready.\nJack: Can we plan it together every day?\nMary: Of course. Bring English and I will bring the rest.\nJack: Perfect. Let us meet at the the language institute then.\nMary: See you every day, Jack!",
+  "turns": [
+   {
+    "speaker": "Jack",
+    "text": "Hi Mary, do you have time to talk about English?",
+    "translation": "سلام Mary، وقت داری درباره انگلیسی صحبت کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Yes, Jack. I was thinking about it every day.",
+    "translation": "بله Jack. هر روز به آن فکر می‌کردم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "I need six months for English, but I am not sure.",
+    "translation": "برای انگلیسی به شش ماه نیاز دارم، اما مطمئن نیستم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "Last time we went to the language institute, everything was ready.",
+    "translation": "دفعه قبل که به آموزشگاه زبان رفتیم، همه چیز آماده بود."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Can we plan it together every day?",
+    "translation": "می‌توانیم هر روز با هم برنامه‌ریزی کنیم؟"
+   },
+   {
+    "speaker": "Mary",
+    "text": "Of course. Bring English and I will bring the rest.",
+    "translation": "حتماً. انگلیسی را بیاور و من بقیه را می‌آورم."
+   },
+   {
+    "speaker": "Jack",
+    "text": "Perfect. Let us meet at the the language institute then.",
+    "translation": "عالی. پس در آموزشگاه زبان همدیگر را ببینیم."
+   },
+   {
+    "speaker": "Mary",
+    "text": "See you every day, Jack!",
+    "translation": "هر روز می‌بینمت Jack!"
+   }
+  ],
+  "questions": [
+   {
+    "question": "Who is talking with Jack?",
+    "options": [
+     "Mary",
+     "A stranger",
+     "A teacher",
+     "Jack"
+    ],
+    "correctIndex": 0,
+    "explanation": "Jack and Mary are talking."
+   },
+   {
+    "question": "What do they talk about?",
+    "options": [
+     "A trip abroad",
+     "English",
+     "A new house",
+     "Their exam"
+    ],
+    "correctIndex": 1,
+    "explanation": "The conversation is about English."
+   },
+   {
+    "question": "Where does the conversation take place / mentioned place?",
+    "options": [
+     "language institute",
+     "At school",
+     "At home",
+     "In a hospital"
+    ],
+    "correctIndex": 0,
+    "explanation": "language institute is mentioned in the conversation."
+   },
+   {
+    "question": "What amount or time is mentioned: six months?",
+    "options": [
+     "It is not mentioned",
+     "six months",
+     "Ahvaz",
+     "Ten days"
+    ],
+    "correctIndex": 1,
+    "explanation": "six months is mentioned in the dialogue."
+   }
+  ]
+ }
+]
