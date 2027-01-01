@@ -590,6 +590,38 @@ const ALPHABET_LESSON = { id:'alpha_a1_01', title:'The Alphabet — الفبا',
   {question:'"Cat" (کَت) means چه چیزی؟',options:['سگ','گربه','ماهی','پرنده'],correctIndex:1,explanation:'Cat یعنی گربه.'}
  ]};
 
+// کارت‌های تصویری الفبا: برای هر حرف یک عکس (ایموجی بزرگ)، زیرش کادر «A a» و زیر آن کادر کلمه.
+// با کلیک روی کلمه، همان کلمه تلفظ می‌شود؛ با کلیک روی کادر حرف، نام حرف تلفظ می‌شود.
+const ALPHABET_ITEMS = [
+ {L:'A',word:'apple',fa:'سیب',pic:'🍎'}, {L:'B',word:'ball',fa:'توپ',pic:'⚽'},
+ {L:'C',word:'cat',fa:'گربه',pic:'🐱'}, {L:'D',word:'dog',fa:'سگ',pic:'🐶'},
+ {L:'E',word:'egg',fa:'تخم‌مرغ',pic:'🥚'}, {L:'F',word:'fish',fa:'ماهی',pic:'🐟'},
+ {L:'G',word:'goat',fa:'بز',pic:'🐐'}, {L:'H',word:'hat',fa:'کلاه',pic:'🎩'},
+ {L:'I',word:'ice cream',fa:'بستنی',pic:'🍦'}, {L:'J',word:'juice',fa:'آبمیوه',pic:'🧃'},
+ {L:'K',word:'kite',fa:'بادبادک',pic:'🪁'}, {L:'L',word:'lion',fa:'شیر',pic:'🦁'},
+ {L:'M',word:'moon',fa:'ماه',pic:'🌙'}, {L:'N',word:'nose',fa:'بینی',pic:'👃'},
+ {L:'O',word:'orange',fa:'پرتقال',pic:'🍊'}, {L:'P',word:'pig',fa:'خوک',pic:'🐷'},
+ {L:'Q',word:'queen',fa:'ملکه',pic:'👑'}, {L:'R',word:'rabbit',fa:'خرگوش',pic:'🐰'},
+ {L:'S',word:'sun',fa:'خورشید',pic:'☀️'}, {L:'T',word:'tiger',fa:'ببر',pic:'🐯'},
+ {L:'U',word:'umbrella',fa:'چتر',pic:'☂️'}, {L:'V',word:'violin',fa:'ویولن',pic:'🎻'},
+ {L:'W',word:'water',fa:'آب',pic:'💧'}, {L:'X',word:'box',fa:'جعبه',pic:'📦'},
+ {L:'Y',word:'yellow',fa:'زرد',pic:'🟡'}, {L:'Z',word:'zebra',fa:'گورخر',pic:'🦓'}
+];
+function speakEnglishWord(w){ try{ const u=new SpeechSynthesisUtterance(w); u.lang='en-US'; u.rate=0.85; speechSynthesis.cancel(); speechSynthesis.speak(u);}catch(e){} }
+function renderAlphabetCards(){
+  return `<div class="alpha-grid" dir="ltr">` + ALPHABET_ITEMS.map(it => `
+    <div class="alpha-card">
+      <div class="alpha-pic" aria-hidden="true">${it.pic}</div>
+      <button type="button" class="alpha-letter-box" data-speak-letter="${it.L}" title="${it.L}">${it.L} ${it.L.toLowerCase()}</button>
+      <button type="button" class="alpha-word-box" data-speak-word="${it.word}" title="🔊 ${it.word}">${it.word} <span class="alpha-speak-icon">🔊</span></button>
+      <div class="alpha-fa">${it.fa}</div>
+    </div>`).join('') + `</div><p class="alpha-hint" dir="rtl">روی کلمهٔ انگلیسی کلیک کنید تا تلفظش را بشنوید 🔊</p>`;
+}
+function bindAlphabetCards(){
+  document.querySelectorAll('[data-speak-word]').forEach(b => b.addEventListener('click', () => speakEnglishWord(b.dataset.speakWord)));
+  document.querySelectorAll('[data-speak-letter]').forEach(b => b.addEventListener('click', () => speakEnglishWord(b.dataset.speakLetter)));
+}
+
 function getAllPassages() {
   const all = [];
   LEVELS.forEach(lvl => {
@@ -918,7 +950,10 @@ function renderTabContent(isFav) {
       </div>
     `;
     const sentencesWrap = document.getElementById('sentencesWrap');
-    if (isConv) {
+    if (p.type === 'alphabet') {
+      sentencesWrap.innerHTML = renderAlphabetCards();
+      bindAlphabetCards();
+    } else if (isConv) {
       sentencesWrap.innerHTML = p.turns.map((tn, i) => renderTurnBlock(tn, i)).join('');
     } else {
       sentencesWrap.innerHTML = renderParagraphs(p.text);
