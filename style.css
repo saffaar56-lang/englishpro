@@ -425,6 +425,16 @@ body {
 .sentence-translation.show { display: block; }
 .conv-turn .sentence-translation.show { display: block; }
 
+/* ===== Exit confirmation ===== */
+.exit-modal { position: fixed; inset: 0; background: rgba(0,0,0,.65); z-index: 900; display: flex; align-items: center; justify-content: center; padding: 20px; }
+.exit-box { background: var(--surface); color: var(--text); border: 1px solid var(--border); border-radius: 20px; padding: 26px 24px; text-align: center; max-width: 340px; width: 100%; box-shadow: 0 20px 50px rgba(0,0,0,.4); }
+.exit-box h3 { margin: 8px 0 6px; font-size: 19px; }
+.exit-box p { margin: 0 0 18px; color: var(--text-secondary); font-size: 14px; line-height: 1.8; }
+.exit-btns { display: flex; gap: 10px; justify-content: center; }
+.exit-btns button { border: none; border-radius: 12px; padding: 11px 22px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.exit-btns .secondary { background: var(--surface-2); color: var(--text); }
+.exit-btns .primary { background: #EF4444; color: #fff; }
+
 /* ===== Floating audio bar ===== */
 .audio-bar-wrap {
   position: fixed;
