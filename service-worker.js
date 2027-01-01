@@ -1,10 +1,14 @@
-const CACHE_NAME = 'englishpro-v1';
+const CACHE_NAME = 'englishpro-v2';
 const URLS = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './manifest.json',
+  './covers.js',
+  './translations.js',
+  './android-chrome-192x192.png',
+  './android-chrome-512x512.png',
   './data/a1.json',
   './data/a2.json',
   './data/b1.json',
