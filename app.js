@@ -653,6 +653,7 @@ function getAllPassages() {
 const NAV_ITEMS = [
   { id:'home', icon:'🌐', label:'Stories' },
   { id:'training', icon:'🏋️', label:'Training' },
+  { id:'settings', icon:'⚙️', label:'Settings' },
   { id:'library', icon:'📚', label:'My library' }
 ];
 
@@ -666,6 +667,7 @@ function renderBottomNav() {
   nav.querySelectorAll('.nav-item').forEach(btn => {
     btn.addEventListener('click', () => {
       stopSpeech();
+      if (btn.dataset.page === 'settings') { openStorySettings(); return; }
       if (state.page === 'reading' && state.activePassage && btn.dataset.page !== 'reading') {
         state.lessonReturnId = state.activePassage.id;
         state.lessonReturnTab = state.storyTab;
@@ -1152,13 +1154,26 @@ function addWordToPack(pack, word, meaning) {
 // ============================================================
 // Quiz
 // ============================================================
+// جمله انگیزشی بالای کوییز — به زبان مقصد (انگلیسی) و متناسب با سطح درس
+const QUIZ_MOTIVATION = {
+  A1: ['You can do it! One step at a time. 🌱','Great try! Every word counts. ⭐','Keep going — you are learning fast! 💪'],
+  A2: ['Small steps every day lead to big progress. 🚀','Mistakes help you learn. Keep trying! 🌟','You are getting better every day. Keep going! 💪'],
+  B1: ['Every question makes you stronger. Keep going! 🚀','Learning a language takes courage — well done! ⭐','Stay curious and keep practicing every day. 🌱'],
+  B2: ['Consistency turns effort into real fluency. Keep pushing! 🔥','Each challenge is a chance to grow. You\'ve got this! 💪','Progress comes from practice, one step at a time. 🚀'],
+  C1: ['True mastery is built through persistent practice. Keep refining your skills. 🎯','Every challenge sharpens your thinking. Embrace it. 💡','Excellence is a habit, not an accident. Keep going. ⭐'],
+  C2: ['Distinction is earned through discipline and curiosity. Rise to the challenge. 🏆','Nuance is mastered by those who persist. Keep striving. 🎓','Great minds embrace complexity — you are on your way. 🌍']
+};
+function quizMotivation(level, index) {
+  const arr = QUIZ_MOTIVATION[level] || QUIZ_MOTIVATION.A1;
+  return arr[(index || 0) % arr.length];
+}
 function renderQuizTab(wrap) {
   const p = state.activePassage;
   const q = p.questions[state.quizIndex];
   if (!q) { finishQuiz(wrap); return; }
   const progress = (state.quizIndex / p.questions.length) * 100;
   wrap.innerHTML = `
-    <div class="quiz-hero"><div class="quiz-hero-circle">✓</div></div>
+    <div class="quiz-hero"><div class="quiz-motivation" dir="ltr">${quizMotivation(p.level, state.quizIndex)}</div></div>
     <div class="quiz-wrap">
       <div class="quiz-progress"><div style="width:${progress}%"></div></div>
       <div class="question-card">
