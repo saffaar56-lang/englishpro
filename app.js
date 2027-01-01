@@ -41,13 +41,17 @@ const AD_CONFIG = {
   enabled: true,
   image: '',
   link:  '',
-  // فقط جایگاه اصلی (صفحه اصلی، بالا) کد واقعی یکتانت را دارد؛
-  // جایگاه‌های دیگر (پایین صفحه اصلی، درس، تمرین، کتابخانه) فعلاً جمله انگیزشی نشان می‌دهند
-  // تا برای هرکدام در یکتانت جایگاه جدا بسازید و کدش را در AD_SLOTS_EXTRA بگذارید.
+  // همه جایگاه‌ها کد واقعی یکتانت دارند (ساخته‌شده در پنل ناشر):
+  // home-top=125236، home-bottom=125244، lesson-top=125245،
+  // lesson-bottom=125246، training=125247، flashcard=125248، library=125249
   html:   '<div id="pos-article-display-125236"></div>',
   slots: {
-    'home-bottom': '', 'lesson-top': '', 'lesson-bottom': '',
-    'training': '', 'flashcard': '', 'library': ''
+    'home-bottom': '<div id="pos-article-display-125244"></div>',
+    'lesson-top': '<div id="pos-article-display-125245"></div>',
+    'lesson-bottom': '<div id="pos-article-display-125246"></div>',
+    'training': '<div id="pos-article-display-125247"></div>',
+    'flashcard': '<div id="pos-article-display-125248"></div>',
+    'library': '<div id="pos-article-display-125249"></div>'
   }
 };
 
