@@ -1,4 +1,4 @@
-const CACHE_NAME = 'englishpro-v16';
+const CACHE_NAME = 'englishpro-v18';
 const URLS = [
   './',
   './index.html',
