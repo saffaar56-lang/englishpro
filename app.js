@@ -460,13 +460,27 @@ const transCache = {};
 async function onlineTranslate(text) {
   const key = text.toLowerCase().trim();
   if (transCache[key]) return transCache[key];
+  // 1) Google Translate (بدون کلید) — سریع و بدون سهمیه روزانه محدود MyMemory
+  try {
+    const ctrl = new AbortController(); const t1 = setTimeout(() => ctrl.abort(), 8000);
+    const g = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=fa&dt=t&q=${encodeURIComponent(text)}`, {signal: ctrl.signal});
+    clearTimeout(t1);
+    const gd = await g.json();
+    const gt = cleanMeaning((gd?.[0] || []).map(x => x?.[0] || '').join(''));
+    if (gt && gt.toLowerCase() !== key) { transCache[key] = gt; return gt; }
+  } catch (e) {}
+  // 2) MyMemory به‌عنوان پشتیبان
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), 8000);
   try {
     const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(text)}&langpair=en|fa`;
-    const res = await fetch(url);
+    const res = await fetch(url, {signal: ctrl.signal});
+    clearTimeout(timer);
     const data = await res.json();
-    const tr = data?.responseData?.translatedText;
+    let tr = cleanMeaning(data?.responseData?.translatedText);
+    if (tr && /MYMEMORY WARNING|USED ALL AVAILABLE|QUERY LENGTH LIMIT|INVALID/i.test(tr)) tr = null;
     if (tr && tr.toLowerCase() !== key) { transCache[key] = tr; return tr; }
-  } catch (e) {}
+  } catch (e) { clearTimeout(timer); }
   return null;
 }
 
@@ -1025,25 +1039,23 @@ async function fillSentenceTranslations(sentences) {
   const p = state.activePassage;
   const pid = p ? p.id : null;
   const dict = (pid && window.SENTENCE_TRANSLATIONS && window.SENTENCE_TRANSLATIONS[pid]) || {};
-
-  for (let i = 0; i < sentences.length; i++) {
+  // همه جملات را موازی ترجمه کن (نه یکی‌یکی) تا گیر کردن یک درخواست، بقیه را قفل نکند.
+  await Promise.all(sentences.map(async (raw, i) => {
     const el = document.querySelector(`[data-tr-idx="${i}"]`);
-    if (!el) continue;
-    if (p.type === 'conversation' && p.turns && p.turns[i]) { el.textContent = p.turns[i].translation || ''; continue; }
-    const trimmed = sentences[i].trim();
-
-    if (dict[trimmed]) {
-      el.textContent = dict[trimmed];
-      continue;
+    if (!el) return;
+    try {
+      if (p && p.type === 'conversation' && p.turns && p.turns[i]) { el.textContent = p.turns[i].translation || ''; return; }
+      const trimmed = String(raw || '').trim();
+      if (!trimmed) { el.textContent = ''; return; }
+      if (dict[trimmed]) { el.textContent = dict[trimmed]; return; }
+      const local = localSentenceMeaning(trimmed);
+      if (local) { el.textContent = local; return; }
+      const meaning = await getSentenceMeaning(trimmed);
+      el.textContent = cleanMeaning(meaning) || 'بعدا تلاش کنید';
+    } catch (e) {
+      el.textContent = 'بعدا تلاش کنید';
     }
-    const local = localSentenceMeaning(trimmed);
-    if (local) {
-      el.textContent = local;
-      continue;
-    }
-    const meaning = await getSentenceMeaning(trimmed);
-    el.textContent = meaning;
-  }
+  }));
 }
 
 function attachSentenceEvents() {
@@ -1162,7 +1174,7 @@ function renderQuizTab(wrap) {
   `;
   wrap.querySelectorAll('.option-btn').forEach(btn => {
     btn.addEventListener('click', () => {
-      if (state.quizSelected !== null) return;
+      // کاربر می‌تواند قبل از فشردن «Check answer» پاسخش را هر چند بار بخواهد عوض کند.
       state.quizSelected = parseInt(btn.dataset.i);
       wrap.querySelectorAll('.option-btn').forEach((el, i) => el.classList.toggle('selected', i === state.quizSelected));
       document.getElementById('quizNextBtn').disabled = false;
