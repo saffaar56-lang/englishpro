@@ -563,7 +563,7 @@ function toggleWholeStoryAudio() {
   state.audioPlaying = true;
   renderAudioBar();
   if (state.settings.visualAid) {
-    const sentences = splitSentences(p.text);
+    const sentences = (p.type === 'conversation' && p.turns) ? p.turns.map(tn => tn.speaker + ': ' + tn.text) : splitSentences(p.text);
     let i = 0;
     function readNext() {
       if (!state.audioPlaying) return;
@@ -668,7 +668,7 @@ function renderStoryCard(p) {
         <p>${preview}</p>
         <div class="story-footer">
           <div class="story-footer-left">
-            <span class="level-badge ${p.level}">${p.level}</span>
+            <span class="level-badge ${p.level}">${p.level}</span>${p.type === 'conversation' ? ' <span class="level-badge">💬 مکالمه</span>' : ''}
             <span>${p.wordCount} words</span>
           </div>
           <button class="fav-btn ${isFav ? 'active' : ''}" data-fav="${p.id}">${isFav ? '♥' : '♡'}</button>
@@ -760,13 +760,14 @@ function renderTabContent(isFav) {
   const p = state.activePassage;
   const wrap = document.getElementById('tabContent');
   if (state.storyTab === 'story') {
-    const sentences = splitSentences(p.text);
+    const isConv = p.type === 'conversation' && Array.isArray(p.turns);
+    const sentences = isConv ? p.turns.map(tn => tn.text) : splitSentences(p.text);
     wrap.innerHTML = `
       <div class="story-content-wrap">
         <div class="story-main-title">${p.title}</div>
         <div class="story-meta-row">
           <div class="story-meta-left">
-            <span class="level-badge ${p.level}">${p.level}</span>
+            <span class="level-badge ${p.level}">${p.level}</span>${p.type === 'conversation' ? ' <span class="level-badge">💬 مکالمه</span>' : ''}
             <button class="meta-icon-btn" id="eyeBtn">${state.showTranslation ? '👁️' : '🙈'}</button>
             <button class="meta-icon-btn ${isFav ? 'fav-active' : ''}" id="metaFavBtn">${isFav ? '♥' : '♡'}</button>
           </div>
@@ -776,7 +777,11 @@ function renderTabContent(isFav) {
       </div>
     `;
     const sentencesWrap = document.getElementById('sentencesWrap');
-    sentencesWrap.innerHTML = sentences.map((s, i) => renderSentenceBlock(s, i)).join('');
+    if (isConv) {
+      sentencesWrap.innerHTML = p.turns.map((tn, i) => renderTurnBlock(tn, i)).join('');
+    } else {
+      sentencesWrap.innerHTML = renderParagraphs(p.text);
+    }
     attachSentenceEvents();
     fillSentenceTranslations(sentences);
     document.getElementById('eyeBtn').addEventListener('click', () => {
@@ -810,12 +815,34 @@ function renderSentenceBlock(sentence, idx) {
     const savedClass = savedPack ? `saved-${savedPack}` : '';
     return `<span class="word ${savedClass}" data-word="${clean}">${w}</span>`;
   }).join('');
-  return `
-    <div class="sentence-block" data-idx="${idx}">
-      <div class="sentence-text">${html}</div>
-      <div class="sentence-translation ${state.showTranslation ? 'show' : ''}" data-tr-idx="${idx}">در حال ترجمه...</div>
-    </div>
-  `;
+  return `<span class="sentence-block" data-idx="${idx}"><span class="sentence-text">${html}</span><span class="sentence-translation ${state.showTranslation ? 'show' : ''}" data-tr-idx="${idx}">در حال ترجمه...</span></span> `;
+}
+
+// Group sentences into flowing paragraphs (no break after every sentence).
+// Explicit blank lines in the text define paragraphs; otherwise 4 sentences per paragraph.
+function renderParagraphs(text) {
+  const paras = String(text).includes('\n\n') ? String(text).split(/\n\n+/) : null;
+  let idx = 0; let html = '';
+  const paraSentences = paras ? paras.map(x => splitSentences(x)) : chunkSentences(splitSentences(text), 4);
+  paraSentences.forEach(list => {
+    html += '<p class="paragraph">' + list.map(s => renderSentenceBlock(s, idx++)).join('') + '</p>';
+  });
+  return html;
+}
+function chunkSentences(arr, n) { const out=[]; for(let i=0;i<arr.length;i+=n) out.push(arr.slice(i,i+n)); return out; }
+
+function renderTurnBlock(turn, idx) {
+  const words = String(turn.text).split(/(\s+)/);
+  const html = words.map(w => {
+    if (/^\s+$/.test(w)) return w;
+    const clean = w.replace(/[^a-zA-Z']/g, '');
+    if (!clean) return `<span>${w}</span>`;
+    const savedPack = findWordPack(clean.toLowerCase());
+    const savedClass = savedPack ? `saved-${savedPack}` : '';
+    return `<span class="word ${savedClass}" data-word="${clean}">${w}</span>`;
+  }).join('');
+  const side = idx % 2 === 1 ? ' right' : '';
+  return `<div class="conv-turn${side}"><div class="conv-speaker">${turn.speaker}</div><div class="conv-bubble sentence-block" data-idx="${idx}"><span class="sentence-text">${html}</span><div class="sentence-translation ${state.showTranslation ? 'show' : ''}" data-tr-idx="${idx}">${turn.translation || ''}</div></div></div>`;
 }
 
 async function fillSentenceTranslations(sentences) {
@@ -826,6 +853,7 @@ async function fillSentenceTranslations(sentences) {
   for (let i = 0; i < sentences.length; i++) {
     const el = document.querySelector(`[data-tr-idx="${i}"]`);
     if (!el) continue;
+    if (p.type === 'conversation' && p.turns && p.turns[i]) { el.textContent = p.turns[i].translation || ''; continue; }
     const trimmed = sentences[i].trim();
 
     if (dict[trimmed]) {

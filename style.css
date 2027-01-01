@@ -366,13 +366,24 @@ body {
 
 /* Sentences */
 .sentence-block {
-  border-radius: 14px;
-  padding: 10px 10px;
-  margin-bottom: 8px;
+  border-radius: 6px;
+  padding: 1px 2px;
   transition: background 0.2s;
   direction: ltr;
-  text-align: left;
 }
+.paragraph {
+  margin: 0 0 14px 0;
+  direction: ltr;
+  text-align: left;
+  line-height: 1.9;
+}
+/* Conversation turns */
+.conv-turn { margin: 0 0 12px 0; max-width: 88%; direction: ltr; text-align: left; }
+.conv-turn.right { margin-left: auto; direction: ltr; text-align: left; }
+.conv-speaker { font-size: 12px; font-weight: 700; color: var(--primary); margin-bottom: 3px; }
+.conv-bubble { background: var(--surface-2); border-radius: 14px; padding: 9px 12px; line-height: 1.75; }
+.conv-turn.right .conv-bubble { background: rgba(16,185,129,0.16); }
+.conv-turn .sentence-translation { text-align: left; }
 .sentence-block:hover { background: rgba(128,128,128,0.08); }
 .sentence-block.reading-now {
   background: rgba(16,185,129,0.12);
@@ -397,16 +408,22 @@ body {
 .sentence-text .word.saved-hard { border-bottom: 2px dotted #EF4444; }
 
 .sentence-translation {
-  margin-top: 6px;
+  margin-top: 4px;
   color: var(--text-secondary);
-  font-size: calc(14px * var(--font-size-mult));
+  font-size: calc(13px * var(--font-size-mult));
   direction: rtl;
   text-align: right;
   line-height: 1.8;
   display: none;
   font-family: 'Segoe UI', Tahoma, sans-serif;
 }
+/* Inline (paragraph flow): translation appears right after its sentence, no line break per sentence */
+.paragraph .sentence-text { display: inline; }
+.paragraph .sentence-translation.show { display: inline; }
+.paragraph .sentence-translation.show::before { content: ' ('; }
+.paragraph .sentence-translation.show::after { content: ') '; }
 .sentence-translation.show { display: block; }
+.conv-turn .sentence-translation.show { display: block; }
 
 /* ===== Floating audio bar ===== */
 .audio-bar-wrap {
